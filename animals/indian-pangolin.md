@@ -1,3 +1,6 @@
+---
+title: Indian Pangolin
+---
 # Indian Pangolin
 
 **Scientific name:** *Manis crassicaudata*
@@ -60,7 +63,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Sources
 
-- [IUCN Red List](https://www.iucnredlist.org/)
+- [IUCN Red List assessment](https://www.iucnredlist.org/species/12761/123583998)
 - [WWF](https://www.worldwildlife.org/)
 - [Animal Diversity Web](https://animaldiversity.org/)
 - [Smithsonian's National Zoo](https://nationalzoo.si.edu/)
