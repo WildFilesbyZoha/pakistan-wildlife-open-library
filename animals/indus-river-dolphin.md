@@ -4,6 +4,18 @@
 **Urdu name:** بھلن (Bhulan)
 **Status:** Endangered (IUCN Red List)
 
+## Classification
+
+| Rank | Scientific classification |
+|---|---|
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Artiodactyla |
+| Family | Platanistidae |
+| Genus | *Platanista* |
+| Species | *Platanista minor* |
+
 ## About
 
 The Indus river dolphin is one of Pakistan's most special animals. It is a freshwater dolphin, which means it lives in a river, not in the sea. It is found only in the Indus River system. Local people in Sindh call it bhulan. The Indus is a great river, but its water is often muddy and full of silt, so animals cannot see far in it. The dolphin has adapted to this dark, muddy world. Instead of depending on eyesight, it uses sound to understand its surroundings. This makes it a wonderful example of how animals change to fit the place where they live.
