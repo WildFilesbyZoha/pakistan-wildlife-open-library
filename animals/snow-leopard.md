@@ -1,3 +1,6 @@
+---
+title: Snow Leopard
+---
 # Snow Leopard
 
 **Scientific name:** *Panthera uncia*
@@ -60,7 +63,7 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 ## Sources
 
-- [IUCN Red List](https://www.iucnredlist.org/)
+- [IUCN Red List assessment](https://www.iucnredlist.org/species/22732/300410481)
 - [Snow Leopard Trust](https://snowleopard.org/)
 - [WWF](https://www.worldwildlife.org/)
 - [Animal Diversity Web](https://animaldiversity.org/)
