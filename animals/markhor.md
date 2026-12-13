@@ -4,6 +4,18 @@
 **Urdu name:** مارخور
 **Status:** Near Threatened (IUCN Red List)
 
+## Classification
+
+| Rank | Scientific classification |
+|---|---|
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Artiodactyla |
+| Family | Bovidae |
+| Genus | *Capra* |
+| Species | *Capra falconeri* |
+
 ## About
 
 The markhor is Pakistan's national animal and one of the most famous wild animals of our mountains. It is a large wild goat. The name markhor is often said to come from words meaning snake eater, but markhors do not eat snakes. They eat plants, like other goats. Markhors are strong climbers. They can walk and jump on steep rocks where few other animals can go. Seeing a markhor in the wild is a special moment, and many people in mountain areas feel proud of this animal. It is also a symbol of Pakistan's wild mountains.
