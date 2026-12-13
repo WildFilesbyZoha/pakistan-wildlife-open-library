@@ -1,3 +1,6 @@
+---
+title: Indus River Dolphin
+---
 # Indus River Dolphin
 
 **Scientific name:** *Platanista minor*
@@ -60,7 +63,7 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 ## Sources
 
-- [IUCN Red List](https://www.iucnredlist.org/)
+- [IUCN Red List assessment](https://www.iucnredlist.org/species/41757/243168232)
 - [WWF](https://www.worldwildlife.org/)
 - [Animal Diversity Web](https://animaldiversity.org/)
 - [Smithsonian's National Zoo](https://nationalzoo.si.edu/)
