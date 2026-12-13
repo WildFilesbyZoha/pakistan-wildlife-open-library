@@ -1,7 +1,7 @@
 # Indus River Dolphin
 
 **Scientific name:** *Platanista minor*
-**Urdu name:** بلھن
+**Urdu name:** بھلن (Bhulan)
 **Status:** Endangered (IUCN Red List)
 
 The Indus river dolphin lives only in the Indus River system. The river water is so muddy that its eyes are almost useless, so it finds its way and its food by sound, sending out clicks and listening for echoes.
