@@ -4,25 +4,55 @@
 **Urdu name:** ہندوستانی پینگولن
 **Status:** Endangered (IUCN Red List)
 
-The Indian pangolin is a shy, night-loving mammal covered in hard scales made of keratin, the same material as human nails. When danger comes, it rolls into a tight ball.
+## About
+
+The Indian pangolin is a shy mammal that looks unlike almost any other animal in Pakistan. Its body is covered in large, hard scales. When danger comes, it rolls into a tight ball, with the scales facing outward like armour. Pangolins are sometimes mistaken for reptiles because of their scales, but they are mammals. They have hair between the scales, they give birth to live young, and mothers feed their babies with milk. Pangolins are mostly active at night and are rarely seen. Sadly, they are also among the most illegally traded wild mammals in the world, so they need strong protection.
+
+## Appearance
+
+The Indian pangolin has a small head, a long body and a thick, muscular tail. Overlapping scales cover its back, sides and tail. The scales are made of keratin, the same material as human nails and hair. They are not bone, and they do not give any proven medicine, despite false claims in illegal trade. The pangolin's belly has softer skin and hair, so rolling into a ball protects it. It has strong front legs with large claws for digging into hard earth and termite mounds. Its eyesight is poor, but its sense of smell is excellent. It has no teeth. Instead, it uses a very long, sticky tongue to collect insects.
 
 ## Where it lives in Pakistan
 
-Dry hills, scrub and open forest areas, including parts of Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan.
+Indian pangolins live in dry hills, scrub, grassland and open forest areas. In Pakistan they are found in parts of Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan, including foothills and dry lowlands where ants and termites are common. They dig burrows in the ground, or use burrows made by other animals, and rest inside during the day. A good pangolin home needs soft enough soil for digging, plenty of ants and termites, and safety from people and dogs. As land is cleared for farming, housing and roads, quiet habitat becomes harder for pangolins to find.
 
-## What it eats
+## Food
 
-Ants and termites, which it digs out with strong claws and collects with a very long, sticky tongue. It has no teeth.
+Pangolins eat mainly ants and termites. At night, a pangolin walks slowly with its nose close to the ground, smelling for insect nests. When it finds a termite mound or ant nest, it tears it open with its powerful claws. Then it pushes its long tongue in and out, and insects stick to the tongue and are swallowed. Because it has no teeth, the food is ground up in its stomach, helped by small stones and sand it swallows. By eating huge numbers of insects, pangolins help control ants and termites naturally. This is useful for farms, forests and grasslands.
+
+## Behaviour and life
+
+The Indian pangolin is mostly solitary and nocturnal, which means it is active at night. During the day it sleeps curled up in a burrow. At night it searches for food, walking on its knuckles to protect its sharp front claws. It can climb better than many people expect and can also swim. If threatened, it rolls into a ball. This protects it from many wild predators, but it does not protect it from people, who can simply pick up the ball. Pangolins are quiet and gentle animals. They do not attack people, and they would rather hide or roll up than fight.
+
+## Young ones
+
+A female pangolin usually gives birth to one baby at a time. The baby's scales are soft at first and harden as it grows. The mother keeps the baby safe in the burrow and feeds it with milk. When she goes out, the young pangolin may ride on her back or tail, holding on with its claws. This is one of the sweetest sights in the animal world, but it is rarely seen because pangolins are so shy and active at night. The young animal slowly learns to dig, smell out ants and termites, and survive on its own. Because pangolins reproduce slowly, every mother and baby is important.
 
 ## Threats
 
-Illegal hunting and trade for its scales and meat. Pangolins are among the most trafficked wild mammals in the world.
+The IUCN lists the Indian pangolin as Endangered. The biggest threat is illegal hunting and trade. Pangolins are killed for their scales and meat, and scales are smuggled for use in traditional medicine, even though keratin has no special healing power. Dogs can attack pangolins, and they are sometimes killed on roads. Habitat loss from farming, building and tree cutting reduces their food and burrowing places. Because pangolins are slow, shy and roll into a ball instead of running away, they are easy for hunters to catch. In Pakistan and across Asia, pangolin numbers have fallen because of this trade.
 
 ## How people can help
 
-Never buy pangolin scales or products, report wildlife trade, and leave pangolins undisturbed if you see one.
+Never buy pangolin scales, meat or products, and do not support shops or sellers that offer them. Report wildlife trade to wildlife authorities. If you see a pangolin, leave it undisturbed, keep dogs away, and do not try to pick it up for photos. Farmers can protect patches of scrub and trees where pangolins dig and feed. Drivers should be careful on rural roads at night. Schools and communities can teach that pangolin scales are just keratin, like fingernails, and that killing pangolins for medicine is both cruel and useless. Protecting pangolins also protects free natural pest control.
+
+## Quick facts
+
+- The pangolin is a mammal, not a reptile.
+- Its scales are made of keratin, like human nails.
+- It rolls into a ball when in danger.
+- It has no teeth and a very long sticky tongue.
+- It eats ants and termites.
+- It is mostly active at night.
+- The IUCN lists it as Endangered.
+
+## Sources
+
+- [IUCN Red List](https://www.iucnredlist.org/)
+- [WWF](https://www.worldwildlife.org/)
+- [Animal Diversity Web](https://animaldiversity.org/)
+- [Smithsonian's National Zoo](https://nationalzoo.si.edu/)
 
 ## Watch
 
 [The Armoured Pangolin of Pakistan, Wild Files by Zoha](https://www.youtube.com/watch?v=jD9dC7Hk4cI)
-
