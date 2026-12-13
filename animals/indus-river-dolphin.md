@@ -26,7 +26,7 @@ The Indus river dolphin has a long, narrow snout, also called a rostrum, with ma
 
 ## Where it lives in Pakistan
 
-Indus river dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, including the area between Sukkur and Kotri barrages, which is protected for dolphins. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
+Indus river dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, in the protected Indus Dolphin Reserve between the Guddu and Sukkur barrages. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
 
 ## Food
 
