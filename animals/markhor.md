@@ -1,7 +1,7 @@
 # Markhor
 
 **Scientific name:** *Capra falconeri*
-**Urdu name:** مارخور (checked by Zoha before publishing)
+**Urdu name:** مارخور
 **Status:** Near Threatened (IUCN Red List)
 
 The markhor is Pakistan's national animal. Males carry long, twisted horns that can grow over a metre. The name markhor is often said to come from words meaning snake eater, but markhors do not eat snakes. They are wild goats.
