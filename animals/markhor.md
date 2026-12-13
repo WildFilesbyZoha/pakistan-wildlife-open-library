@@ -1,3 +1,6 @@
+---
+title: Markhor
+---
 # Markhor
 
 **Scientific name:** *Capra falconeri*
@@ -60,7 +63,7 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 ## Sources
 
-- [IUCN Red List](https://www.iucnredlist.org/)
+- [IUCN Red List assessment](https://www.iucnredlist.org/species/3787/97218336)
 - [WWF](https://www.worldwildlife.org/)
 - [Animal Diversity Web](https://animaldiversity.org/)
 - [Smithsonian's National Zoo](https://nationalzoo.si.edu/)
