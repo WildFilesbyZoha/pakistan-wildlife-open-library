@@ -4,23 +4,54 @@
 **Urdu name:** بھلن (Bhulan)
 **Status:** Endangered (IUCN Red List)
 
-The Indus river dolphin lives only in the Indus River system. The river water is so muddy that its eyes are almost useless, so it finds its way and its food by sound, sending out clicks and listening for echoes.
+## About
+
+The Indus river dolphin is one of Pakistan's most special animals. It is a freshwater dolphin, which means it lives in a river, not in the sea. It is found only in the Indus River system. Local people in Sindh call it bhulan. The Indus is a great river, but its water is often muddy and full of silt, so animals cannot see far in it. The dolphin has adapted to this dark, muddy world. Instead of depending on eyesight, it uses sound to understand its surroundings. This makes it a wonderful example of how animals change to fit the place where they live.
+
+## Appearance
+
+The Indus river dolphin has a long, narrow snout, also called a rostrum, with many sharp teeth. Its body is smooth and grey-brown. It has a small ridge on its back instead of a tall dorsal fin like many sea dolphins. Its flippers are broad, and its tail fluke is strong for swimming in river currents. The eyes are very small. The dolphin can tell light from dark, but it cannot form clear pictures like we do. Its blowhole is on top of its head, so it must come to the surface to breathe. People often see only a small part of its back and head as it rises, breathes and dives again.
 
 ## Where it lives in Pakistan
 
-Mainly in stretches of the Indus River in Sindh and Punjab, between barrages that divide the river into sections.
+Indus river dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, including the area between Sukkur and Kotri barrages, which is protected for dolphins. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
 
-## What it eats
+## Food
 
-Fish, shrimp and other small river animals, which it finds using echolocation.
+The dolphin eats fish, shrimp and other small river animals. It finds food mainly by echolocation. It makes clicking sounds, and the echoes bounce back from fish, the river bed and other objects. By listening to these echoes, the dolphin can tell where things are, even in muddy water. It often swims on its side near the river bottom, using its long snout and flippers to feel and search. This side-swimming is unusual and helps it find food close to the mud. The dolphin must eat regularly to keep up its energy in the flowing river.
+
+## Behaviour and life
+
+Indus river dolphins are usually seen alone or in small groups. A mother and calf often stay together. They surface to breathe at short intervals and then dive again, so watching them needs patience. They are not acrobatic like some sea dolphins; they rarely jump high out of the water. Their main world is sound. Clicks help them navigate, find food and avoid obstacles such as shallow sandbanks. Because they depend on sound, loud noise and disturbance in the river can be a problem. They are shy animals and usually move away from boats, although they may be curious at a distance.
+
+## Young ones
+
+A female dolphin usually gives birth to one calf at a time. The calf is born in the water and must swim to the surface for its first breath, helped by its mother. It drinks its mother's milk and stays close to her for protection and learning. The calf learns the river, how to use echolocation and how to catch fish by staying with its mother. Young dolphins are vulnerable. They can become trapped in shallow water when river levels fall, or caught in fishing nets. Because dolphins grow and reproduce slowly, losing even a few mothers or calves matters greatly for the whole population.
 
 ## Threats
 
-Barrages that block its movement, fishing nets, pollution, and less water in the river.
+The IUCN lists the Indus river dolphin as Endangered. Barrages block movement and split the population into small groups. When water is taken for farming and cities, less water remains in the river, especially in dry seasons. Dolphins can become stranded in shallow pools or in irrigation canals, where they need rescue. Fishing nets can trap and drown dolphins that cannot reach the surface to breathe. Pollution from towns, farms and industry harms the river and the fish dolphins eat. Boat traffic and noise can disturb them. Protecting the dolphin means protecting the health and flow of the Indus itself.
 
 ## How people can help
 
-Keep rivers clean, support dolphin rescue work in Sindh, and release any dolphin caught in a net alive.
+People can help by keeping the Indus clean and respecting dolphins. Fishers can release any dolphin caught in a net alive and call wildlife staff for help. Never chase dolphins with boats or try to touch them. Communities along the river can report stranded dolphins quickly so rescue teams can return them to deep water. Supporting dolphin protection work in Sindh and learning about the bhulan helps keep it in public attention. Saving water and reducing pollution also help, because a living river supports dolphins, fish, farmers and cities together.
+
+## Quick facts
+
+- The Indus river dolphin lives only in the Indus River system.
+- It is a freshwater dolphin, not a sea dolphin.
+- Its eyes are very small; it uses echolocation.
+- It often swims on its side near the river bed.
+- It has a long snout with many teeth.
+- Barrages divide its river home into sections.
+- The IUCN lists it as Endangered.
+
+## Sources
+
+- [IUCN Red List](https://www.iucnredlist.org/)
+- [WWF](https://www.worldwildlife.org/)
+- [Animal Diversity Web](https://animaldiversity.org/)
+- [Smithsonian's National Zoo](https://nationalzoo.si.edu/)
 
 ## Watch
 
