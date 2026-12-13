@@ -4,6 +4,18 @@
 **Urdu name:** برفانی چیتا
 **Status:** Vulnerable (IUCN Red List)
 
+## Classification
+
+| Rank | Scientific classification |
+|---|---|
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Carnivora |
+| Family | Felidae |
+| Genus | *Panthera* |
+| Species | *Panthera uncia* |
+
 ## About
 
 The snow leopard is a beautiful wild cat of Asia's high mountains. People sometimes call it the ghost cat because it is so hard to see. Its pale coat helps it hide among rocks and snow, and it moves quietly, mostly alone. Snow leopards are strong and patient hunters. They live in some of the coldest and most difficult places on Earth, where winters are long and food can be hard to find. In Pakistan, the snow leopard is a sign of healthy high mountains. If snow leopards and their prey are safe, many other mountain animals are safer too.
