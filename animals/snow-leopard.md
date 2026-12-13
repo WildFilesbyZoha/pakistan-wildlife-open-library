@@ -1,7 +1,7 @@
 # Snow Leopard
 
 **Scientific name:** *Panthera uncia*
-**Urdu name:** برفانی چیتا (checked by Zoha before publishing)
+**Urdu name:** برفانی چیتا
 **Status:** Vulnerable (IUCN Red List)
 
 The snow leopard is called the ghost cat because it is so hard to see. Its pale, spotted coat blends into rocky mountain slopes, and it moves quietly, mostly alone.
