@@ -4,6 +4,18 @@
 **Urdu name:** ہندوستانی پینگولن
 **Status:** Endangered (IUCN Red List)
 
+## Classification
+
+| Rank | Scientific classification |
+|---|---|
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Pholidota |
+| Family | Manidae |
+| Genus | *Manis* |
+| Species | *Manis crassicaudata* |
+
 ## About
 
 The Indian pangolin is a shy mammal that looks unlike almost any other animal in Pakistan. Its body is covered in large, hard scales. When danger comes, it rolls into a tight ball, with the scales facing outward like armour. Pangolins are sometimes mistaken for reptiles because of their scales, but they are mammals. They have hair between the scales, they give birth to live young, and mothers feed their babies with milk. Pangolins are mostly active at night and are rarely seen. Sadly, they are also among the most illegally traded wild mammals in the world, so they need strong protection.
