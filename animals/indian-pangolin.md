@@ -21,3 +21,8 @@ Illegal hunting and trade for its scales and meat. Pangolins are among the most 
 ## How people can help
 
 Never buy pangolin scales or products, report wildlife trade, and leave pangolins undisturbed if you see one.
+
+## Watch
+
+[The Armoured Pangolin of Pakistan, Wild Files by Zoha](https://www.youtube.com/watch?v=jD9dC7Hk4cI)
+
