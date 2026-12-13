@@ -1,7 +1,7 @@
 # Indian Pangolin
 
 **Scientific name:** *Manis crassicaudata*
-**Urdu name:** سال
+**Urdu name:** ہندوستانی پینگولن
 **Status:** Endangered (IUCN Red List)
 
 The Indian pangolin is a shy, night-loving mammal covered in hard scales made of keratin, the same material as human nails. When danger comes, it rolls into a tight ball.
@@ -21,7 +21,3 @@ Illegal hunting and trade for its scales and meat. Pangolins are among the most 
 ## How people can help
 
 Never buy pangolin scales or products, report wildlife trade, and leave pangolins undisturbed if you see one.
-
-## Watch
-
-[Who Is Killing the Pangolin?, Wild Files by Zoha](https://www.youtube.com/watch?v=ZFqSb3DCPa0)
