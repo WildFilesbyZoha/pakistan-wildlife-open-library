@@ -64,6 +64,55 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - They hunt ibex, markhor and smaller animals.
 - The IUCN lists the snow leopard as Vulnerable.
 
+## Extended information for students
+
+**Last updated:** 14 December 2026
+
+The snow leopard (*Panthera uncia*) is a mountain cat.
+
+### Where it lives in Pakistan
+
+In Pakistan, it lives only in the high northern mountains: the Hindu Kush, Pamir, Karakoram and Himalaya ranges. Most of its Pakistan range, more than 60%, is in Gilgit-Baltistan. Its reported range also includes Chitral, Kohistan and Swat in Khyber Pakhtunkhwa, and Neelum District in Azad Jammu and Kashmir.
+
+### Its home (habitat)
+
+In Pakistan, the Snow Leopard Foundation describes its home as cold, rocky mountains, mostly between 3,000 and 5,500 metres above sea level. It hunts wild mountain animals such as ibex, markhor, blue sheep and marmots.
+
+### How many are left? (population)
+
+Pakistan's first nationwide scientific assessment of snow leopards gave two estimates:
+
+- **155** snow leopards, from camera traps used from 2010 to 2019.
+- **167** snow leopards, from DNA tests of droppings collected from 2017 to 2023.
+
+These are estimates, not exact counts. The uncertainty is wide, so the true number could be higher or lower. Older guesses of 200 to 420 should not be used now.
+
+### Danger and legal protection
+
+On the world IUCN Red List, the snow leopard is **Vulnerable** (2026). Scientists estimate about 5,352 to 7,006 mature snow leopards (adults able to breed) in the whole world, and the number is going down. Inside Pakistan, the national list of 2004 called it **Critically Endangered**. No newer national assessment has been verified.
+
+Snow leopards are protected animals in the laws of Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir. They are also in CITES Appendix I, so selling them across countries for money is generally not allowed.
+
+### People and snow leopards
+
+Sometimes a snow leopard kills sheep or goats. For a mountain family, even one animal lost is a big loss, and some herders have killed snow leopards in revenge. To stop this, groups like the Snow Leopard Foundation have helped with livestock insurance, animal vaccination, strong night pens designed to keep leopards out, and handicrafts that families can sell. Protecting the snow leopard can also help protect mountain plants, soil and rivers.
+
+### Words to know
+
+- **Habitat:** the natural home of an animal, where it finds food and shelter.
+- **Population:** how many animals of one kind are alive in a place.
+- **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
+- **IUCN Red List:** the world list that tells how much danger a species is in. **Vulnerable** means in danger. **Critically Endangered** means in very great danger.
+- **CITES:** a world agreement that controls trade in wild animals and plants. **Appendix I** lists species threatened with extinction that are or may be affected by trade.
+
+### Sources for the extended information
+
+- [IUCN Red List, snow leopard](https://www.iucnredlist.org/species/22732/300410481)
+- [Snow Leopard Trust, Pakistan's first nationwide assessment](https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/)
+- [Snow Leopard Foundation Pakistan](https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/)
+- Sheikh & Molur (eds) 2004, *Status and Red List of Pakistan's Mammals*
+- [WWF-Pakistan](https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan)
+
 ## Sources
 
 - [IUCN Red List assessment](https://www.iucnredlist.org/species/22732/300410481)
