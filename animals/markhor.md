@@ -66,6 +66,58 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Females live in groups with their young.
 - The IUCN lists the markhor as Near Threatened.
 
+## Extended information for students
+
+**Last updated:** 14 December 2026
+
+The markhor (*Capra falconeri*) is Pakistan's national animal. It is a large wild goat. Males have big spiral horns. WWF-Pakistan says it helps spread seeds and wild grasses and is food for some mountain predators.
+
+### Where it lives in Pakistan
+
+Markhor live in the northern and western mountains. In Khyber Pakhtunkhwa they live mainly in Chitral and Kohistan. In Gilgit-Baltistan they live in parts of Diamer, Astore, Gilgit and the Baltistan region, along the Indus River and the rivers that join it. In Balochistan, straight-horned markhor live in scattered mountains, including the Torghar Hills. They have also been reported in Azad Jammu and Kashmir, but their present number there is not verified. No present-day markhor population has been confirmed in Punjab or Sindh.
+
+There are different forms of markhor. Scientists still discuss how many subspecies there are. In Pakistan the main forms are the flare-horned markhor in the north and the straight-horned markhor in the west.
+
+### Its home (habitat)
+
+Markhor live on steep, rocky mountains, mostly about 600 to 3,600 metres above sea level, and sometimes higher in summer. They use cliffs, open woodland, bushes and light forest with oak, pine, juniper and deodar trees. They rarely go above the tree line, where trees stop growing.
+
+### How many are left? (population)
+
+There is no single exact count for all of Pakistan today. Two sourced estimates are shown here:
+
+- Pakistan told CITES the country had about **12,000 markhor in 2017**.
+- A study in 2019–2021 estimated **7,579 flare-horned markhor in northern Pakistan only**.
+
+These numbers used different places and different methods, so they cannot be added together.
+
+### Danger and legal protection
+
+On the world IUCN Red List, the markhor is **Near Threatened** (2015), and its numbers were increasing at that time. Inside Pakistan, an older national list (2004) called the flare-horned markhor **Endangered** and the straight-horned markhor **Vulnerable**. That list is old, so it shows the past, not today.
+
+The markhor is in CITES Appendix I. Pakistan is allowed a special quota of only **12 hunting trophies a year** to leave the country. Wildlife laws in Khyber Pakhtunkhwa and Balochistan, and in Gilgit-Baltistan and Azad Jammu and Kashmir, protect markhor. Female markhor are protected, and hunting needs special licences and permits.
+
+### People and markhor
+
+Reported problems include illegal hunting, loss of habitat, too many farm animals eating the same grass, and diseases passing from domestic goats to markhor. In some places, a very small number of trophy-size male markhor may be hunted with strict permits. Local communities receive **80% of the money**, which gives them a reason to protect markhor and stop poachers.
+
+### Words to know
+
+- **Habitat:** the natural home of an animal, where it finds food and shelter.
+- **Population:** how many animals of one kind are alive in a place.
+- **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
+- **IUCN Red List:** the world list that tells how much danger a species is in. **Near Threatened** means close to danger.
+- **CITES:** a world agreement that controls trade in wild animals and plants. **Appendix I** lists species threatened with extinction that are or may be affected by trade.
+- **Poaching:** illegal hunting or catching of wild animals.
+
+### Sources for the extended information
+
+- [IUCN Red List, markhor](https://www.iucnredlist.org/species/3787/97218336)
+- [Ahmad et al. 2022, flare-horned markhor study](https://www.mdpi.com/2071-1050/14/15/9567)
+- [Pakistan's report to CITES (12,000 in 2017)](https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf)
+- Sheikh & Molur (eds) 2004, *Status and Red List of Pakistan's Mammals*
+- [WWF-Pakistan](https://www.wwfpak.org/take_action/world_environment_day/)
+
 ## Sources
 
 - [IUCN Red List assessment](https://www.iucnredlist.org/species/3787/97218336)
