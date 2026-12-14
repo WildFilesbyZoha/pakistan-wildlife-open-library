@@ -75,9 +75,9 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/d-9O0mG6qYg" title="Markhor video by Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/1mslEAHydXk" title="The Markhor Climbs Walls" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Markhor: Pakistan's Spiral-Horned Mountain King, Wild Files by Zoha](https://youtu.be/d-9O0mG6qYg)
+[Markhor: Pakistan's Spiral-Horned Mountain King, Wild Files by Zoha](https://youtube.com/shorts/1mslEAHydXk)
 
 ## Cite this page
 
