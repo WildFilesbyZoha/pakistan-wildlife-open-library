@@ -1,5 +1,6 @@
 ---
 title: Indian Pangolin
+description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 # Indian Pangolin
 
@@ -28,6 +29,8 @@ The Indian pangolin is a shy mammal that looks unlike almost any other animal in
 The Indian pangolin has a small head, a long body and a thick, muscular tail. Overlapping scales cover its back, sides and tail. The scales are made of keratin, the same material as human nails and hair. They are not bone, and they do not give any proven medicine, despite false claims in illegal trade. The pangolin's belly has softer skin and hair, so rolling into a ball protects it. It has strong front legs with large claws for digging into hard earth and termite mounds. Its eyesight is poor, but its sense of smell is excellent. It has no teeth. Instead, it uses a very long, sticky tongue to collect insects.
 
 ## Where it lives in Pakistan
+
+**Where in Pakistan:** Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan
 
 Indian pangolins live in dry hills, scrub, grassland and open forest areas. In Pakistan they are found in parts of Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan, including foothills and dry lowlands where ants and termites are common. They dig burrows in the ground, or use burrows made by other animals, and rest inside during the day. A good pangolin home needs soft enough soil for digging, plenty of ants and termites, and safety from people and dogs. As land is cleared for farming, housing and roads, quiet habitat becomes harder for pangolins to find.
 
@@ -70,4 +73,10 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Watch
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/jD9dC7Hk4cI" title="Indian Pangolin video by Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+
 [The Armoured Pangolin of Pakistan, Wild Files by Zoha](https://www.youtube.com/watch?v=jD9dC7Hk4cI)
+
+## Cite this page
+
+Niaz, Z. (2026). Indian Pangolin. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html
