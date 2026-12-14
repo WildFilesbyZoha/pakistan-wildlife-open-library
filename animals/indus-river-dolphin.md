@@ -64,6 +64,58 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 - Barrages divide its river home into sections.
 - The IUCN lists it as Endangered.
 
+## Extended information for students
+
+**Last updated:** 14 December 2026
+
+The Indus river dolphin (*Platanista minor*) is Pakistan's national mammal.
+
+### Where it lives in Pakistan
+
+Almost all of these dolphins in the world live in Pakistan, in the Indus River. A very small group, fewer than 10, lives in India's Beas River.
+
+Long ago, this dolphin lived in about 3,500 km of the Indus and its joining rivers. Since the 1870s, the river range it really uses has become about 80% smaller. Barrages mostly split the river into separate groups. Dolphins may pass downstream through barrage gates, but swimming back upstream is unlikely.
+
+The three largest groups live between Chashma and Taunsa barrages, between Taunsa and Guddu barrages, and between Guddu and Sukkur barrages. The Guddu–Sukkur group is the largest. A much smaller group was recorded below Sukkur Barrage in 2010, but its present number is not verified.
+
+### Its home (habitat)
+
+It lives only in fresh river water, mostly in the deepest part of the main river. In the dry season, when water is low, dolphins gather in the deep places that remain. They eat fish, including catfish and carp, and also prawns.
+
+### How many are left? (population)
+
+Scientists estimated **1,987 dolphins in 2017** in the three largest groups: 188 between Chashma and Taunsa, 660 between Taunsa and Guddu, and 1,139 between Guddu and Sukkur. The number has been increasing, and scientists link this recovery to protection, but about 2,000 dolphins is still a very small population.
+
+### Danger and legal protection
+
+On the world IUCN Red List, the Indus river dolphin is **Endangered** (2022), even though its number has been increasing in recent surveys. Scientists infer that its number fell by more than half since about 1967. Pakistan's national list of 2004 also called it **Endangered**.
+
+Sindh protected dolphins in 1972 and made the river between Guddu and Sukkur barrages a dolphin reserve in 1974. Today dolphins are protected animals under the laws of Sindh, Punjab and Khyber Pakhtunkhwa. The dolphin is also in CITES Appendix I.
+
+### People and dolphins
+
+Barrages mostly block the dolphins' movement and reduce water flow. Sometimes dolphins swim into farm canals and get trapped when the canals are drained for cleaning. From 1992 to January 2021, 194 trapped dolphins were reported and 163 were rescued and put back in the river. Fishing nets, poison fishing, electric fishing and dirty water from cities and factories also harm dolphins.
+
+Near Sukkur, visitors can watch dolphins from boats, and this brings income to fishing families. Protecting the dolphin also means keeping the Indus River healthy for fish and for people.
+
+### Words to know
+
+- **Habitat:** the natural home of an animal, where it finds food and shelter.
+- **Population:** how many animals of one kind are alive in a place.
+- **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
+- **Barrage:** a low dam across a river that controls water for farms.
+- **Subpopulation:** one separate group of a species, mostly cut off from other groups.
+- **IUCN Red List:** the world list that tells how much danger a species is in. **Endangered** means in greater danger.
+- **CITES:** a world agreement that controls trade in wild animals and plants. **Appendix I** lists species threatened with extinction that are or may be affected by trade.
+
+### Sources for the extended information
+
+- [IUCN Red List, Indus river dolphin](https://www.iucnredlist.org/species/41757/243168232/pdf)
+- [Aisha et al. 2025, dolphin population study](https://research-repository.st-andrews.ac.uk/handle/10023/33256)
+- [WWF, 2017 dolphin survey](https://wwf.panda.org/?318636/Signs-of-hope-as-population-of-endangered-Indus-River-dolphin-jumps-in-Pakistan)
+- Sheikh & Molur (eds) 2004, *Status and Red List of Pakistan's Mammals*
+- [Embassy of Pakistan, basic facts](https://www.pakistanembassy.dk/about-pakistan/basic-facts/)
+
 ## Sources
 
 - [IUCN Red List assessment](https://www.iucnredlist.org/species/41757/243168232)
