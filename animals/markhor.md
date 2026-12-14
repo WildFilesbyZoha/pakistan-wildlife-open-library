@@ -1,5 +1,6 @@
 ---
 title: Markhor
+description: "Markhor Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 # Markhor
 
@@ -29,6 +30,8 @@ A male markhor is big and strong, with long hair on his neck and chest and a bea
 
 ## Where it lives in Pakistan
 
+**Where in Pakistan:** Gilgit-Baltistan, Khyber Pakhtunkhwa, Balochistan
+
 Markhors live in rocky mountains in the north and west of Pakistan. They are found in parts of Gilgit-Baltistan, Khyber Pakhtunkhwa and Balochistan, including high valleys, steep slopes, cliffs and dry hills with scattered trees and shrubs. Places such as Chitral are well known for markhors. In summer they may move higher up the mountains to find fresh grass. In winter, deep snow can push them down to lower slopes where food is easier to reach. They need quiet places with rocks for safety, plants for food and water nearby. If people disturb them too much, they move away to harder and safer ground.
 
 ## Food
@@ -38,6 +41,8 @@ Markhors are plant eaters. They graze on grasses and herbs, and they also browse
 ## Behaviour and life
 
 Female markhors usually live in small groups with their young. Young males may also stay near these groups for some time. Older males often live alone or in small male groups for much of the year. In the breeding season in winter, males join the females and may fight each other by pushing and clashing horns. Markhors are careful animals. They watch and listen for danger, and if they sense a predator, they run toward steep rocks. Snow leopards, wolves and lynx can hunt markhors, especially young or weak animals. Living on cliffs gives markhors a good chance to escape.
+
+
 
 ## Young ones
 
@@ -70,4 +75,10 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 ## Watch
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/d-9O0mG6qYg" title="Markhor video by Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+
 [Markhor: Pakistan's Spiral-Horned Mountain King, Wild Files by Zoha](https://youtu.be/d-9O0mG6qYg)
+
+## Cite this page
+
+Niaz, Z. (2026). Markhor. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html
