@@ -1,5 +1,6 @@
 ---
 title: Snow Leopard
+description: "Snow Leopard Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 # Snow Leopard
 
@@ -28,6 +29,8 @@ The snow leopard is a beautiful wild cat of Asia's high mountains. People someti
 A snow leopard has thick, pale grey or creamy fur with dark spots and ring-shaped markings called rosettes. The fur is very thick, which protects the cat from cold wind and snow. Its paws are large and wide, like natural snow shoes, and they help it walk on snow without sinking too much. The tail is long and thick. It helps the snow leopard balance on steep rocks, and the cat can wrap it around its body for warmth when resting. Snow leopards have a broad chest and strong legs for climbing and jumping. Their eyes are pale, and their ears are small and rounded, which helps reduce heat loss in cold air.
 
 ## Where it lives in Pakistan
+
+**Where in Pakistan:** Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir
 
 In Pakistan, snow leopards live in the high mountains of the north. They are found in Gilgit-Baltistan and in parts of Khyber Pakhtunkhwa and Azad Jammu and Kashmir, in the Karakoram, Hindu Kush and western Himalaya ranges. Their home is steep and rocky, with cliffs, narrow valleys, alpine meadows and areas above the tree line. They need large, quiet areas where wild prey such as ibex and markhor can live. Snow leopards move with the seasons and follow their prey. In winter they may come lower, closer to villages, which can bring them near livestock and people.
 
@@ -70,4 +73,10 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 ## Watch
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Snow Leopard video by Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+
 [The Snow Leopard of the Karakoram, Wild Files by Zoha](https://youtu.be/X5IVynwpk8Q)
+
+## Cite this page
+
+Niaz, Z. (2026). Snow Leopard. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html
