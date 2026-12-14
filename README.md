@@ -17,7 +17,7 @@ More animals are added as their Wild Files by Zoha videos are published. Nothing
 
 ## How to use this library
 
-Schools, universities and students may use these pages free of charge for learning and teaching, with credit to Pakistan Wildlife Open Library by Zoha Niaz.
+Schools, universities and students may use these pages free of charge for learning and teaching, with credit to Pakistan Wildlife Open Library by Zoha Niaz. The text is shared under CC BY 4.0 with credit to Pakistan Wildlife Open Library by Zoha Niaz.
 
 ## A note on honesty
 
