@@ -64,6 +64,53 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - It is mostly active at night.
 - The IUCN lists it as Endangered.
 
+## Extended information for students
+
+**Last updated:** 14 December 2026
+
+The Indian pangolin (*Manis crassicaudata*) is the only pangolin recorded in Pakistan. It is a night animal covered in hard scales.
+
+### Where it lives in Pakistan
+
+It has been recorded in all four provinces, Azad Jammu and Kashmir and Islamabad, but records come from small, separate areas. Many old records do not prove it still lives in every place named. No verified record from Gilgit-Baltistan was found for this page.
+
+### Its home (habitat)
+
+It lives in varied places, often dry ones, including thorn forest, foothills, open grassland, desert and sometimes land near villages. It digs burrows in loose soil and rests there in the day. At night it searches for ants and termites to eat.
+
+### How many are left? (population)
+
+No reliable total number for Pakistan is known. WWF-Pakistan said in February 2025 that exact numbers are hard to know, but the population has fallen greatly. In the Potohar region, the pangolin has disappeared from about 80% of its former range there.
+
+### Danger and legal protection
+
+On the world IUCN Red List, the Indian pangolin is **Endangered** (2019). Scientists suspect its number may fall by about half over the next three generations because people kill it for its meat and scales. Pakistan's national list of 2004 called it **Vulnerable** inside Pakistan. That list is old, so it shows the past, not today.
+
+Pangolins are protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place. Since 2017 the pangolin has been in CITES Appendix I, so selling pangolins or their scales across countries for money is generally not allowed.
+
+### People and pangolins
+
+The pangolin can help people. It eats ants and termites, so it can work like a natural pest controller for farms and forests. Its digging mixes the soil, and its old burrows can shelter other small animals.
+
+One of the biggest dangers is poaching for meat and scales. Scales are sold illegally in other countries, and meat is also used locally. Farming, building and cutting forests can destroy parts of its home.
+
+### Words to know
+
+- **Habitat:** the natural home of an animal, where it finds food and shelter.
+- **Population:** how many animals of one kind are alive in a place.
+- **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
+- **IUCN Red List:** the world list that tells how much danger a species is in. **Vulnerable** means in danger. **Endangered** means in greater danger.
+- **CITES:** a world agreement that controls trade in wild animals and plants. **Appendix I** lists species threatened with extinction that are or may be affected by trade.
+- **Poaching:** illegal hunting or catching of wild animals.
+
+### Sources for the extended information
+
+- [IUCN Red List, Indian pangolin](https://www.iucnredlist.org/species/12761/123583998)
+- [WWF-Pakistan, pangolin page](https://www.wwfpak.org/our_work_/biodiversity/pangolin_/)
+- [WWF-Pakistan statement, February 2025](https://www.wwfbhutan.org.bt/?390818/WWF-Pakistan-urges-immediate-action-to-save-pangolins)
+- Sheikh & Molur (eds) 2004, *Status and Red List of Pakistan's Mammals*
+- [Mahmood et al. 2019, Potohar Plateau study](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2B7DF0A95E036E26F36602B513633493/S0030605317000023a.pdf/distribution_and_illegal_killing_of_the_endangered_indian_pangolin_manis_crassicaudata_on_the_potohar_plateau_pakistan.pdf)
+
 ## Sources
 
 - [IUCN Red List assessment](https://www.iucnredlist.org/species/12761/123583998)
