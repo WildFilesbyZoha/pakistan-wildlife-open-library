@@ -1,5 +1,6 @@
 ---
 title: Indus River Dolphin
+description: "Indus River Dolphin Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 # Indus River Dolphin
 
@@ -28,6 +29,8 @@ The Indus river dolphin is one of Pakistan's most special animals. It is a fresh
 The Indus river dolphin has a long, narrow snout, also called a rostrum, with many sharp teeth. Its body is smooth and grey-brown. It has a small ridge on its back instead of a tall dorsal fin like many sea dolphins. Its flippers are broad, and its tail fluke is strong for swimming in river currents. The eyes are very small. The dolphin can tell light from dark, but it cannot form clear pictures like we do. Its blowhole is on top of its head, so it must come to the surface to breathe. People often see only a small part of its back and head as it rises, breathes and dives again.
 
 ## Where it lives in Pakistan
+
+**Where in Pakistan:** Sindh, Punjab
 
 Indus river dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, in the protected Indus Dolphin Reserve between the Guddu and Sukkur barrages. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
 
@@ -70,4 +73,10 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 ## Watch
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/TcPAd2QPCio" title="Indus River Dolphin video by Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+
 [The Blind Dolphin of the Indus, Wild Files by Zoha](https://www.youtube.com/watch?v=TcPAd2QPCio)
+
+## Cite this page
+
+Niaz, Z. (2026). Indus River Dolphin. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indus-river-dolphin.html
