@@ -12,6 +12,9 @@ Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by 
 - [Snow Leopard](animals/snow-leopard.md), the ghost cat of the high mountains
 - [Indus River Dolphin](animals/indus-river-dolphin.md), the blind dolphin of the Indus
 - [Indian Pangolin](animals/indian-pangolin.md), the shy animal covered in scales
+- [Caracal](animals/caracal.md), the tufted-eared wild cat of dry hills and deserts
+- [Himalayan Brown Bear](animals/himalayan-brown-bear.md), the great bear of Deosai and the high mountains
+- [Greater Flamingo](animals/greater-flamingo.md), the pink wading bird of Pakistan's wetlands and coast
 
 More animals are added as their Wild Files by Zoha videos are published. Nothing appears here before it appears on YouTube.
 
