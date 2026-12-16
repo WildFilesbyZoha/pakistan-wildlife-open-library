@@ -1,0 +1,95 @@
+---
+title: Himalayan Brown Bear
+description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
+---
+
+# Himalayan Brown Bear
+
+**Scientific name:** *Ursus arctos isabellinus* Horsfield, 1826
+**Urdu name:** ہمالیائی بھورا ریچھ
+**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies is Critically Endangered in Pakistan in the national Red List of mammals (Sheikh & Molur 2004). These are two different lists.
+
+## Classification
+
+| Rank | Scientific classification |
+| --- | --- |
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Carnivora |
+| Family | Ursidae |
+| Genus | *Ursus* |
+| Species | *Ursus arctos* |
+| Subspecies | *Ursus arctos isabellinus* |
+
+## About
+
+The Himalayan brown bear is a subspecies of the brown bear. It is the brown bear found in Pakistan. It lives high in the northern mountains, where winters are long and cold. Brown bears as a whole species are listed as Least Concern in the world, but in Pakistan this bear is in serious danger because very few are left and they live in small, separate groups.
+
+## Appearance
+
+This bear has a thick coat. It is often sandy brown to reddish brown, but the colour can vary. The thick fur helps it survive cold mountain weather. Males are larger than females. It has strong legs and long claws, which help it dig for food.
+
+## Where it lives in Pakistan
+
+**Where in Pakistan:** Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir (northern mountains)
+
+In Pakistan, brown bears live in the Himalaya, Karakoram and Hindu Kush mountain ranges. In the Himalaya, they mainly use high areas, about 2,600 to 5,000 metres above sea level. Alpine meadows are a main summer habitat. In spring and autumn, blue pine forests are also important.
+
+An important home of this bear is Deosai National Park in Gilgit-Baltistan. Deosai is a high, open plateau. It was declared a national park in 1993, mainly to protect this bear.
+
+In a 2007 study, Deosai was the only stable brown bear population in Pakistan. Other small groups were reported in places such as Minimerg, Nanga Parbat, Central Karakoram, Khunjerab, Ghizer, Karambar, Tirch Mir, Kaghan and the Neelam Valley. That study estimated about 150 to 200 bears in all of Pakistan, based on 2006 data. That is an old estimate, not today's exact count.
+
+Surveys have also counted bears in Deosai. In 2006, researchers counted 43 bears in Deosai National Park. In a 2022 survey, the Gilgit-Baltistan government estimated about 66 bears in Deosai National Park and its nearby buffer valleys, with a likely range of 58 to 77. Numbers are estimates, so they should be read with care.
+
+## Food
+
+The Himalayan brown bear eats both plants and animals. In Deosai, researchers found it eats more than 50 kinds of plants. There, grasses and sedges make up most of its food. It also eats insects, rodents and larger hoofed animals. Golden marmots are its main meat food in Deosai.
+
+## Behaviour and life
+
+Brown bears are generally solitary. Mothers stay with their cubs for several years. Around Deosai, bears usually sleep through winter in dens in the surrounding valleys. This winter sleep is often called hibernation. They come to Deosai in June and leave in early October, when snow returns.
+
+## Young ones
+
+Brown bear cubs are born in winter, from January to March, while the mother is in her den. In Deosai, where bears were followed from 1993 to 2006, mothers had very few cubs. Litters seen after the family left the den averaged 1.33 cubs, and mothers had a litter only about once every 5.7 years on average. This slow birth rate can make recovery slow.
+
+## Threats
+
+A 2007 study reported many dangers for this bear in Pakistan. Its habitat was being lost and broken into small pieces. A growing human population, expanding infrastructure and more livestock were putting pressure on alpine pastures. Bears were poached for body parts and cubs, including for bear baiting, and unmanaged tourism was also a threat. That study reported bears as legally protected under the three wildlife laws then in force in northern Pakistan. Current law text for each region is not verified yet on this page. This subspecies is also listed in Appendix I of CITES, so commercial international trade in it is generally banned.
+
+## How people can help
+
+Do not buy bear parts or products made from bears. Do not support bear baiting or keeping cubs as pets. If you visit Deosai, follow park rules, keep distance from bears, and do not leave food or litter. Support local communities and park staff who protect these mountains.
+
+## Quick facts
+
+- Group: mammal, bear family.
+- Habitat: alpine meadows and mountain forests; in the Himalaya, mainly 2,600 to 5,000 metres.
+- Food: mostly plants, plus insects, marmots and other animal food.
+- Young: litters averaged 1.33 cubs in the Deosai study, about once every 5.7 years.
+- Pakistan total today: not verified yet. The 150 to 200 figure is an old estimate based on 2006 data.
+- World status: brown bear species Least Concern (IUCN, assessed 2016).
+- Pakistan status: Critically Endangered (national Red List, 2004).
+- CITES: Appendix I for this subspecies.
+
+## Sources
+
+- McLellan, B. N. et al. 2017. *Ursus arctos*. The IUCN Red List of Threatened Species. https://www.iucnredlist.org/species/41688/121229971/pdf
+- Nawaz, M. A. 2007. Status of the brown bear in Pakistan. *Ursus* 18(1): 89-100. https://www.bearbiology.org/download/status-of-the-brown-bear-in-pakistan/
+- Nawaz, M. A., Swenson, J. E. & Zakaria, V. 2008. Pragmatic management increases a flagship species, the Himalayan brown bears, in Pakistan's Deosai National Park. *Biological Conservation* 141: 2230-2241.
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
+- Nawaz, M. A. et al. 2019. Diet of the brown bear in Himalaya. *PLOS ONE*. https://pmc.ncbi.nlm.nih.gov/articles/PMC6932756/
+- Abbas, S. N. et al. 2022. Status and Distribution of Himalayan Brown Bear in Deosai National Park and its Buffer Valleys, Gilgit-Baltistan (Survey Report 2022). Forest, Wildlife and Parks Department, Government of Gilgit-Baltistan. https://www.researchgate.net/publication/363295854_Status_and_Distribution_of_Himalayan_Brown_Bear_In_Deosai_National_Park_and_its_Buffer_Valleys_Gilgit-Baltistan_Survey_Report_2022
+- Animal Diversity Web. *Ursus arctos*. https://animaldiversity.org/accounts/Ursus_arctos/
+- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
+
+## Watch
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="Wild Files by Zoha brown bear video" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+
+[Wild Files by Zoha brown bear video](https://youtube.com/shorts/qUsM78AMmZ4)
+
+## Cite this page
+
+Niaz, Z. (2026). Himalayan Brown Bear. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html
