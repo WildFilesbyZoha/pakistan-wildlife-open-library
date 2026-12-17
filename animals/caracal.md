@@ -12,7 +12,7 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 
 ## Urdu summary
 
-سیاہ گوش پاکستان کی مقامی جنگلی بلی ہے، جس کے لمبے کانوں پر کالے گچھے ہوتے ہیں۔ یہ خشک اور کھلے علاقوں میں رہتی ہے۔ یہ گوشت خور ہے اور زیادہ تر چوہوں، خرگوشوں اور پرندوں کا شکار کرتی ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">سیاہ گوش پاکستان کی مقامی جنگلی بلی ہے، جس کے لمبے کانوں پر کالے گچھے ہوتے ہیں۔ یہ خشک اور کھلے علاقوں میں رہتی ہے۔ یہ گوشت خور ہے اور زیادہ تر چوہوں، خرگوشوں اور پرندوں کا شکار کرتی ہے۔</p>
 
 ## Classification
 
@@ -93,7 +93,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 - Young ones: 1 to 6 kittens, usually no more than 3 in the wild
 - Global IUCN status: Least Concern (IUCN, published 2016, assessed 9 May 2014; this assessment needs updating)
 - Pakistan status: Critically Endangered in the 2004 national assessment of Pakistan's mammals
-- Population in Pakistan: Not verified yet; there is no exact count
+- Population in Pakistan: No exact count is known
 - CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations
 - Legal protection: Protected animal in Sindh under the 2020 Sindh Act; this page does not list every province's current law text
 
@@ -129,9 +129,11 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="The Caracal Vanishes in the Desert and Comes Back | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Pakistan's Rarest Cat: The Caracal's Fight to Survive | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Caracal Vanishes in the Desert and Comes Back \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
+[Pakistan's Rarest Cat: The Caracal's Fight to Survive \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

@@ -12,7 +12,7 @@ description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conserv
 
 ## Urdu summary
 
-برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتی ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتی ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتی ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتی ہے۔</p>
 
 ## Classification
 
@@ -132,9 +132,11 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Snow Leopard: The Ghost Cat of the Karakoram | Crime Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Snow Leopard: The Ghost Cat Nobody Ever Sees | Pakistan's Hidden Predator" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Snow Leopard: The Ghost Cat of the Karakoram \| Crime Files](https://youtu.be/X5IVynwpk8Q)
+[Snow Leopard: The Ghost Cat Nobody Ever Sees \| Pakistan's Hidden Predator](https://youtu.be/X5IVynwpk8Q)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

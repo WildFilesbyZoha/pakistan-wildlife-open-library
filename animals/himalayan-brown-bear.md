@@ -12,7 +12,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 ## Urdu summary
 
-ہمالیائی بھورا ریچھ موٹی کھال اور لمبے پنجوں والا بڑا ریچھ ہے۔ یہ پاکستان کے شمالی پہاڑوں میں رہتا ہے اور دیوسائی نیشنل پارک اس کا ایک اہم گھر ہے۔ یہ زیادہ تر پودے کھاتا ہے، لیکن کیڑے، کترنے والے جانور اور سنہری مارموٹ بھی کھاتا ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">ہمالیائی بھورا ریچھ موٹی کھال اور لمبے پنجوں والا بڑا ریچھ ہے۔ یہ پاکستان کے شمالی پہاڑوں میں رہتا ہے اور دیوسائی نیشنل پارک اس کا ایک اہم گھر ہے۔ یہ زیادہ تر پودے کھاتا ہے، لیکن کیڑے، کترنے والے جانور اور سنہری مارموٹ بھی کھاتا ہے۔</p>
 
 ## Classification
 
@@ -98,7 +98,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 - Young ones: Litters averaged 1.33 cubs in the Deosai study, about once every 5.7 years
 - Global IUCN status: Least Concern for the brown bear species (IUCN, assessed 2016, published 2017)
 - Pakistan status: Critically Endangered for this subspecies in the national Red List of mammals (2004)
-- Population in Pakistan: Not verified yet; the 150 to 200 figure is an old estimate based on 2006 data
+- Population in Pakistan: No exact total today; the 150 to 200 figure is an old estimate based on 2006 data
 - CITES: Appendix I for this subspecies
 - Legal protection: Reported as legally protected under the three wildlife laws then in force in northern Pakistan in a 2007 study; this page does not list the current law text for each region
 
@@ -134,9 +134,11 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="Himalayan Brown Bear: The King of Deosai | Crime Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="Pakistan's Last Brown Bears Are Running Out of Time | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Himalayan Brown Bear: The King of Deosai \| Crime Files](https://youtube.com/shorts/qUsM78AMmZ4)
+[Pakistan's Last Brown Bears Are Running Out of Time \| Hidden Files](https://youtube.com/shorts/qUsM78AMmZ4)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

@@ -12,7 +12,7 @@ description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakis
 
 ## Urdu summary
 
-ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پاکستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پاکستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔</p>
 
 ## Classification
 
@@ -97,7 +97,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - Young ones: Usually one baby at a time
 - Global IUCN status: Endangered (2019)
 - Pakistan status: Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
-- Population in Pakistan: Not verified yet; no reliable total number is known
+- Population in Pakistan: No reliable total number is known
 - CITES: Appendix I since 2017; selling pangolins or their scales across countries for money is generally not allowed
 - Legal protection: Protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place
 
@@ -131,9 +131,11 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="Who Is Killing the Pangolin? | Crime Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="The Indian Pangolin Is Being Stolen Alive for Its Scales | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Who Is Killing the Pangolin? \| Crime Files](https://youtu.be/ZFqSb3DCPa0)
+[The Indian Pangolin Is Being Stolen Alive for Its Scales \| Hidden Files](https://youtu.be/ZFqSb3DCPa0)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

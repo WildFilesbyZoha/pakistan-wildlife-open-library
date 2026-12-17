@@ -12,7 +12,7 @@ description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Fre
 
 ## Urdu summary
 
-مارخور پاکستان کا قومی جانور ہے اور نر کے لمبے سینگ بل کھاتے ہوئے اوپر اٹھتے ہیں۔ یہ گلگت بلتستان، خیبر پختونخوا اور بلوچستان کے پہاڑوں میں رہتا ہے اور کھڑی چٹانوں پر چڑھنے میں ماہر ہے۔ یہ گھاس، پتے، ٹہنیاں اور جھاڑیاں کھاتا ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">مارخور پاکستان کا قومی جانور ہے اور نر کے لمبے سینگ بل کھاتے ہوئے اوپر اٹھتے ہیں۔ یہ گلگت بلتستان، خیبر پختونخوا اور بلوچستان کے پہاڑوں میں رہتا ہے اور کھڑی چٹانوں پر چڑھنے میں ماہر ہے۔ یہ گھاس، پتے، ٹہنیاں اور جھاڑیاں کھاتا ہے۔</p>
 
 ## Classification
 
@@ -135,9 +135,11 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/1mslEAHydXk" title="The Markhor Climbs Walls | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/1mslEAHydXk" title="The Markhor Climbs Vertical Walls | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Markhor Climbs Walls \| Hidden Files](https://youtube.com/shorts/1mslEAHydXk)
+[The Markhor Climbs Vertical Walls \| Hidden Files](https://youtube.com/shorts/1mslEAHydXk)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

@@ -12,7 +12,7 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 
 ## Urdu summary
 
-بڑا راج ہنس لمبی ٹانگوں، لمبی گردن اور نیچے کی طرف مڑی ہوئی چونچ والا آبی پرندہ ہے۔ یہ پاکستان کے ساحلی علاقوں اور اندرونِ ملک کی نمکین جھیلوں میں پایا جاتا ہے۔ یہ کم گہرے نمکین پانی یا کیچڑ میں چونچ سے چھوٹے جانور اور کائی چھان کر کھاتا ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">بڑا راج ہنس لمبی ٹانگوں، لمبی گردن اور نیچے کی طرف مڑی ہوئی چونچ والا آبی پرندہ ہے۔ یہ پاکستان کے ساحلی علاقوں اور اندرونِ ملک کی نمکین جھیلوں میں پایا جاتا ہے۔ یہ کم گہرے نمکین پانی یا کیچڑ میں چونچ سے چھوٹے جانور اور کائی چھان کر کھاتا ہے۔</p>
 
 ## Classification
 
@@ -93,7 +93,7 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 - Young ones: Usually one egg; incubation about 27 to 31 days
 - Global IUCN status: Least Concern, assessed by BirdLife International in 2018, published in 2019
 - Pakistan status: No verified Pakistan status is stated on this page
-- Population in Pakistan: Not verified yet; site counts are not a national total
+- Population in Pakistan: No national total is given here; site counts are not a national total
 - CITES: Appendix II; international trade in flamingos is controlled
 - Legal protection: All flamingos are protected animals in Sindh under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule
 
@@ -137,6 +137,8 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/eaZ8m-3OYzA" title="Flamingos Turn Karachi Pink Every Winter | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
 [Flamingos Turn Karachi Pink Every Winter \| Hidden Files](https://youtube.com/shorts/eaZ8m-3OYzA)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 

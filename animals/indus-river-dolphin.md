@@ -12,7 +12,7 @@ description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conserva
 
 ## Urdu summary
 
-بھلن لمبی تنگ تھوتھنی اور بہت چھوٹی آنکھوں والی میٹھے پانی کی ڈولفن ہے۔ یہ سندھ اور پنجاب میں دریائے سندھ کے حصوں میں رہتی ہے اور گدلے پانی میں آواز کی بازگشت سے راستہ تلاش کرتی ہے۔ یہ مچھلی، جھینگے اور دوسرے چھوٹے دریائی جانور کھاتی ہے۔
+<p dir="rtl" lang="ur" style="text-align:right;">بھلن لمبی تنگ تھوتھنی اور بہت چھوٹی آنکھوں والی میٹھے پانی کی ڈولفن ہے۔ یہ سندھ اور پنجاب میں دریائے سندھ کے حصوں میں رہتی ہے اور گدلے پانی میں آواز کی بازگشت سے راستہ تلاش کرتی ہے۔ یہ مچھلی، جھینگے اور دوسرے چھوٹے دریائی جانور کھاتی ہے۔</p>
 
 ## Classification
 
@@ -139,6 +139,8 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/TcPAd2QPCio" title="The Indus River Dolphin Is Blind and Hunts Only by Sound | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
 [The Indus River Dolphin Is Blind and Hunts Only by Sound \| Hidden Files](https://youtu.be/TcPAd2QPCio)
+
+Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
