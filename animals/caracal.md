@@ -130,7 +130,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="The Caracal Vanishes in the Desert and Comes Back | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Caracal Vanishes in the Desert and Comes Back | Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
+[The Caracal Vanishes in the Desert and Comes Back \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
 
 ## Cite this page
 
