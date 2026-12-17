@@ -14,6 +14,26 @@ description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Fre
 
 <p dir="rtl" lang="ur" style="text-align:right;">مارخور پاکستان کا قومی جانور ہے اور نر کے لمبے سینگ بل کھاتے ہوئے اوپر اٹھتے ہیں۔ یہ گلگت بلتستان، خیبر پختونخوا اور بلوچستان کے پہاڑوں میں رہتا ہے اور کھڑی چٹانوں پر چڑھنے میں ماہر ہے۔ یہ گھاس، پتے، ٹہنیاں اور جھاڑیاں کھاتا ہے۔</p>
 
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
+
 ## Classification
 
 | Rank | Scientific classification |
@@ -40,13 +60,13 @@ A male markhor is big and strong, with long hair on his neck and chest and a bea
 
 **Where in Pakistan:** Gilgit-Baltistan, Khyber Pakhtunkhwa, Balochistan
 
-Markhors live in rocky mountains in the north and west of Pakistan. They are found in parts of Gilgit-Baltistan, Khyber Pakhtunkhwa and Balochistan, including high valleys, steep slopes, cliffs and dry hills with scattered trees and shrubs. Places such as Chitral are well known for markhors. In Khyber Pakhtunkhwa they live mainly in Chitral and Kohistan. In Gilgit-Baltistan they live in parts of Diamer, Astore, Gilgit and the Baltistan region, along the Indus River and the rivers that join it. In Balochistan, straight-horned markhor live in scattered mountains, including the Torghar Hills. They have also been reported in Azad Jammu and Kashmir, but their present number there is not verified. No present-day markhor population has been confirmed in Punjab or Sindh.
+Markhors live in rocky mountains in the north and west of Pakistan. They are found in parts of Gilgit-Baltistan, Khyber Pakhtunkhwa and Balochistan, including high valleys, steep slopes, cliffs and dry hills with scattered trees and shrubs. Chitral is well known for markhors. In Khyber Pakhtunkhwa they live mainly in Chitral and Kohistan. In Gilgit-Baltistan they live in parts of Diamer, Astore, Gilgit and the Baltistan region, along the Indus River and the rivers that join it. In Balochistan, straight-horned markhors live in scattered mountains, including the Torghar Hills. They have also been reported in Azad Jammu and Kashmir, but their present number there is not verified. No present-day markhor population has been confirmed in Punjab or Sindh.
 
 In summer they may move higher up the mountains to find fresh grass. In winter, deep snow can push them down to lower slopes where food is easier to reach. They need quiet places with rocks for safety, plants for food and water nearby. If people disturb them too much, they move away to harder and safer ground.
 
 ## Habitat
 
-Markhor live on steep, rocky mountains, mostly about 600 to 3,600 metres above sea level, and sometimes higher in summer. They use cliffs, open woodland, bushes and light forest with oak, pine, juniper and deodar trees. They rarely go above the tree line, where trees stop growing.
+Markhors live on steep, rocky mountains, mostly about 600 to 3,600 metres above sea level, and sometimes higher in summer. They use cliffs, open woodland, bushes and light forest with oak, pine, juniper and deodar trees. They rarely go above the tree line, where trees stop growing.
 
 ## Food
 
@@ -66,7 +86,7 @@ After the winter breeding season, female markhors give birth in spring, when fre
 
 There is no single exact count for all of Pakistan today. Two sourced estimates are shown here:
 
-- Pakistan told CITES the country had about **12,000 markhor in 2017**.
+- Pakistan reported about **12,000 markhor in 2017** to CITES.
 - A study in 2019–2021 estimated **7,579 flare-horned markhor in northern Pakistan only**.
 
 These numbers used different places and different methods, so they cannot be added together.
@@ -75,7 +95,7 @@ These numbers used different places and different methods, so they cannot be add
 
 On the world IUCN Red List, the markhor is **Near Threatened** (2015), and its numbers were increasing at that time. Inside Pakistan, an older national list (2004) called the flare-horned markhor **Endangered** and the straight-horned markhor **Vulnerable**. That list is old, so it shows the past, not today.
 
-The markhor is in CITES Appendix I. Pakistan is allowed a special quota of only **12 hunting trophies a year** to leave the country. Wildlife laws in Khyber Pakhtunkhwa and Balochistan, and in Gilgit-Baltistan and Azad Jammu and Kashmir, protect markhor. Female markhor are protected, and hunting needs special licences and permits.
+The markhor is in CITES Appendix I. Pakistan is allowed a special quota of only **12 hunting trophies a year** to leave the country. Wildlife laws in Khyber Pakhtunkhwa and Balochistan, and in Gilgit-Baltistan and Azad Jammu and Kashmir, protect markhor. Female markhors are protected, and hunting needs special licences and permits.
 
 ### People and this animal
 
@@ -127,8 +147,9 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 - Michel, S. & Rosen Michel, T. 2015. *Capra falconeri* (errata version published in 2016). The IUCN Red List of Threatened Species 2015: e.T3787A97218336. [https://www.iucnredlist.org/species/3787/97218336](https://www.iucnredlist.org/species/3787/97218336)
 - Ahmad et al. 2022. Density Pattern of Flare-Horned Markhor (*Capra falconeri*) in Northern Pakistan. *Sustainability* 14(15): 9567. [https://www.mdpi.com/2071-1050/14/15/9567](https://www.mdpi.com/2071-1050/14/15/9567)
-- Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47, including Pakistan's report of about 12,000 markhor in 2017. [https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf](https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47 (withdrawn proposal; cited here only for Pakistan's reported figure of about 12,000 markhor in 2017, not as the authority for the current quota). [https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf](https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf)
+- CITES. Resolution Conf. 10.15 (Rev. CoP14), Establishment of quotas for markhor hunting trophies: export quota of 12 hunting trophies from Pakistan per calendar year. [https://CITES.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf](https://CITES.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - WWF-Pakistan. World Environment Day 2022: The Magnificent Markhor. [https://www.wwfpak.org/take_action/world_environment_day/](https://www.wwfpak.org/take_action/world_environment_day/)
 - Animal Diversity Web. *Capra falconeri* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Capra_falconeri/](https://animaldiversity.org/accounts/Capra_falconeri/)
 - CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)

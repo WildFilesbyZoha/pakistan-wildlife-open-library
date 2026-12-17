@@ -14,6 +14,26 @@ description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakis
 
 <p dir="rtl" lang="ur" style="text-align:right;">ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پاکستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔</p>
 
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
+
 ## Classification
 
 | Rank | Scientific classification |
@@ -68,7 +88,7 @@ No reliable total number for Pakistan is known. Reporting in February 2025, quot
 
 On the world IUCN Red List, the Indian pangolin is **Endangered** (2019). Scientists suspect its number may fall by about half over the next three generations because people kill it for its meat and scales. Pakistan's national list of 2004 called it **Vulnerable** inside Pakistan. That list is old, so it shows the past, not today.
 
-Pangolins are protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place. Since 2017 the pangolin has been in CITES Appendix I, so selling pangolins or their scales across countries for money is generally not allowed.
+Pangolins are protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place. This page does not list the current law text for Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Azad Jammu and Kashmir and Islamabad, the places named in the distribution above. Since 2017 the pangolin has been in CITES Appendix I, so selling pangolins or their scales across countries for money is generally not allowed.
 
 ### People and this animal
 
@@ -99,7 +119,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - Pakistan status: Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
 - Population in Pakistan: No reliable total number is known
 - CITES: Appendix I since 2017; selling pangolins or their scales across countries for money is generally not allowed
-- Legal protection: Protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place
+- Legal protection: Protected under laws in several provinces and under Islamabad's law; this page does not list each place's current law text
 
 ## Words to know
 
@@ -123,7 +143,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. [https://www.iucnredlist.org/species/12761/123583998](https://www.iucnredlist.org/species/12761/123583998)
 - WWF-Pakistan. Pangolin (no date shown; accessed 17 December 2026). [https://www.wwfpak.org/our_work_/biodiversity/pangolin_/](https://www.wwfpak.org/our_work_/biodiversity/pangolin_/)
 - Lead Pakistan. 16 February 2025. Saving the most trafficked mammal - one pangolin at a time. Reporting quoting WWF-Pakistan. [https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/](https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - Mahmood, T. et al. 2019. Distribution and illegal killing of the Endangered Indian pangolin *Manis crassicaudata* on the Potohar Plateau, Pakistan. *Oryx* 53(1): 159–164. [https://doi.org/10.1017/S0030605317000023](https://doi.org/10.1017/S0030605317000023)
 - WWF. Pangolin (no date shown; accessed 17 December 2026). [https://www.worldwildlife.org/species/pangolin/](https://www.worldwildlife.org/species/pangolin/)
 - Animal Diversity Web. *Manis crassicaudata* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Manis_crassicaudata/](https://animaldiversity.org/accounts/Manis_crassicaudata/)
@@ -131,9 +151,9 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="The Indian Pangolin Is Being Stolen Alive for Its Scales | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="Who Is Killing the Pangolin? | Crime Files | The World's Most Trafficked Mammal" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Indian Pangolin Is Being Stolen Alive for Its Scales \| Hidden Files](https://youtu.be/ZFqSb3DCPa0)
+[Who Is Killing the Pangolin? \| Crime Files \| The World's Most Trafficked Mammal](https://youtu.be/ZFqSb3DCPa0)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 

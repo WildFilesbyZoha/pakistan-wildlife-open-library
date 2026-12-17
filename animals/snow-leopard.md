@@ -14,6 +14,26 @@ description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conserv
 
 <p dir="rtl" lang="ur" style="text-align:right;">برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتی ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتی ہے۔</p>
 
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
+
 ## Classification
 
 | Rank | Scientific classification |
@@ -125,7 +145,7 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - Alexander, J., Abbas, S., Bayandonoi, G., Dhendup, T., Dorji, R., Durbach, I., Poya Faryabi, S., Gurung, G., Gritsina, M., Grachev, A., Hunter, L., Jackson, R., Kachel, S., Karnaukhov, A., Khashbat, B., Kubanychbekov, Z., Kun, S., Liu, Y., Mallon, D., Moheb, Z., Pal, R., Phunjok Lama, R., Sharma, M., Shokirov, Q., Wei, C., Xiao, L., Zahler, P. & Zhumabay, G. 2026. *Panthera uncia*. The IUCN Red List of Threatened Species 2026: e.T22732A300410481. Assessed 29 March 2026, published 2026. [https://www.iucnredlist.org/species/22732/300410481](https://www.iucnredlist.org/species/22732/300410481)
 - Snow Leopard Trust. Pakistan's First Nationwide Snow Leopard Count Reveals Eye-Opening Results (no date shown; accessed 17 December 2026). [https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/](https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/)
 - Snow Leopard Foundation Pakistan. 2026. Snow Leopard Conservation in Pakistan. [https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/](https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - WWF-Pakistan. AI-powered camera traps bring humans and wildlife together in Gilgit-Baltistan (no date shown; accessed 17 December 2026). [https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan](https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan)
 - Animal Diversity Web. *Panthera uncia* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Panthera_uncia/](https://animaldiversity.org/accounts/Panthera_uncia/)
 - CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)

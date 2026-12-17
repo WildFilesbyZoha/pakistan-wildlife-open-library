@@ -14,6 +14,26 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 
 <p dir="rtl" lang="ur" style="text-align:right;">بڑا راج ہنس لمبی ٹانگوں، لمبی گردن اور نیچے کی طرف مڑی ہوئی چونچ والا آبی پرندہ ہے۔ یہ پاکستان کے ساحلی علاقوں اور اندرونِ ملک کی نمکین جھیلوں میں پایا جاتا ہے۔ یہ کم گہرے نمکین پانی یا کیچڑ میں چونچ سے چھوٹے جانور اور کائی چھان کر کھاتا ہے۔</p>
 
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
+
 ## Classification
 
 | Rank | Scientific classification |
@@ -40,7 +60,7 @@ An adult greater flamingo is pale pink or pinkish white. Its wing coverts are re
 
 They were recorded at Gwadar in Balochistan, including Shabi Estuary and Gurab, during a winter survey in 2017 and 2018, where researchers listed them as winter visitors. They have also been recorded at Miani Hor in Balochistan, at Keti Bunder in the Indus Delta in Sindh, and at Haleji Lake in Sindh. Greater flamingos also winter at inland salty wetlands in Punjab, such as the Uchalli Complex.
 
-They are often seen in winter. IUCN lists Pakistan as a resident country for this species, so they should not be called only winter visitors everywhere in Pakistan.
+They are often seen in winter, and some surveys list them as winter visitors at particular sites. IUCN lists Pakistan as a resident country for this species, but that listing alone does not prove year-round presence at every site. Breeding has been reported in Pakistan, as explained below, so the safest wording is site by site rather than calling them only winter visitors everywhere.
 
 ## Habitat
 
@@ -114,16 +134,16 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 
 1. Why do greater flamingos need a network of safe wetlands, not only one lake?
 2. How does the greater flamingo's bent bill help it feed?
-3. Why should flamingos not be called only winter visitors everywhere in Pakistan?
+3. Why is it safer to describe flamingo presence site by site in Pakistan?
 
 ## Sources
 
 - BirdLife International. *Phoenicopterus roseus*. The IUCN Red List of Threatened Species 2019, amended version of the 2018 assessment. [https://www.iucnredlist.org/species/22697360/155527405](https://www.iucnredlist.org/species/22697360/155527405)
-- Gabol, K. et al. 2018. Status and diversity of coastal avian fauna in Gwadar Peninsula, Balochistan. *Pakistan Journal of Marine Sciences* 27(2): 121–131. [https://www.researchgate.net/publication/340262201_STATUS_AND_DIVERSITY_OF_COASTAL_AVIAN_FAUNA_IN_GWADAR_PENINSULA_BALOCHISTAN](https://www.researchgate.net/publication/340262201_STATUS_AND_DIVERSITY_OF_COASTAL_AVIAN_FAUNA_IN_GWADAR_PENINSULA_BALOCHISTAN)
-- Ali, A., Altaf, M. and Khan, M. S. H. 2016. Winter survey of birds at Keti Bunder, district Thatta, Pakistan. *Punjab University Journal of Zoology* 31(2): 203–208. [https://www.researchgate.net/publication/327386352_Winter_survey_of_birds_at_Keti_Bunder_district_Thatha_Pakistan](https://www.researchgate.net/publication/327386352_Winter_survey_of_birds_at_Keti_Bunder_district_Thatha_Pakistan)
-- Khan, M. Z. et al. 2012. Effects of environmental pollution on aquatic vertebrates and inventories of Haleji and Keenjhar Lakes: Ramsar sites. *Canadian Journal of Pure and Applied Sciences* 6(1): 1759–1783. [https://www.researchgate.net/publication/257940822_Effects_of_environmental_pollution_on_aquatic_vertebrates_and_inventories_of_Haleji_and_Keenjhar_Lakes_Ramsar_sites](https://www.researchgate.net/publication/257940822_Effects_of_environmental_pollution_on_aquatic_vertebrates_and_inventories_of_Haleji_and_Keenjhar_Lakes_Ramsar_sites)
+- Gabol, K. et al. 2018. Status and diversity of coastal avian fauna in Gwadar Peninsula, Balochistan. *Pakistan Journal of Marine Sciences* 27(2): 121–131. [http://hdl.handle.net/1834/40832](http://hdl.handle.net/1834/40832)
+- Ali, A., Altaf, M. and Khan, M. S. H. 2016. Winter survey of birds at Keti Bunder, district Thatta, Pakistan. *Punjab University Journal of Zoology* 31(2): 203–208. [https://researcherslinks.com/articles/winter-survey-1911](https://researcherslinks.com/articles/winter-survey-1911)
+- Khan, M. Z. et al. 2012. Effects of environmental pollution on aquatic vertebrates and inventories of Haleji and Keenjhar Lakes: Ramsar sites. *Canadian Journal of Pure and Applied Sciences* 6(1): 1759–1783.
 - Karim, S. I. 1985. Breeding evidence of flamingos (*Phoenicopterus roseus*) in mudflats beyond Golarchi, District Badin (Sind). *Records of the Zoological Survey of Pakistan* 10(1 and 2): 121. [https://agris.fao.org/search/en/records/64735b7208fd68d546027d94](https://agris.fao.org/search/en/records/64735b7208fd68d546027d94)
-- Begum, A. et al. 2016. Distribution, status and current trends in the population of coastal birds of Balochistan. *Canadian Journal of Pure and Applied Sciences* 10(2): 3853–3864. [https://www.researchgate.net/publication/303759069_DISTRIBUTION_STATUS_AND_CURRENT_TRENDS_IN_THE_POPULATION_OF_COASTAL_BIRDS_OF_BALOCHISTAN](https://www.researchgate.net/publication/303759069_DISTRIBUTION_STATUS_AND_CURRENT_TRENDS_IN_THE_POPULATION_OF_COASTAL_BIRDS_OF_BALOCHISTAN)
+- Begum, A. et al. 2016. Distribution, status and current trends in the population of coastal birds of Balochistan. *Canadian Journal of Pure and Applied Sciences* 10(2): 3853–3864.
 - Animal Diversity Web. *Phoenicopterus roseus* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Phoenicopterus_roseus/](https://animaldiversity.org/accounts/Phoenicopterus_roseus/)
 - BirdLife International, species factsheet, Greater Flamingo *Phoenicopterus roseus* (appearance and size) (no date shown; accessed 17 December 2026). [https://datazone.birdlife.org/species/factsheet/greater-flamingo-phoenicopterus-roseus](https://datazone.birdlife.org/species/factsheet/greater-flamingo-phoenicopterus-roseus)
 - WWF-Pakistan. Miani Hor declared third Marine Protected Area in Pakistan, 2025. [https://www.wwfpak.org/?392737/Miani-Hor-Declared-Third-Marine-Protected-Area-in-Pakistan](https://www.wwfpak.org/?392737/Miani-Hor-Declared-Third-Marine-Protected-Area-in-Pakistan)

@@ -7,12 +7,32 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 **Scientific name:** *Ursus arctos isabellinus*
 **Urdu name:** ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh)
-**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies is Critically Endangered in Pakistan in the national Red List of mammals (Sheikh & Molur 2004). These are two different lists.
+**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.
 **Last updated:** 17 December 2026
 
 ## Urdu summary
 
 <p dir="rtl" lang="ur" style="text-align:right;">ہمالیائی بھورا ریچھ موٹی کھال اور لمبے پنجوں والا بڑا ریچھ ہے۔ یہ پاکستان کے شمالی پہاڑوں میں رہتا ہے اور دیوسائی نیشنل پارک اس کا ایک اہم گھر ہے۔ یہ زیادہ تر پودے کھاتا ہے، لیکن کیڑے، کترنے والے جانور اور سنہری مارموٹ بھی کھاتا ہے۔</p>
+
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
 
 ## Classification
 
@@ -71,7 +91,7 @@ Surveys have also counted bears in Deosai. In 2006, researchers counted 43 bears
 
 The world and Pakistan statuses are different, as explained at the top of this page. They come from two different lists.
 
-A 2007 study reported bears as legally protected under the three wildlife laws then in force in northern Pakistan. This page does not list the current law text for each region. This subspecies is also listed in Appendix I of CITES, so commercial international trade in it is generally banned.
+A 2007 study reported bears as legally protected under the three wildlife laws then in force in northern Pakistan. This page does not list the current law text for Gilgit-Baltistan, Khyber Pakhtunkhwa and Azad Jammu and Kashmir, the regions named in the distribution above. This subspecies is also listed in Appendix I of CITES, so commercial international trade in it is generally banned.
 
 ### People and this animal
 
@@ -97,7 +117,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 - Food: Mostly plants, plus insects, marmots and other animal food
 - Young ones: Litters averaged 1.33 cubs in the Deosai study, about once every 5.7 years
 - Global IUCN status: Least Concern for the brown bear species (IUCN, assessed 2016, published 2017)
-- Pakistan status: Critically Endangered for this subspecies in the national Red List of mammals (2004)
+- Pakistan status: Critically Endangered for this subspecies in the old national Red List of mammals (2004; this old list shows the past, not today)
 - Population in Pakistan: No exact total today; the 150 to 200 figure is an old estimate based on 2006 data
 - CITES: Appendix I for this subspecies
 - Legal protection: Reported as legally protected under the three wildlife laws then in force in northern Pakistan in a 2007 study; this page does not list the current law text for each region
@@ -126,17 +146,17 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 - McLellan, B. N. et al. 2017. *Ursus arctos*. The IUCN Red List of Threatened Species. [https://www.iucnredlist.org/species/41688/121229971/pdf](https://www.iucnredlist.org/species/41688/121229971/pdf)
 - Nawaz, M. A. 2007. Status of the brown bear in Pakistan. *Ursus* 18(1): 89–100. [https://www.bearbiology.org/download/status-of-the-brown-bear-in-pakistan/](https://www.bearbiology.org/download/status-of-the-brown-bear-in-pakistan/)
 - Nawaz, M. A., Swenson, J. E. & Zakaria, V. 2008. Pragmatic management increases a flagship species, the Himalayan brown bears, in Pakistan's Deosai National Park. *Biological Conservation* 141(9): 2230–2241. [https://doi.org/10.1016/j.biocon.2008.06.012](https://doi.org/10.1016/j.biocon.2008.06.012)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - Nawaz, M. A. et al. 2019. Diet of the brown bear in Himalaya. *PLOS ONE*. [https://pmc.ncbi.nlm.nih.gov/articles/PMC6932756/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6932756/)
-- Abbas, S. N. et al. 2022. Status and Distribution of Himalayan Brown Bear in Deosai National Park and its Buffer Valleys, Gilgit-Baltistan (Survey Report 2022). Forest, Wildlife and Parks Department, Government of Gilgit-Baltistan. [https://www.researchgate.net/publication/363295854_Status_and_Distribution_of_Himalayan_Brown_Bear_In_Deosai_National_Park_and_its_Buffer_Valleys_Gilgit-Baltistan_Survey_Report_2022](https://www.researchgate.net/publication/363295854_Status_and_Distribution_of_Himalayan_Brown_Bear_In_Deosai_National_Park_and_its_Buffer_Valleys_Gilgit-Baltistan_Survey_Report_2022)
+- Abbas, S. N. et al. 2022. Status and Distribution of Himalayan Brown Bear in Deosai National Park and its Buffer Valleys, Gilgit-Baltistan (Survey Report 2022). Forest, Wildlife and Parks Department, Government of Gilgit-Baltistan. Report available from Wildlife & Parks Circle, Forest Complex, Jutial, Gilgit.
 - Animal Diversity Web. *Ursus arctos* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Ursus_arctos/](https://animaldiversity.org/accounts/Ursus_arctos/)
 - CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="Pakistan's Last Brown Bears Are Running Out of Time | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="The Brown Bear of Deosai | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Pakistan's Last Brown Bears Are Running Out of Time \| Hidden Files](https://youtube.com/shorts/qUsM78AMmZ4)
+[The Brown Bear of Deosai \| Hidden Files](https://youtube.com/shorts/qUsM78AMmZ4)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 

@@ -14,6 +14,26 @@ description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conserva
 
 <p dir="rtl" lang="ur" style="text-align:right;">بھلن لمبی تنگ تھوتھنی اور بہت چھوٹی آنکھوں والی میٹھے پانی کی ڈولفن ہے۔ یہ سندھ اور پنجاب میں دریائے سندھ کے حصوں میں رہتی ہے اور گدلے پانی میں آواز کی بازگشت سے راستہ تلاش کرتی ہے۔ یہ مچھلی، جھینگے اور دوسرے چھوٹے دریائی جانور کھاتی ہے۔</p>
 
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
+
 ## Classification
 
 | Rank | Scientific classification |
@@ -128,7 +148,7 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 - IUCN Red List. Indus River Dolphin (*Platanista minor*), Endangered assessment, 2022. [https://www.iucnredlist.org/species/41757/243168232](https://www.iucnredlist.org/species/41757/243168232)
 - Aisha, H. et al. 2025. Abundance of the endangered Indus River Dolphin *Platanista minor*. *Endangered Species Research* 58: 315–329. [https://doi.org/10.3354/esr01453](https://doi.org/10.3354/esr01453)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - Embassy of Pakistan, Copenhagen. Basic facts: National Animal, Markhor; National Mammal, Indus River Dolphin (no date shown; accessed 17 December 2026). [https://www.pakistanembassy.dk/about-pakistan/basic-facts/](https://www.pakistanembassy.dk/about-pakistan/basic-facts/)
 - WWF. Indus River Dolphin (no date shown; accessed 17 December 2026). [https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/](https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/)
 - Animal Diversity Web. *Platanista minor* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Platanista_minor/](https://animaldiversity.org/accounts/Platanista_minor/)

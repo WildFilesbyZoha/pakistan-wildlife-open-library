@@ -7,12 +7,32 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 
 **Scientific name:** *Caracal caracal*
 **Urdu name:** سیاہ گوش (Siah Gosh)
-**Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the 2004 national assessment. These are two different lists, so both can be true at the same time.
+**Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.
 **Last updated:** 17 December 2026
 
 ## Urdu summary
 
 <p dir="rtl" lang="ur" style="text-align:right;">سیاہ گوش پاکستان کی مقامی جنگلی بلی ہے، جس کے لمبے کانوں پر کالے گچھے ہوتے ہیں۔ یہ خشک اور کھلے علاقوں میں رہتی ہے۔ یہ گوشت خور ہے اور زیادہ تر چوہوں، خرگوشوں اور پرندوں کا شکار کرتی ہے۔</p>
+
+## Contents
+
+- [Classification](#classification)
+- [About](#about)
+- [Appearance](#appearance)
+- [Where it lives in Pakistan](#where-it-lives-in-pakistan)
+- [Habitat](#habitat)
+- [Food](#food)
+- [Behaviour and life](#behaviour-and-life)
+- [Young ones](#young-ones)
+- [Extended information for students](#extended-information-for-students)
+- [Threats](#threats)
+- [How people can help](#how-people-can-help)
+- [Quick facts](#quick-facts)
+- [Words to know](#words-to-know)
+- [Questions for students](#questions-for-students)
+- [Sources](#sources)
+- [Watch](#watch)
+- [Cite this page](#cite-this-page)
 
 ## Classification
 
@@ -64,9 +84,9 @@ Nobody knows the exact number of caracals in Pakistan. An estimate from the 2003
 
 ### Danger status and legal protection
 
-The caracal is Least Concern in the world (IUCN Red List, published 2016, assessed 9 May 2014; this assessment needs updating), and Critically Endangered in Pakistan in the 2004 national assessment of Pakistan's mammals. These are two different lists, so both can be true at the same time.
+The caracal is Least Concern in the world (IUCN Red List, published 2016, assessed 9 May 2014; this assessment needs updating), and Critically Endangered in Pakistan in the old 2004 national assessment of Pakistan's mammals (this old list shows the past, not today). These are two different lists, so both can be true at the same time.
 
-In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. This page names the Sindh law checked for this page; it does not list every province's current law text.
+In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. This page names the Sindh law checked for this page; it does not list the current law text for Punjab and Balochistan, the other provinces named in the distribution above.
 
 ### People and this animal
 
@@ -92,7 +112,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 - Food: Mostly small to medium-sized mammals, such as rodents and hares; also birds and sometimes reptiles
 - Young ones: 1 to 6 kittens, usually no more than 3 in the wild
 - Global IUCN status: Least Concern (IUCN, published 2016, assessed 9 May 2014; this assessment needs updating)
-- Pakistan status: Critically Endangered in the 2004 national assessment of Pakistan's mammals
+- Pakistan status: Critically Endangered in the old 2004 national assessment of Pakistan's mammals (this old list shows the past, not today)
 - Population in Pakistan: No exact count is known
 - CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations
 - Legal protection: Protected animal in Sindh under the 2020 Sindh Act; this page does not list every province's current law text
@@ -119,19 +139,19 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 - Avgan, B., Henschel, P. & Ghoddousi, A. 2016. *Caracal caracal*. The IUCN Red List of Threatened Species 2016: e.T3847A50650230. [https://www.iucnredlist.org/species/3847/50650230](https://www.iucnredlist.org/species/3847/50650230)
 - Kitchener, A. C. et al. 2017. A revised taxonomy of the Felidae. *Cat News* Special Issue 11. [https://catsg.org/_files/ugd/7a07e2_bef86871118c4e71867bd44fd3e7d929.pdf](https://catsg.org/_files/ugd/7a07e2_bef86871118c4e71867bd44fd3e7d929.pdf)
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan, based on the 2003 CAMP workshop. Cited by IUCN above. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan, based on the 2003 CAMP workshop. Cited by IUCN above. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - IUCN SSC Cat Specialist Group. Living Species, Caracal (no date shown; accessed 17 December 2026). [https://www.catsg.org/living-species-caracal](https://www.catsg.org/living-species-caracal)
 - Animal Diversity Web. *Caracal caracal* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Caracal_caracal/](https://animaldiversity.org/accounts/Caracal_caracal/)
 - Azhar, M. et al. 2023. The Decline of Wild Carnivores and Their Conservation Efforts in Pakistan - A Review. *LGU Journal of Life Sciences* 7(4). [https://lgujls.lgu.edu.pk/index.php/lgujls/article/download/61/52/169](https://lgujls.lgu.edu.pk/index.php/lgujls/article/download/61/52/169)
 - CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 - Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. [https://sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-25-000058.pdf](https://sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-25-000058.pdf)
-- Mongabay (via ZME Science), 2025, Kirthar National Park camera-trap record. [https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/](https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/)
+- Mongabay reporting, republished by ZME Science, 2025, Kirthar National Park camera-trap record. [https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/](https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Pakistan's Rarest Cat: The Caracal's Fight to Survive | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Caracal: The Wild Cat With Radar Ears | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Pakistan's Rarest Cat: The Caracal's Fight to Survive \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
+[Caracal: The Wild Cat With Radar Ears \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 
