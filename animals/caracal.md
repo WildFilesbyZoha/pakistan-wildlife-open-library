@@ -1,13 +1,18 @@
 ---
-title: Caracal
+title: "Caracal | Pakistan Wildlife Open Library"
 description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
 # Caracal
 
 **Scientific name:** *Caracal caracal* (Schreber, 1776)
-**Urdu name:** سیاہ گوش
+**Urdu name:** سیاہ گوش (Siah Gosh)
 **Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the 2004 national assessment. These are two different lists, so both can be true at the same time.
+**Last updated:** 17 December 2026
+
+## Urdu summary
+
+سیاہ گوش پاکستان کی مقامی جنگلی بلی ہے، جس کے لمبے کانوں پر کالے گچھے ہوتے ہیں۔ یہ خشک اور کھلے علاقوں میں رہتی ہے۔ یہ گوشت خور ہے اور زیادہ تر چوہوں، خرگوشوں اور پرندوں کا شکار کرتی ہے۔
 
 ## Classification
 
@@ -33,11 +38,15 @@ Its coat is brown to red, and its underside is pale. Its most famous feature is 
 
 **Where in Pakistan:** Balochistan, Punjab, Sindh (reported areas; no complete map exists)
 
-There is no complete map of where caracals live in Pakistan, and scientists say there is no comprehensive information on their distribution or numbers in the country. Reports place them in the hills of Balochistan, the Thal and Cholistan deserts in Punjab, and the Thar in Sindh. They have been reported from Hazarganji-Chiltan National Park, Kirthar National Park, Lal Suhanra National Park and the Rann of Kutch Wildlife Sanctuary. In 2025, a camera trap recorded an adult male caracal in Kirthar National Park in Sindh, which showed that caracals still live there. Caracals like dry, open country with some bushes or other cover to hide in. They do not live in true desert with no cover at all.
+There is no complete map of where caracals live in Pakistan, and scientists say there is no comprehensive information on their distribution or numbers in the country. Reports place them in the hills of Balochistan, the Thal and Cholistan deserts in Punjab, and the Thar in Sindh. They have been reported from Hazarganji-Chiltan National Park, Kirthar National Park, Lal Suhanra National Park and the Rann of Kutch Wildlife Sanctuary. In 2025, a camera trap recorded an adult male caracal in Kirthar National Park in Sindh, which showed that caracals still live there.
+
+## Habitat
+
+Caracals like dry, open country with some bushes or other cover to hide in. They do not live in true desert with no cover at all.
 
 ## Food
 
-The caracal is a strict carnivore, so it eats meat. It mostly hunts small to medium-sized mammals, such as rodents and hares. It also eats birds, and it can leap high into the air to catch a bird as it takes off. It sometimes eats reptiles too. Sadly, it sometimes kills goats, sheep or poultry, and this brings it into conflict with people.
+The caracal is a strict carnivore, so it eats meat. It mostly hunts small to medium-sized mammals, such as rodents and hares. It also eats birds, and it can leap high into the air to catch a bird as it takes off. It sometimes eats reptiles too.
 
 ## Behaviour and life
 
@@ -47,22 +56,63 @@ Caracals mostly live alone, except when a mother is raising kittens or when male
 
 A mother caracal has no more than one litter in a year. Her pregnancy lasts about 68 to 81 days. She gives birth to 1 to 6 kittens, but in the wild there are usually no more than 3. She raises the kittens on her own. She often gives birth in a cave, a tree hollow or an old burrow. The kittens nurse for about 15 weeks, and they become independent about 5 to 6 months after that.
 
+## Extended information for students
+
+### Population
+
+Nobody knows the exact number of caracals in Pakistan. An estimate from the 2003 national workshop said 100 to 150 animals, but that was an estimate, not a count, and there has been no complete national count since. Exact number in Pakistan: not verified yet. There is no exact count.
+
+### Danger status and legal protection
+
+The caracal is Least Concern in the world (IUCN Red List, published 2016, assessed 9 May 2014; this assessment needs updating), and Critically Endangered in Pakistan in the 2004 national assessment of Pakistan's mammals. These are two different lists, so both can be true at the same time.
+
+In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. Current law text for every province is not verified yet.
+
+### People and the caracal
+
+Sadly, the caracal sometimes kills goats, sheep or poultry, and this brings it into conflict with people. People sometimes persecute caracals, especially after livestock is killed. Keeping goats and sheep safe at night helps caracals and people live side by side.
+
 ## Threats
 
-In Pakistan, caracals face habitat fragmentation, which means their living space is being broken into small pieces. People sometimes persecute them, especially after livestock is killed. Habitat degradation, hunting and disturbance also take away the places where caracals find food and shelter. Nobody knows the exact number of caracals in Pakistan. An estimate from the 2003 national workshop said 100 to 150 animals, but that was an estimate, not a count, and there has been no complete national count since.
+In Pakistan, caracals face habitat fragmentation, which means their living space is being broken into small pieces. Habitat degradation, hunting and disturbance also take away the places where caracals find food and shelter. Persecution, especially after livestock is killed, is another threat.
 
 ## How people can help
 
-Do not hunt, trap or keep a caracal. In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. If you see a caracal, enjoy watching it from far away, do not chase it, and tell your local wildlife department. Protecting scrubland, hills and desert edges, and keeping goats and sheep safe at night, also helps caracals and people live side by side.
+Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it from far away, do not chase it, and tell your local wildlife department. Protecting scrubland, hills and desert edges, and keeping goats and sheep safe at night, also helps caracals and people live side by side.
 
 ## Quick facts
 
-- Family: Felidae, the cat family.
-- World status: Least Concern (IUCN, published 2016, assessed 9 May 2014; this assessment needs updating).
-- Pakistan status: Critically Endangered in the 2004 national assessment of Pakistan's mammals.
-- Exact number in Pakistan: not verified yet. There is no exact count.
-- CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations.
-- Legal protection: protected animal in Sindh under the 2020 Sindh Act. Current law text for every province is not verified yet.
+- Common name: Caracal
+- Scientific name: *Caracal caracal*
+- Urdu name: سیاہ گوش (Siah Gosh)
+- Group: Mammal
+- Family: Felidae, the cat family
+- Where in Pakistan: Balochistan, Punjab, Sindh (reported areas; no complete map exists)
+- Habitat: Dry, open country with some bushes or other cover to hide in
+- Food: Mostly small to medium-sized mammals, such as rodents and hares; also birds and sometimes reptiles
+- Young ones: 1 to 6 kittens, usually no more than 3 in the wild
+- Global IUCN status: Least Concern (IUCN, published 2016, assessed 9 May 2014; this assessment needs updating)
+- Pakistan status: Critically Endangered in the 2004 national assessment of Pakistan's mammals
+- Population in Pakistan: Not verified yet; there is no exact count
+- CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations
+- Legal protection: Protected animal in Sindh under the 2020 Sindh Act; current law text for every province is not verified yet
+
+## Words to know
+
+- **Native:** belonging naturally in a place, not brought there by people.
+- **Subspecies:** a named group within a species, different in some ways from other groups of the same species.
+- **Carnivore:** an animal that eats meat.
+- **Habitat:** the place where an animal lives and finds food and shelter.
+- **Habitat fragmentation:** when an animal's living space is broken into small, separated pieces.
+- **Home range:** the area an animal normally moves around in while living its daily life.
+- **Litter:** the group of young animals born to a mother at one time.
+- **CITES Appendix I:** the strictest CITES list; commercial international trade is generally not allowed.
+
+## Questions for students
+
+1. How can the caracal be Least Concern in the world and Critically Endangered in Pakistan at the same time?
+2. Why does a caracal need bushes or other cover, even in dry and open country?
+3. What can people do to help caracals and livestock live side by side?
 
 ## Sources
 
@@ -85,3 +135,7 @@ Do not hunt, trap or keep a caracal. In Sindh, the caracal is a protected animal
 ## Cite this page
 
 Niaz, Z. (2026). Caracal. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html
+
+---
+
+[Back to all animals](../) · [Next animal: Himalayan Brown Bear](himalayan-brown-bear.html)

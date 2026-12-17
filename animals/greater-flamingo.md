@@ -1,13 +1,18 @@
 ---
-title: Greater Flamingo
+title: "Greater Flamingo | Pakistan Wildlife Open Library"
 description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
 # Greater Flamingo
 
 **Scientific name:** *Phoenicopterus roseus* Pallas, 1811
-**Urdu name:** بڑا راج ہنس
+**Urdu name:** بڑا راج ہنس (Bara Raj Hans)
 **Status:** Least Concern (IUCN Red List, assessed 2018, published 2019)
+**Last updated:** 17 December 2026
+
+## Urdu summary
+
+بڑا راج ہنس لمبی ٹانگوں، لمبی گردن اور نیچے کی طرف مڑی ہوئی چونچ والا آبی پرندہ ہے۔ یہ پاکستان کے ساحلی علاقوں اور اندرون ملک کی نمکین جھیلوں میں پایا جاتا ہے۔ یہ کم گہرے نمکین پانی یا کیچڑ میں چونچ سے چھوٹے جانور اور کائی چھان کر کھاتا ہے۔
 
 ## Classification
 
@@ -23,7 +28,7 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 
 ## About
 
-The greater flamingo is a tall waterbird with very long legs and a long neck. It is found across parts of Africa, southern Europe, the Middle East and South Asia, including Pakistan. It likes shallow salty or alkaline wetlands. It often feeds and rests in groups, sometimes in very large flocks. The world population was estimated at 550,000 to 680,000 birds (Wetlands International 2015, used by IUCN), and the overall trend was reported as increasing. A bird can be common in the world and still lose safe places in one country.
+The greater flamingo is a tall waterbird with very long legs and a long neck. It is found across parts of Africa, southern Europe, the Middle East and South Asia, including Pakistan. It likes shallow salty or alkaline wetlands. It often feeds and rests in groups, sometimes in very large flocks. A bird can be common in the world and still lose safe places in one country.
 
 ## Appearance
 
@@ -33,9 +38,13 @@ An adult greater flamingo is pale pink or pinkish white. Its wing coverts are re
 
 **Where in Pakistan:** Recorded in Sindh, Balochistan and Punjab (coastal and inland salty wetlands)
 
-In Pakistan, greater flamingos use coastal mudflats, estuaries, shallow lagoons and inland salty lakes. They were recorded at Gwadar in Balochistan, including Shabi Estuary and Gurab, during a winter survey in 2017 and 2018, where researchers listed them as winter visitors. They have also been recorded at Miani Hor in Balochistan, at Keti Bunder in the Indus Delta in Sindh, and at Haleji Lake in Sindh. Greater flamingos also winter at inland salty wetlands in Punjab, such as the Uchhali Complex.
+They were recorded at Gwadar in Balochistan, including Shabi Estuary and Gurab, during a winter survey in 2017 and 2018, where researchers listed them as winter visitors. They have also been recorded at Miani Hor in Balochistan, at Keti Bunder in the Indus Delta in Sindh, and at Haleji Lake in Sindh. Greater flamingos also winter at inland salty wetlands in Punjab, such as the Uchhali Complex.
 
-They are often seen in winter. IUCN lists Pakistan as a resident country for this species, so they should not be called only winter visitors everywhere in Pakistan. Numbers can change when water levels change.
+They are often seen in winter. IUCN lists Pakistan as a resident country for this species, so they should not be called only winter visitors everywhere in Pakistan.
+
+## Habitat
+
+In Pakistan, greater flamingos use coastal mudflats, estuaries, shallow lagoons and inland salty lakes. They need quiet, shallow wetlands with the right water level. If water falls too much, food can become hard to find. They move between wetlands when water or food changes, so protecting only one lake is not enough. They need a network of safe wetlands.
 
 ## Food
 
@@ -43,15 +52,29 @@ The greater flamingo is a filter feeder. It puts its head down into shallow wate
 
 ## Behaviour and life
 
-Greater flamingos are social birds. Outside the breeding season they often gather in flocks of 100 or more. They move between wetlands when water or food changes, so protecting only one lake is not enough. They need a network of safe wetlands. They can feed during the day and at night.
+Greater flamingos are social birds. Outside the breeding season they often gather in flocks of 100 or more. They move between wetlands when water or food changes. They can feed during the day and at night.
 
 ## Young ones
 
 Greater flamingos breed in large colonies in some countries. A pair makes a mud mound nest, usually on a mudflat or island, and usually lays one egg. Both parents take turns sitting on the egg. The egg hatches in about 27 to 31 days. Both parents feed the chick with crop milk. Young birds may gather in a group called a creche, watched by non-breeding adult birds. They fledge at about 65 to 90 days old. Breeding has been reported in Pakistan. A 1985 paper reported breeding evidence on mudflats beyond Golarchi in Badin District, Sindh, and a later review reported nesting and breeding evidence at Miani Hor from May to August. This does not show that breeding happens there every year.
 
+## Extended information for students
+
+### Population
+
+The world population was estimated at 550,000 to 680,000 birds (Wetlands International 2015, used by IUCN), and the overall trend was reported as increasing. Pakistan population: not verified yet. Site counts are not a national total. Numbers can change when water levels change.
+
+### Danger status and legal protection
+
+The greater flamingo is Least Concern (IUCN Red List, assessed 2018, published 2019). In Sindh, all flamingos are protected animals under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. International trade in flamingos is controlled under CITES Appendix II.
+
+### People and the greater flamingo
+
+At Gwadar, researchers named port construction, growing towns, hunting and poaching as threats to coastal birds. Pollution, heavy metals and lead shot can poison flamingos. Hunting, poaching and egg collecting harm them in some places. Power lines and fences can also kill flamingos when birds fly into them.
+
 ## Threats
 
-Greater flamingos need quiet, shallow wetlands with the right water level. If water falls too much, food can become hard to find. Pollution, heavy metals and lead shot can poison them. Hunting, poaching and egg collecting harm them in some places. At Gwadar, researchers named port construction, growing towns, hunting and poaching as threats to coastal birds. Power lines and fences can also kill flamingos when birds fly into them. In Sindh, all flamingos are protected animals under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. International trade in flamingos is controlled under CITES Appendix II.
+Greater flamingos need quiet, shallow wetlands with the right water level. If water falls too much, food can become hard to find. Pollution, heavy metals and lead shot can poison them. Hunting, poaching and egg collecting harm them in some places. At Gwadar, researchers named port construction, growing towns, hunting and poaching as threats to coastal birds. Power lines and fences can also kill flamingos when birds fly into them.
 
 ## How people can help
 
@@ -59,13 +82,37 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 
 ## Quick facts
 
-- Family: Phoenicopteridae.
-- IUCN status: Least Concern, assessed by BirdLife International in 2018, published in 2019.
-- Height: about 110 to 150 centimetres. Weight: about 2 to 4 kilograms.
-- Food: tiny animals and algae filtered from shallow salty water and mud.
-- Egg: usually one. Incubation: about 27 to 31 days.
-- Pakistan: coastal mudflats and lagoons, and inland salty lakes, often seen in winter.
-- Pakistan population: not verified yet. Site counts are not a national total.
+- Common name: Greater Flamingo
+- Scientific name: *Phoenicopterus roseus*
+- Urdu name: بڑا راج ہنس (Bara Raj Hans)
+- Group: Bird
+- Family: Phoenicopteridae
+- Where in Pakistan: Recorded in Sindh, Balochistan and Punjab (coastal and inland salty wetlands)
+- Habitat: Coastal mudflats, estuaries, shallow lagoons and inland salty lakes
+- Food: Tiny animals and algae filtered from shallow salty water and mud
+- Young ones: Usually one egg; incubation about 27 to 31 days
+- Global IUCN status: Least Concern, assessed by BirdLife International in 2018, published in 2019
+- Pakistan status: Not stated on this page
+- Population in Pakistan: Not verified yet; site counts are not a national total
+- CITES: Appendix II; international trade in flamingos is controlled
+- Legal protection: All flamingos are protected animals in Sindh under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule
+
+## Words to know
+
+- **Wetland:** land that is wet for much of the time, such as a shallow lake, lagoon or mudflat.
+- **Estuary:** the place where a river meets the sea.
+- **Lagoon:** a shallow area of water.
+- **Filter feeder:** an animal that strains tiny food from water or mud.
+- **Colony:** a large group of birds breeding together in one place.
+- **Crop milk:** food made in a parent bird's crop and fed to its chick.
+- **Creche:** a group of young birds gathered together and watched by adult birds.
+- **Fledge:** to grow flight feathers and become ready to fly.
+
+## Questions for students
+
+1. Why do greater flamingos need a network of safe wetlands, not only one lake?
+2. How does the greater flamingo's bent bill help it feed?
+3. Why should flamingos not be called only winter visitors everywhere in Pakistan?
 
 ## Sources
 
@@ -92,3 +139,7 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 ## Cite this page
 
 Niaz, Z. (2026). Greater Flamingo. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html
+
+---
+
+[Back to all animals](../) · [Next animal: Markhor](markhor.html)
