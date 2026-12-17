@@ -3,7 +3,7 @@ title: "Caracal"
 description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
-# Caracal
+## Caracal
 
 **Scientific name:** *Caracal caracal* (Schreber, 1776)
 **Urdu name:** سیاہ گوش (Siah Gosh)
@@ -54,19 +54,19 @@ Caracals mostly live alone, except when a mother is raising kittens or when male
 
 ## Young ones
 
-A mother caracal has no more than one litter in a year. Her pregnancy lasts about 68 to 81 days. She gives birth to 1 to 6 kittens, but in the wild there are usually no more than 3. She raises the kittens on her own. She often gives birth in a cave, a tree hollow or an old burrow. The kittens nurse for about 15 weeks, and they become independent about 5 to 6 months after that.
+A mother caracal has no more than one litter in a year. Her pregnancy lasts about 68 to 81 days. She gives birth to 1 to 6 kittens, but in the wild there are usually no more than 3. She raises the kittens on her own. She often gives birth in a cave, a tree hollow or an old burrow. The kittens nurse for about 15 weeks. They usually become independent when they are about 5 to 6 months old.
 
 ## Extended information for students
 
 ### Population
 
-Nobody knows the exact number of caracals in Pakistan. An estimate from the 2003 national workshop said 100 to 150 animals, but that was an estimate, not a count, and there has been no complete national count since. Exact number in Pakistan: not verified yet. There is no exact count.
+Nobody knows the exact number of caracals in Pakistan. An estimate from the 2003 national workshop said 100 to 150 animals, but that was an estimate, not a count, and there has been no complete national count since. There is no exact count for Pakistan today.
 
 ### Danger status and legal protection
 
 The caracal is Least Concern in the world (IUCN Red List, published 2016, assessed 9 May 2014; this assessment needs updating), and Critically Endangered in Pakistan in the 2004 national assessment of Pakistan's mammals. These are two different lists, so both can be true at the same time.
 
-In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. Current law text for every province is not verified yet.
+In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. This page names the Sindh law checked for this page; it does not list every province's current law text.
 
 ### People and the caracal
 
@@ -95,7 +95,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 - Pakistan status: Critically Endangered in the 2004 national assessment of Pakistan's mammals
 - Population in Pakistan: Not verified yet; there is no exact count
 - CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations
-- Legal protection: Protected animal in Sindh under the 2020 Sindh Act; current law text for every province is not verified yet
+- Legal protection: Protected animal in Sindh under the 2020 Sindh Act; this page does not list every province's current law text
 
 ## Words to know
 
@@ -116,21 +116,21 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 ## Sources
 
-- Avgan, B., Henschel, P. & Ghoddousi, A. 2016. *Caracal caracal*. The IUCN Red List of Threatened Species 2016: e.T3847A50650230. https://www.iucnredlist.org/species/3847/50650230
+- Avgan, B., Henschel, P. & Ghoddousi, A. 2016. *Caracal caracal*. The IUCN Red List of Threatened Species 2016: e.T3847A50650230. [https://www.iucnredlist.org/species/3847/50650230](https://www.iucnredlist.org/species/3847/50650230)
 - Kitchener, A. C. et al. 2017. A revised taxonomy of the Felidae. *Cat News* Special Issue 11.
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan, based on the 2003 CAMP workshop. Cited by IUCN above.
-- IUCN SSC Cat Specialist Group. Living Species, Caracal. https://www.catsg.org/living-species-caracal
-- Animal Diversity Web. *Caracal caracal*. https://animaldiversity.org/accounts/Caracal_caracal/
-- Azhar, M. et al. 2023. The Decline of Wild Carnivores and Their Conservation Efforts in Pakistan - A Review. *LGU Journal of Life Sciences* 7(4). https://lgujls.lgu.edu.pk/index.php/lgujls/article/download/61/52/169
-- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
-- Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. https://sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-25-000058.pdf
-- Mongabay (via ZME Science), 2025, Kirthar National Park camera-trap record. https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan, based on the 2003 CAMP workshop. Cited by IUCN above. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- IUCN SSC Cat Specialist Group. Living Species, Caracal (no date shown; accessed 17 December 2026). [https://www.catsg.org/living-species-caracal](https://www.catsg.org/living-species-caracal)
+- Animal Diversity Web. *Caracal caracal* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Caracal_caracal/](https://animaldiversity.org/accounts/Caracal_caracal/)
+- Azhar, M. et al. 2023. The Decline of Wild Carnivores and Their Conservation Efforts in Pakistan - A Review. *LGU Journal of Life Sciences* 7(4). [https://lgujls.lgu.edu.pk/index.php/lgujls/article/download/61/52/169](https://lgujls.lgu.edu.pk/index.php/lgujls/article/download/61/52/169)
+- CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
+- Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. [https://sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-25-000058.pdf](https://sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-25-000058.pdf)
+- Mongabay (via ZME Science), 2025, Kirthar National Park camera-trap record. [https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/](https://www.zmescience.com/ecology/animals-ecology/two-wild-cats-thought-to-be-disappearing-in-pakistan-just-reappeared-on-camera/)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Wild Files by Zoha caracal video" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="The Caracal Vanishes in the Desert and Comes Back | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Wild Files by Zoha caracal video](https://youtube.com/shorts/WB0lY6cSMfU)
+[The Caracal Vanishes in the Desert and Comes Back | Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
 
 ## Cite this page
 

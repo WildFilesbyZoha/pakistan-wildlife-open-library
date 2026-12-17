@@ -3,7 +3,7 @@ title: "Indian Pangolin"
 description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
-# Indian Pangolin
+## Indian Pangolin
 
 **Scientific name:** *Manis crassicaudata*
 **Urdu name:** ہندوستانی پینگولن (Hindustani Pangolin)
@@ -36,7 +36,7 @@ The Indian pangolin has a small head, a long body and a thick, muscular tail. Ov
 
 ## Where it lives in Pakistan
 
-**Where in Pakistan:** Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan
+**Where in Pakistan:** Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Azad Jammu and Kashmir and Islamabad (records from small, separate areas)
 
 Indian pangolins live in dry hills, scrub, grassland and open forest areas. In Pakistan they are found in parts of Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan, including foothills and dry lowlands where ants and termites are common. They dig burrows in the ground, or use burrows made by other animals, and rest inside during the day. A good pangolin home needs soft enough soil for digging, plenty of ants and termites, and safety from people and dogs. As land is cleared for farming, housing and roads, quiet habitat becomes harder for pangolins to find.
 
@@ -120,20 +120,20 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Sources
 
-- IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. https://www.iucnredlist.org/species/12761/123583998
-- WWF-Pakistan. Pangolin. https://www.wwfpak.org/our_work_/biodiversity/pangolin_/
-- Lead Pakistan. 16 February 2025. Saving the most trafficked mammal — one pangolin at a time. Reporting quoting WWF-Pakistan. https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
-- Mahmood, T. et al. 2019. Distribution and illegal killing of the Endangered Indian pangolin *Manis crassicaudata* on the Potohar Plateau, Pakistan. *Oryx* 53(1): 159-164. https://doi.org/10.1017/S0030605317000023
-- WWF. Pangolin. https://www.worldwildlife.org/species/pangolin/
-- Animal Diversity Web. *Manis crassicaudata*. https://animaldiversity.org/accounts/Manis_crassicaudata/
-- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
+- IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. [https://www.iucnredlist.org/species/12761/123583998](https://www.iucnredlist.org/species/12761/123583998)
+- WWF-Pakistan. Pangolin (no date shown; accessed 17 December 2026). [https://www.wwfpak.org/our_work_/biodiversity/pangolin_/](https://www.wwfpak.org/our_work_/biodiversity/pangolin_/)
+- Lead Pakistan. 16 February 2025. Saving the most trafficked mammal — one pangolin at a time. Reporting quoting WWF-Pakistan. [https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/](https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Mahmood, T. et al. 2019. Distribution and illegal killing of the Endangered Indian pangolin *Manis crassicaudata* on the Potohar Plateau, Pakistan. *Oryx* 53(1): 159–164. [https://doi.org/10.1017/S0030605317000023](https://doi.org/10.1017/S0030605317000023)
+- WWF. Pangolin (no date shown; accessed 17 December 2026). [https://www.worldwildlife.org/species/pangolin/](https://www.worldwildlife.org/species/pangolin/)
+- Animal Diversity Web. *Manis crassicaudata* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Manis_crassicaudata/](https://animaldiversity.org/accounts/Manis_crassicaudata/)
+- CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="The Armoured Pangolin of Pakistan, Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/ZFqSb3DCPa0" title="Who Is Killing the Pangolin? | Crime Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-The Armoured Pangolin of Pakistan, Wild Files by Zoha
+[Who Is Killing the Pangolin? | Crime Files](https://youtu.be/ZFqSb3DCPa0)
 
 ## Cite this page
 

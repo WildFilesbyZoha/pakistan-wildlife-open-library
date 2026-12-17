@@ -3,7 +3,7 @@ title: "Markhor"
 description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
-# Markhor
+## Markhor
 
 **Scientific name:** *Capra falconeri*
 **Urdu name:** مارخور (Markhor)
@@ -102,7 +102,7 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Young ones: Usually one kid in spring, sometimes two
 - Global IUCN status: Near Threatened (2015)
 - Pakistan status: Flare-horned markhor Endangered and straight-horned markhor Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
-- Population in Pakistan: No single exact count today; Pakistan reported about 12,000 in 2017, and a 2019-2021 study estimated 7,579 flare-horned markhor in northern Pakistan only
+- Population in Pakistan: No single exact count today; Pakistan reported about 12,000 in 2017, and a 2019–2021 study estimated 7,579 flare-horned markhor in northern Pakistan only
 - CITES: Appendix I, with a special Pakistan quota of only 12 hunting trophies a year
 - Legal protection: Protected under wildlife laws in Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Jammu and Kashmir; hunting needs special licences and permits
 
@@ -125,19 +125,19 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 ## Sources
 
-- Michel, S. & Rosen Michel, T. 2015. *Capra falconeri* (errata version published in 2016). The IUCN Red List of Threatened Species 2015: e.T3787A97218336. https://www.iucnredlist.org/species/3787/97218336
-- Ahmad et al. 2022. Density Pattern of Flare-Horned Markhor (*Capra falconeri*) in Northern Pakistan. *Sustainability* 14(15): 9567. https://www.mdpi.com/2071-1050/14/15/9567
-- Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47, including Pakistan's report of about 12,000 markhor in 2017. https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
-- WWF-Pakistan. The magnificent markhor, in World Environment Day. https://www.wwfpak.org/take_action/world_environment_day/
-- Animal Diversity Web. *Capra falconeri*. https://animaldiversity.org/accounts/Capra_falconeri/
-- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
+- Michel, S. & Rosen Michel, T. 2015. *Capra falconeri* (errata version published in 2016). The IUCN Red List of Threatened Species 2015: e.T3787A97218336. [https://www.iucnredlist.org/species/3787/97218336](https://www.iucnredlist.org/species/3787/97218336)
+- Ahmad et al. 2022. Density Pattern of Flare-Horned Markhor (*Capra falconeri*) in Northern Pakistan. *Sustainability* 14(15): 9567. [https://www.mdpi.com/2071-1050/14/15/9567](https://www.mdpi.com/2071-1050/14/15/9567)
+- Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47, including Pakistan's report of about 12,000 markhor in 2017. [https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf](https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- WWF-Pakistan. World Environment Day 2022: The Magnificent Markhor. [https://www.wwfpak.org/take_action/world_environment_day/](https://www.wwfpak.org/take_action/world_environment_day/)
+- Animal Diversity Web. *Capra falconeri* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Capra_falconeri/](https://animaldiversity.org/accounts/Capra_falconeri/)
+- CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/1mslEAHydXk" title="Markhor: Pakistan's Spiral-Horned Mountain King, Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/1mslEAHydXk" title="The Markhor Climbs Walls | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Markhor: Pakistan's Spiral-Horned Mountain King, Wild Files by Zoha](https://youtube.com/shorts/1mslEAHydXk)
+[The Markhor Climbs Walls | Hidden Files](https://youtube.com/shorts/1mslEAHydXk)
 
 ## Cite this page
 

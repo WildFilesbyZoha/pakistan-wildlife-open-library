@@ -3,7 +3,7 @@ title: "Indus River Dolphin"
 description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
-# Indus River Dolphin
+## Indus River Dolphin
 
 **Scientific name:** *Platanista minor*
 **Urdu name:** بھلن (Bhulan)
@@ -28,19 +28,19 @@ description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conserva
 
 ## About
 
-The Indus river dolphin is one of Pakistan's most special animals. It is a freshwater dolphin, which means it lives in a river, not in the sea. It is found only in the Indus River system. Local people in Sindh call it bhulan. The Indus is a great river, but its water is often muddy and full of silt, so animals cannot see far in it. The dolphin has adapted to this dark, muddy world. Instead of depending on eyesight, it uses sound to understand its surroundings. This makes it a wonderful example of how animals change to fit the place where they live.
+The Indus River Dolphin is one of Pakistan's most special animals. It is a freshwater dolphin, which means it lives in a river, not in the sea. It is found only in the Indus River system. Local people in Sindh call it bhulan. The Indus is a great river, but its water is often muddy and full of silt, so animals cannot see far in it. The dolphin has adapted to this dark, muddy world. Instead of depending on eyesight, it uses sound to understand its surroundings. This makes it a wonderful example of how animals change to fit the place where they live.
 
-The markhor is Pakistan's national animal. The Indus river dolphin is often called Pakistan's national aquatic mammal. Some official Pakistan pages, such as the Embassy of Pakistan in Copenhagen, list the markhor as National Animal and the Indus River Dolphin as National Mammal. Because different official pages use these titles in different ways, this page does not claim one exclusive title for the dolphin.
+The Markhor is Pakistan's national animal. The Indus River Dolphin is often called Pakistan's national aquatic mammal. Some official Pakistan pages, such as the Embassy of Pakistan in Copenhagen, list the Markhor as National Animal and the Indus River Dolphin as National Mammal. Because different official pages use these titles in different ways, this page does not claim one exclusive title for the dolphin.
 
 ## Appearance
 
-The Indus river dolphin has a long, narrow snout, also called a rostrum, with many sharp teeth. Its body is smooth and grey-brown. It has a small ridge on its back instead of a tall dorsal fin like many sea dolphins. Its flippers are broad, and its tail fluke is strong for swimming in river currents. The eyes are very small. The dolphin can tell light from dark, but it cannot form clear pictures like we do. Its blowhole is on top of its head, so it must come to the surface to breathe. People often see only a small part of its back and head as it rises, breathes and dives again.
+The Indus River Dolphin has a long, narrow snout, also called a rostrum, with many sharp teeth. Its body is smooth and grey-brown. It has a small ridge on its back instead of a tall dorsal fin like many sea dolphins. Its flippers are broad, and its tail fluke is strong for swimming in river currents. The eyes are very small. The dolphin can tell light from dark, but it cannot form clear pictures like we do. Its blowhole is on top of its head, so it must come to the surface to breathe. People often see only a small part of its back and head as it rises, breathes and dives again.
 
 ## Where it lives in Pakistan
 
 **Where in Pakistan:** Sindh, Punjab
 
-Indus river dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, in the protected Indus Dolphin Reserve between the Guddu and Sukkur barrages. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
+Indus River Dolphins live in stretches of the Indus River in Sindh and Punjab. Barrages and dams divide the river into sections, and dolphins in one section usually cannot move freely to another. The largest group is well known from the Sindh part of the river, in the protected Indus Dolphin Reserve between the Guddu and Sukkur barrages. Dolphins like deep pools and places where the river bends, because fish gather there and the water is calmer. When river flow is low, their habitat becomes smaller and shallower. Healthy river flow is therefore essential for their survival.
 
 Almost all of these dolphins in the world live in Pakistan, in the Indus River. A very small group, fewer than 10, lives in India's Beas River.
 
@@ -58,7 +58,7 @@ The dolphin eats fish, including catfish and carp, shrimp and prawns, and other 
 
 ## Behaviour and life
 
-Indus river dolphins are usually seen alone or in small groups. A mother and calf often stay together. They surface to breathe at short intervals and then dive again, so watching them needs patience. They are not acrobatic like some sea dolphins; they rarely jump high out of the water. Their main world is sound. Clicks help them navigate, find food and avoid obstacles such as shallow sandbanks. Because they depend on sound, loud noise and disturbance in the river can be a problem. They are shy animals and usually move away from boats, although they may be curious at a distance.
+Indus River Dolphins are usually seen alone or in small groups. A mother and calf often stay together. They surface to breathe at short intervals and then dive again, so watching them needs patience. They are not acrobatic like some sea dolphins; they rarely jump high out of the water. Their main world is sound. Clicks help them navigate, find food and avoid obstacles such as shallow sandbanks. Because they depend on sound, loud noise and disturbance in the river can be a problem. They are shy animals and usually move away from boats, although they may be curious at a distance.
 
 ## Young ones
 
@@ -72,7 +72,7 @@ Scientists estimated **1,987 dolphins in 2017** in the three largest groups: 188
 
 ### Danger and legal protection
 
-On the world IUCN Red List, the Indus river dolphin is **Endangered** (2022), even though its number has been increasing in recent surveys. Scientists infer that its number fell by more than half since about 1967. Pakistan's national list of 2004 also called it **Endangered**. That 2004 list is old, so it shows the past, not today.
+On the world IUCN Red List, the Indus River Dolphin is **Endangered** (2022), even though its number has been increasing in recent surveys. Scientists infer that its number fell by more than half since about 1967. Pakistan's national list of 2004 also called it **Endangered**. That 2004 list is old, so it shows the past, not today.
 
 Sindh protected dolphins in 1972 and made the river between Guddu and Sukkur barrages a dolphin reserve in 1974. Today dolphins are protected animals under the laws of Sindh, Punjab and Khyber Pakhtunkhwa. The dolphin is also in CITES Appendix I.
 
@@ -84,7 +84,7 @@ Near Sukkur, visitors can watch dolphins from boats, and this brings income to f
 
 ## Threats
 
-The IUCN lists the Indus river dolphin as Endangered. Barrages block movement and split the population into small groups. When water is taken for farming and cities, less water remains in the river, especially in dry seasons. Dolphins can become stranded in shallow pools or in irrigation canals, where they need rescue. Fishing nets can trap and drown dolphins that cannot reach the surface to breathe. Pollution from towns, farms and industry harms the river and the fish dolphins eat. Boat traffic and noise can disturb them. Protecting the dolphin means protecting the health and flow of the Indus itself.
+The IUCN lists the Indus River Dolphin as Endangered. Barrages block movement and split the population into small groups. When water is taken for farming and cities, less water remains in the river, especially in dry seasons. Dolphins can become stranded in shallow pools or in irrigation canals, where they need rescue. Fishing nets can trap and drown dolphins that cannot reach the surface to breathe. Pollution from towns, farms and industry harms the river and the fish dolphins eat. Boat traffic and noise can disturb them. Protecting the dolphin means protecting the health and flow of the Indus itself.
 
 ## How people can help
 
@@ -105,7 +105,7 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 - Pakistan status: Endangered in the old 2004 national assessment (this old list shows the past, not today)
 - Population in Pakistan: An estimated 1,987 dolphins in 2017 in the three largest groups
 - CITES: Appendix I
-- Legal protection: Protected animal under the laws of Sindh, Punjab and Khyber Pakhtunkhwa; the Guddu-Sukkur stretch is a dolphin reserve
+- Legal protection: Protected animal under the laws of Sindh, Punjab and Khyber Pakhtunkhwa; the Guddu–Sukkur stretch is a dolphin reserve
 
 ## Words to know
 
@@ -120,25 +120,25 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 ## Questions for students
 
-1. Why does the Indus river dolphin use echolocation instead of depending on its eyes?
+1. Why does the Indus River Dolphin use echolocation instead of depending on its eyes?
 2. How do barrages change the dolphin's river home?
 3. What should a fisher do if a dolphin is caught in a net?
 
 ## Sources
 
-- IUCN Red List. Indus river dolphin (*Platanista minor*), Endangered assessment, 2022. https://www.iucnredlist.org/species/41757/243168232
-- Aisha et al. 2025. Dolphin population study. Research Repository, University of St Andrews. https://research-repository.st-andrews.ac.uk
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
-- Embassy of Pakistan, Copenhagen. Basic facts: National Animal, Markhor; National Mammal, Indus River Dolphin. https://www.pakistanembassy.dk/about-pakistan/basic-facts/
-- WWF. Indus River dolphin. https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/
-- Animal Diversity Web. *Platanista minor*. https://animaldiversity.org/accounts/Platanista_minor/
-- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
+- IUCN Red List. Indus River Dolphin (*Platanista minor*), Endangered assessment, 2022. [https://www.iucnredlist.org/species/41757/243168232](https://www.iucnredlist.org/species/41757/243168232)
+- Aisha, H. et al. 2025. Abundance of the endangered Indus River Dolphin *Platanista minor*. *Endangered Species Research* 58: 315–329. [https://doi.org/10.3354/esr01453](https://doi.org/10.3354/esr01453)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- Embassy of Pakistan, Copenhagen. Basic facts: National Animal, Markhor; National Mammal, Indus River Dolphin (no date shown; accessed 17 December 2026). [https://www.pakistanembassy.dk/about-pakistan/basic-facts/](https://www.pakistanembassy.dk/about-pakistan/basic-facts/)
+- WWF. Indus River Dolphin (no date shown; accessed 17 December 2026). [https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/](https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/)
+- Animal Diversity Web. *Platanista minor* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Platanista_minor/](https://animaldiversity.org/accounts/Platanista_minor/)
+- CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/TcPAd2QPCio" title="The Blind Dolphin of the Indus, Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/TcPAd2QPCio" title="The Indus River Dolphin Is Blind and Hunts Only by Sound | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-The Blind Dolphin of the Indus, Wild Files by Zoha
+[The Indus River Dolphin Is Blind and Hunts Only by Sound | Hidden Files](https://youtu.be/TcPAd2QPCio)
 
 ## Cite this page
 

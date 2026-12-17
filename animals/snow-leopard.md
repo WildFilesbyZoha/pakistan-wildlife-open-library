@@ -3,7 +3,7 @@ title: "Snow Leopard"
 description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
-# Snow Leopard
+## Snow Leopard
 
 **Scientific name:** *Panthera uncia*
 **Urdu name:** برفانی چیتا (Barfani Cheeta)
@@ -12,7 +12,7 @@ description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conserv
 
 ## Urdu summary
 
-برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتا ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتا ہے۔
+برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتی ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتی ہے۔
 
 ## Classification
 
@@ -96,11 +96,11 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - Family: Felidae, the cat family
 - Where in Pakistan: Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir (high northern mountains)
 - Habitat: Cold, rocky high mountains in northern Pakistan, mostly between 3,000 and 5,500 metres above sea level
-- Food: Wild sheep and goats such as ibex and markhor, blue sheep, marmots, hares and birds
+- Food: Wild sheep and goats such as ibex and markhor, marmots, hares and birds
 - Young ones: Usually two or three cubs; cubs stay with their mother for well over a year
 - Global IUCN status: Vulnerable (2026)
 - Pakistan status: Critically Endangered in the old 2004 national assessment (this old list shows the past, not today)
-- Population in Pakistan: Estimates of 155 (camera traps, 2010-2019) and 167 (DNA tests, 2017-2023); these are estimates, not exact counts
+- Population in Pakistan: Estimates of 155 (camera traps, 2010–2019) and 167 (DNA tests, 2017–2023); these are estimates, not exact counts
 - CITES: Appendix I; selling snow leopards across countries for money is generally not allowed
 - Legal protection: Protected animal in the laws of Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir
 
@@ -122,19 +122,19 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 ## Sources
 
-- Alexander, J., Abbas, S., Bayandonoi, G., Dhendup, T., Dorji, R., Durbach, I., Poya Faryabi, S., Gurung, G., Gritsina, M., Grachev, A., Hunter, L., Jackson, R., Kachel, S., Karnaukhov, A., Khashbat, B., Kubanychbekov, Z., Kun, S., Liu, Y., Mallon, D., Moheb, Z., Pal, R., Phunjok Lama, R., Sharma, M., Shokirov, Q., Wei, C., Xiao, L., Zahler, P. & Zhumabay, G. 2026. *Panthera uncia*. The IUCN Red List of Threatened Species 2026: e.T22732A300410481. Assessed 29 March 2026, published 2026. https://www.iucnredlist.org/species/22732/300410481
-- Snow Leopard Trust. Pakistan's First Nationwide Snow Leopard Count Reveals Eye-Opening Results. https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/
-- Snow Leopard Foundation Pakistan. Snow Leopard Conservation in Pakistan. https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/
-- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
-- WWF-Pakistan. AI-powered camera traps bring humans and wildlife together in Gilgit-Baltistan. https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan
-- Animal Diversity Web. *Panthera uncia*. https://animaldiversity.org/accounts/Panthera_uncia/
-- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
+- Alexander, J., Abbas, S., Bayandonoi, G., Dhendup, T., Dorji, R., Durbach, I., Poya Faryabi, S., Gurung, G., Gritsina, M., Grachev, A., Hunter, L., Jackson, R., Kachel, S., Karnaukhov, A., Khashbat, B., Kubanychbekov, Z., Kun, S., Liu, Y., Mallon, D., Moheb, Z., Pal, R., Phunjok Lama, R., Sharma, M., Shokirov, Q., Wei, C., Xiao, L., Zahler, P. & Zhumabay, G. 2026. *Panthera uncia*. The IUCN Red List of Threatened Species 2026: e.T22732A300410481. Assessed 29 March 2026, published 2026. [https://www.iucnredlist.org/species/22732/300410481](https://www.iucnredlist.org/species/22732/300410481)
+- Snow Leopard Trust. Pakistan's First Nationwide Snow Leopard Count Reveals Eye-Opening Results (no date shown; accessed 17 December 2026). [https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/](https://snowleopard.org/pakistans-first-nationwide-snow-leopard-count-reveals-eye-opening-results/)
+- Snow Leopard Foundation Pakistan. 2026. Snow Leopard Conservation in Pakistan. [https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/](https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/)
+- Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
+- WWF-Pakistan. AI-powered camera traps bring humans and wildlife together in Gilgit-Baltistan (no date shown; accessed 17 December 2026). [https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan](https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan)
+- Animal Diversity Web. *Panthera uncia* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Panthera_uncia/](https://animaldiversity.org/accounts/Panthera_uncia/)
+- CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="The Snow Leopard of the Karakoram, Wild Files by Zoha" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Snow Leopard: The Ghost Cat of the Karakoram | Crime Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Snow Leopard of the Karakoram, Wild Files by Zoha](https://youtu.be/X5IVynwpk8Q)
+[Snow Leopard: The Ghost Cat of the Karakoram | Crime Files](https://youtu.be/X5IVynwpk8Q)
 
 ## Cite this page
 
