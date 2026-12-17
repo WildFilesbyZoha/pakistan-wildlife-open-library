@@ -17,7 +17,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 <div class="library-tools">
   <p>
     <label for="animal-search">Search animals</label><br>
-    <input id="animal-search" type="search" placeholder="Try: Markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" dir="auto" style="max-width:100%;width:32em;">
+    <input id="animal-search" type="search" placeholder="Try: Markhor, مارخور, Siyah Gosh, or a scientific name" autocomplete="off" dir="auto" style="max-width:100%;width:32em;">
   </p>
   <p>
     <label for="group-filter">Group</label><br>
@@ -51,20 +51,20 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
     Urdu name: برفانی چیتا (Barfani Cheeta) · Scientific name: <em>Panthera uncia</em> · Group: Mammal · Global IUCN status: Vulnerable
   </li>
   <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indus river dolphin بھلن bhulan platanista minor mammal endangered">
-    <a href="animals/indus-river-dolphin.html">Indus River Dolphin</a>, the blind dolphin of the Indus<br>
+    <a href="animals/indus-river-dolphin.html">Indus River Dolphin</a>, the functionally blind dolphin of the Indus<br>
     Urdu name: بھلن (Bhulan) · Scientific name: <em>Platanista minor</em> · Group: Mammal · Global IUCN status: Endangered
   </li>
   <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indian pangolin ہندوستانی پینگولن hindustani pangolin manis crassicaudata mammal endangered">
     <a href="animals/indian-pangolin.html">Indian Pangolin</a>, the shy animal covered in scales<br>
     Urdu name: ہندوستانی پینگولن (Hindustani Pangolin) · Scientific name: <em>Manis crassicaudata</em> · Group: Mammal · Global IUCN status: Endangered
   </li>
-  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="caracal سیاہ گوش siah gosh caracal caracal mammal least concern">
+  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="caracal سیاہ گوش siyah gosh siah gosh caracal caracal mammal least concern">
     <a href="animals/caracal.html">Caracal</a>, the tufted-eared wild cat of dry hills and deserts<br>
-    Urdu name: سیاہ گوش (Siah Gosh) · Scientific name: <em>Caracal caracal</em> · Group: Mammal · Global IUCN status: Least Concern
+    Urdu name: سیاہ گوش (Siyah Gosh) · Scientific name: <em>Caracal caracal</em> · Group: Mammal · Global IUCN status: Least Concern
   </li>
-  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="himalayan brown bear ہمالیائی بھورا ریچھ himaliyai bhoora reechh ursus arctos isabellinus mammal least concern">
+  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="himalayan brown bear ہمالیائی بھورا ریچھ himalayai himaliyai bhoora reechh ursus arctos isabellinus mammal least concern">
     <a href="animals/himalayan-brown-bear.html">Himalayan Brown Bear</a>, the great bear of Deosai and the high mountains<br>
-    Urdu name: ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh) · Scientific name: <em>Ursus arctos isabellinus</em> · Group: Mammal · Global IUCN status: Least Concern (brown bear species)
+    Urdu name: ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh) · Scientific name: <em>Ursus arctos isabellinus</em> · Group: Mammal · Global IUCN status: Least Concern (brown bear species)
   </li>
   <li class="animal-item" data-group="birds" data-status="least-concern" data-search="greater flamingo بڑا راج ہنس bara raj hans phoenicopterus roseus bird least concern">
     <a href="animals/greater-flamingo.html">Greater Flamingo</a>, the pink wading bird of Pakistan's wetlands and coast<br>
