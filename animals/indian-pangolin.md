@@ -12,7 +12,7 @@ description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakis
 
 ## Urdu summary
 
-ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پنجاب، سندھ، خیبر پختونخوا اور بلوچستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔
+ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پاکستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔
 
 ## Classification
 
@@ -60,17 +60,17 @@ A female pangolin usually gives birth to one baby at a time. The baby's scales a
 
 ## Extended information for students
 
-### How many are left? (population)
+### Population
 
 No reliable total number for Pakistan is known. Reporting in February 2025, quoting WWF-Pakistan, said exact population figures are not available, but the population has been dwindling fast. In the Potohar region, the pangolin has disappeared from about 80% of its former range there.
 
-### Danger and legal protection
+### Danger status and legal protection
 
 On the world IUCN Red List, the Indian pangolin is **Endangered** (2019). Scientists suspect its number may fall by about half over the next three generations because people kill it for its meat and scales. Pakistan's national list of 2004 called it **Vulnerable** inside Pakistan. That list is old, so it shows the past, not today.
 
 Pangolins are protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place. Since 2017 the pangolin has been in CITES Appendix I, so selling pangolins or their scales across countries for money is generally not allowed.
 
-### People and pangolins
+### People and this animal
 
 The pangolin can help people. It eats ants and termites, so it can work like a natural pest controller for farms and forests. Its digging mixes the soil, and its old burrows can shelter other small animals.
 
@@ -122,7 +122,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 - IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. [https://www.iucnredlist.org/species/12761/123583998](https://www.iucnredlist.org/species/12761/123583998)
 - WWF-Pakistan. Pangolin (no date shown; accessed 17 December 2026). [https://www.wwfpak.org/our_work_/biodiversity/pangolin_/](https://www.wwfpak.org/our_work_/biodiversity/pangolin_/)
-- Lead Pakistan. 16 February 2025. Saving the most trafficked mammal — one pangolin at a time. Reporting quoting WWF-Pakistan. [https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/](https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/)
+- Lead Pakistan. 16 February 2025. Saving the most trafficked mammal - one pangolin at a time. Reporting quoting WWF-Pakistan. [https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/](https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/)
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
 - Mahmood, T. et al. 2019. Distribution and illegal killing of the Endangered Indian pangolin *Manis crassicaudata* on the Potohar Plateau, Pakistan. *Oryx* 53(1): 159–164. [https://doi.org/10.1017/S0030605317000023](https://doi.org/10.1017/S0030605317000023)
 - WWF. Pangolin (no date shown; accessed 17 December 2026). [https://www.worldwildlife.org/species/pangolin/](https://www.worldwildlife.org/species/pangolin/)

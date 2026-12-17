@@ -66,17 +66,17 @@ A female dolphin usually gives birth to one calf at a time. The calf is born in 
 
 ## Extended information for students
 
-### How many are left? (population)
+### Population
 
 Scientists estimated **1,987 dolphins in 2017** in the three largest groups: 188 between Chashma and Taunsa, 660 between Taunsa and Guddu, and 1,139 between Guddu and Sukkur. The number has been increasing, and scientists link this recovery to protection, but about 2,000 dolphins is still a very small population.
 
-### Danger and legal protection
+### Danger status and legal protection
 
 On the world IUCN Red List, the Indus River Dolphin is **Endangered** (2022), even though its number has been increasing in recent surveys. Scientists infer that its number fell by more than half since about 1967. Pakistan's national list of 2004 also called it **Endangered**. That 2004 list is old, so it shows the past, not today.
 
 Sindh protected dolphins in 1972 and made the river between Guddu and Sukkur barrages a dolphin reserve in 1974. Today dolphins are protected animals under the laws of Sindh, Punjab and Khyber Pakhtunkhwa. The dolphin is also in CITES Appendix I.
 
-### People and dolphins
+### People and this animal
 
 Barrages mostly block the dolphins' movement and reduce water flow. Sometimes dolphins swim into farm canals and get trapped when the canals are drained for cleaning. From 1992 to January 2021, 194 trapped dolphins were reported and 163 were rescued and put back in the river. Fishing nets, poison fishing, electric fishing and dirty water from cities and factories also harm dolphins.
 

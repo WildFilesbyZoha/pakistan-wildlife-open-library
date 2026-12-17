@@ -5,7 +5,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 ## Himalayan Brown Bear
 
-**Scientific name:** *Ursus arctos isabellinus* Horsfield, 1826
+**Scientific name:** *Ursus arctos isabellinus*
 **Urdu name:** ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh)
 **Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies is Critically Endangered in Pakistan in the national Red List of mammals (Sheikh & Molur 2004). These are two different lists.
 **Last updated:** 17 December 2026
@@ -73,7 +73,7 @@ The world and Pakistan statuses are different, as explained at the top of this p
 
 A 2007 study reported bears as legally protected under the three wildlife laws then in force in northern Pakistan. This page does not list the current law text for each region. This subspecies is also listed in Appendix I of CITES, so commercial international trade in it is generally banned.
 
-### People and the Himalayan brown bear
+### People and this animal
 
 People and bears share the high pastures around places such as Deosai. Herders, visitors and park staff all use these mountains, so local support is important for the bear's future. The dangers reported for this bear are listed under Threats below.
 

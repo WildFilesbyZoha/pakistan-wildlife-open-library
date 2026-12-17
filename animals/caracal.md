@@ -5,7 +5,7 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 
 ## Caracal
 
-**Scientific name:** *Caracal caracal* (Schreber, 1776)
+**Scientific name:** *Caracal caracal*
 **Urdu name:** سیاہ گوش (Siah Gosh)
 **Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the 2004 national assessment. These are two different lists, so both can be true at the same time.
 **Last updated:** 17 December 2026
@@ -68,7 +68,7 @@ The caracal is Least Concern in the world (IUCN Red List, published 2016, assess
 
 In Sindh, the caracal is a protected animal under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020. Asian caracals are listed in CITES Appendix I, so commercial international trade in them is generally not allowed. CITES lists Appendix I for Asian populations, including Pakistan, and Appendix II for African populations. This page names the Sindh law checked for this page; it does not list every province's current law text.
 
-### People and the caracal
+### People and this animal
 
 Sadly, the caracal sometimes kills goats, sheep or poultry, and this brings it into conflict with people. People sometimes persecute caracals, especially after livestock is killed. Keeping goats and sheep safe at night helps caracals and people live side by side.
 
@@ -99,6 +99,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 ## Words to know
 
+- **IUCN Red List:** the world list that tells how much danger a species is in. **Least Concern** means the species is not in high danger in the world at present, but it can still be in danger in Pakistan.
 - **Native:** belonging naturally in a place, not brought there by people.
 - **Subspecies:** a named group within a species, different in some ways from other groups of the same species.
 - **Carnivore:** an animal that eats meat.
@@ -117,7 +118,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 ## Sources
 
 - Avgan, B., Henschel, P. & Ghoddousi, A. 2016. *Caracal caracal*. The IUCN Red List of Threatened Species 2016: e.T3847A50650230. [https://www.iucnredlist.org/species/3847/50650230](https://www.iucnredlist.org/species/3847/50650230)
-- Kitchener, A. C. et al. 2017. A revised taxonomy of the Felidae. *Cat News* Special Issue 11.
+- Kitchener, A. C. et al. 2017. A revised taxonomy of the Felidae. *Cat News* Special Issue 11. [https://catsg.org/_files/ugd/7a07e2_bef86871118c4e71867bd44fd3e7d929.pdf](https://catsg.org/_files/ugd/7a07e2_bef86871118c4e71867bd44fd3e7d929.pdf)
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan, based on the 2003 CAMP workshop. Cited by IUCN above. [https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals](https://www.academia.edu/3142343/Status_and_red_list_of_Pakistan_s_mammals)
 - IUCN SSC Cat Specialist Group. Living Species, Caracal (no date shown; accessed 17 December 2026). [https://www.catsg.org/living-species-caracal](https://www.catsg.org/living-species-caracal)
 - Animal Diversity Web. *Caracal caracal* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Caracal_caracal/](https://animaldiversity.org/accounts/Caracal_caracal/)

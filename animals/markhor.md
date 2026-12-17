@@ -62,7 +62,7 @@ After the winter breeding season, female markhors give birth in spring, when fre
 
 ## Extended information for students
 
-### How many are left? (population)
+### Population
 
 There is no single exact count for all of Pakistan today. Two sourced estimates are shown here:
 
@@ -71,13 +71,13 @@ There is no single exact count for all of Pakistan today. Two sourced estimates 
 
 These numbers used different places and different methods, so they cannot be added together.
 
-### Danger and legal protection
+### Danger status and legal protection
 
 On the world IUCN Red List, the markhor is **Near Threatened** (2015), and its numbers were increasing at that time. Inside Pakistan, an older national list (2004) called the flare-horned markhor **Endangered** and the straight-horned markhor **Vulnerable**. That list is old, so it shows the past, not today.
 
 The markhor is in CITES Appendix I. Pakistan is allowed a special quota of only **12 hunting trophies a year** to leave the country. Wildlife laws in Khyber Pakhtunkhwa and Balochistan, and in Gilgit-Baltistan and Azad Jammu and Kashmir, protect markhor. Female markhor are protected, and hunting needs special licences and permits.
 
-### People and markhor
+### People and this animal
 
 Reported problems include illegal hunting, loss of habitat, too many farm animals eating the same grass, and diseases passing from domestic goats to markhor. In some places, a very small number of trophy-size male markhor may be hunted with strict permits. Local communities receive **80% of the money**, which gives them a reason to protect markhor and stop poachers.
 

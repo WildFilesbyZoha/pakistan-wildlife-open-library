@@ -5,7 +5,7 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 
 ## Greater Flamingo
 
-**Scientific name:** *Phoenicopterus roseus* Pallas, 1811
+**Scientific name:** *Phoenicopterus roseus*
 **Urdu name:** بڑا راج ہنس (Bara Raj Hans)
 **Status:** Least Concern (IUCN Red List, assessed 2018, published 2019)
 **Last updated:** 17 December 2026
@@ -68,7 +68,7 @@ The world population was estimated at 550,000 to 680,000 birds (Wetlands Interna
 
 The greater flamingo is Least Concern (IUCN Red List, assessed 2018, published 2019). In Sindh, all flamingos are protected animals under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule. International trade in flamingos is controlled under CITES Appendix II. This page names the Sindh law checked for this page; it does not list the current Punjab and Balochistan law text, even though the bird is also recorded in those provinces.
 
-### People and the greater flamingo
+### People and this animal
 
 People and flamingos share the same wetlands. Fishing, ports and growing towns use the coast where flamingos feed, so keeping some quiet, shallow feeding places safe helps both birds and the people who depend on healthy wetlands. The dangers themselves are listed under Threats below.
 
@@ -107,7 +107,7 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 - **Filter feeder:** an animal that strains tiny food from water or mud.
 - **Colony:** a large group of birds breeding together in one place.
 - **Crop milk:** food made in a parent bird's crop and fed to its chick.
-- **Creche:** a group of young birds gathered together and watched by adult birds.
+- **Crèche:** a group of young birds gathered together and watched by adult birds.
 - **Fledge:** to grow flight feathers and become ready to fly.
 
 ## Questions for students

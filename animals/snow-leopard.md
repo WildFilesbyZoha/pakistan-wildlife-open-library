@@ -60,7 +60,7 @@ Female snow leopards give birth in a sheltered den, often among rocks or in a ca
 
 ## Extended information for students
 
-### How many are left? (population)
+### Population
 
 Pakistan's first nationwide scientific assessment of snow leopards gave two estimates:
 
@@ -69,13 +69,13 @@ Pakistan's first nationwide scientific assessment of snow leopards gave two esti
 
 These are estimates, not exact counts. The uncertainty is wide, so the true number could be higher or lower. Older guesses of 200 to 420 should not be used now.
 
-### Danger and legal protection
+### Danger status and legal protection
 
 On the world IUCN Red List, the snow leopard is **Vulnerable** (2026). Scientists estimate about 5,352 to 7,006 mature snow leopards (adults able to breed) in the whole world, and the number is going down. Inside Pakistan, the national list of 2004 called it **Critically Endangered**. No newer national assessment has been verified.
 
 Snow leopards are protected animals in the laws of Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir. They are also in CITES Appendix I, so selling them across countries for money is generally not allowed.
 
-### People and snow leopards
+### People and this animal
 
 Sometimes a snow leopard kills sheep or goats. For a mountain family, even one animal lost is a big loss, and some herders have killed snow leopards in revenge. To stop this, groups like the Snow Leopard Foundation have helped with livestock insurance, animal vaccination, strong night pens designed to keep leopards out, and handicrafts that families can sell. Protecting the snow leopard can also help protect mountain plants, soil and rivers.
 
