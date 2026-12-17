@@ -17,7 +17,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 <div class="library-tools">
   <p>
     <label for="animal-search">Search animals</label><br>
-    <input id="animal-search" type="search" placeholder="Try: Markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" style="max-width:100%;width:32em;">
+    <input id="animal-search" type="search" placeholder="Try: Markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" dir="auto" style="max-width:100%;width:32em;">
   </p>
   <p>
     <label for="group-filter">Group</label><br>
@@ -112,7 +112,11 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
     noAnimals.style.display = shown === 0 ? '' : 'none';
   }
 
-  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('input', function () {
+    searchInput.dir = /[\u0600-\u06FF]/.test(searchInput.value) ? 'rtl' : 'ltr';
+    searchInput.style.textAlign = searchInput.dir === 'rtl' ? 'right' : 'left';
+    applyFilters();
+  });
   groupFilter.addEventListener('change', applyFilters);
   statusFilter.addEventListener('change', applyFilters);
   applyFilters();
@@ -123,8 +127,8 @@ More animals are added as their Wild Files by Zoha videos are published. Nothing
 
 ## How to use this library
 
-Schools, universities and students may use these pages free of charge for learning and teaching, with credit to Pakistan Wildlife Open Library by Zoha Niaz. The text is shared under CC BY 4.0 with credit to Pakistan Wildlife Open Library by Zoha Niaz.
+Schools, universities and students may use these pages free of charge for learning and teaching. The text is shared under CC BY 4.0, with credit to Pakistan Wildlife Open Library by Zoha Niaz.
 
 ## A note on honesty
 
-Facts are checked against trusted sources such as the IUCN Red List. If an image is made with AI, the page says so clearly. If we are not sure about something, we do not print it as fact.
+Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages do not carry their own images at present. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
