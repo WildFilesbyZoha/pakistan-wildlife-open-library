@@ -17,7 +17,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 <div class="library-tools">
   <p>
     <label for="animal-search">Search animals</label><br>
-    <input id="animal-search" type="search" placeholder="Try: markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" style="max-width:100%;width:32em;">
+    <input id="animal-search" type="search" placeholder="Try: Markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" style="max-width:100%;width:32em;">
   </p>
   <p>
     <label for="group-filter">Group</label><br>
