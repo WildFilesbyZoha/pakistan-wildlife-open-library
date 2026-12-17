@@ -152,9 +152,9 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Snow Leopard: The Ghost Cat Nobody Ever Sees | Pakistan's Hidden Predator" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/X5IVynwpk8Q" title="Wild Files by Zoha video about the Snow Leopard" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Snow Leopard: The Ghost Cat Nobody Ever Sees \| Pakistan's Hidden Predator](https://youtu.be/X5IVynwpk8Q)
+[Watch the Wild Files by Zoha video about the Snow Leopard on YouTube](https://youtu.be/X5IVynwpk8Q)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 

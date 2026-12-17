@@ -6,7 +6,7 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 ## Caracal
 
 **Scientific name:** *Caracal caracal*
-**Urdu name:** سیاہ گوش (Siah Gosh)
+**Urdu name:** سیاہ گوش (Siyah Gosh)
 **Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.
 **Last updated:** 17 December 2026
 
@@ -104,7 +104,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 - Common name: Caracal
 - Scientific name: *Caracal caracal*
-- Urdu name: سیاہ گوش (Siah Gosh)
+- Urdu name: سیاہ گوش (Siyah Gosh)
 - Group: Mammal
 - Family: Felidae, the cat family
 - Where in Pakistan: Balochistan, Punjab, Sindh (reported areas; no complete map exists)
@@ -131,7 +131,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 ## Questions for students
 
-1. How can the caracal be Least Concern in the world and Critically Endangered in Pakistan at the same time?
+1. How can the caracal be Least Concern in the world and listed as Critically Endangered in Pakistan in the old 2004 national assessment?
 2. Why does a caracal need bushes or other cover, even in dry and open country?
 3. What can people do to help caracals and livestock live side by side?
 
@@ -149,9 +149,9 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Caracal: The Wild Cat With Radar Ears | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;max-width:360px;margin:0 auto;aspect-ratio:9/16;overflow:hidden;"><iframe src="https://www.youtube.com/embed/WB0lY6cSMfU" title="Wild Files by Zoha video about the Caracal" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Caracal: The Wild Cat With Radar Ears \| Hidden Files](https://youtube.com/shorts/WB0lY6cSMfU)
+[Watch the Wild Files by Zoha video about the Caracal on YouTube](https://youtube.com/shorts/WB0lY6cSMfU)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 

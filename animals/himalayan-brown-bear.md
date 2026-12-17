@@ -6,7 +6,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 ## Himalayan Brown Bear
 
 **Scientific name:** *Ursus arctos isabellinus*
-**Urdu name:** ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh)
+**Urdu name:** ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)
 **Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.
 **Last updated:** 17 December 2026
 
@@ -49,7 +49,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 ## About
 
-The Himalayan brown bear is a subspecies of the brown bear. It is the brown bear found in Pakistan. It lives high in the northern mountains, where winters are long and cold. Brown bears as a whole species are listed as Least Concern in the world, but in Pakistan this bear is in serious danger because very few are left and they live in small, separate groups.
+The Himalayan brown bear is a subspecies of the brown bear. It is the brown bear found in Pakistan. It lives high in the northern mountains, where winters are long and cold. Brown bears as a whole species are listed as Least Concern in the world, but the old 2004 national assessment listed this subspecies as Critically Endangered in Pakistan. That old list shows the past, not today.
 
 ## Appearance
 
@@ -61,7 +61,7 @@ This bear has a thick coat. It is often sandy brown to reddish brown, but the co
 
 In Pakistan, brown bears live in the Himalaya, Karakoram and Hindu Kush mountain ranges. An important home of this bear is Deosai National Park in Gilgit-Baltistan. Deosai is a high, open plateau. It was declared a national park in 1993, mainly to protect this bear.
 
-Other small groups were reported in places such as Minimerg, Nanga Parbat, Central Karakoram, Khunjerab, Ghizer, Karambar, Tirch Mir, Kaghan and the Neelam Valley.
+Other small groups were reported in places such as Minimerg, Nanga Parbat, Central Karakoram, Khunjerab, Ghizer, Karambar, Tirch Mir, Kaghan and the Neelum Valley.
 
 ## Habitat
 
@@ -109,7 +109,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 
 - Common name: Himalayan Brown Bear
 - Scientific name: *Ursus arctos isabellinus*
-- Urdu name: ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh)
+- Urdu name: ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)
 - Group: Mammal
 - Family: Ursidae, the bear family
 - Where in Pakistan: Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir (northern mountains)
@@ -137,7 +137,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 
 ## Questions for students
 
-1. How can the brown bear species be Least Concern in the world while this subspecies is Critically Endangered in Pakistan?
+1. How can the brown bear species be Least Concern in the world while this subspecies was listed as Critically Endangered in Pakistan in the old 2004 national assessment?
 2. Why can a slow birth rate make recovery slow for this bear?
 3. What should a visitor to Deosai do to help protect bears?
 
@@ -154,9 +154,9 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="The Brown Bear of Deosai | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;max-width:360px;margin:0 auto;aspect-ratio:9/16;overflow:hidden;"><iframe src="https://www.youtube.com/embed/qUsM78AMmZ4" title="Wild Files by Zoha video about the Himalayan Brown Bear" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[The Brown Bear of Deosai \| Hidden Files](https://youtube.com/shorts/qUsM78AMmZ4)
+[Watch the Wild Files by Zoha video about the Himalayan Brown Bear on YouTube](https://youtube.com/shorts/qUsM78AMmZ4)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 

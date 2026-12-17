@@ -154,9 +154,9 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 
 ## Watch
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube.com/embed/eaZ8m-3OYzA" title="Flamingos Turn Karachi Pink Every Winter | Hidden Files" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+<div style="position:relative;max-width:360px;margin:0 auto;aspect-ratio:9/16;overflow:hidden;"><iframe src="https://www.youtube.com/embed/eaZ8m-3OYzA" title="Wild Files by Zoha video about the Greater Flamingo" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 
-[Flamingos Turn Karachi Pink Every Winter \| Hidden Files](https://youtube.com/shorts/eaZ8m-3OYzA)
+[Watch the Wild Files by Zoha video about the Greater Flamingo on YouTube](https://youtube.com/shorts/eaZ8m-3OYzA)
 
 Disclosure: this video carries YouTube's AI-generated content label.
 
