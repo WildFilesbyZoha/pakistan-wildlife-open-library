@@ -6,15 +6,118 @@ Every animal has its own page: what it is, where it lives in Pakistan, what it e
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
+**Last updated:** 17 December 2026
+
 ## Animals
 
-- [Markhor](animals/markhor.md), Pakistan's national animal
-- [Snow Leopard](animals/snow-leopard.md), the ghost cat of the high mountains
-- [Indus River Dolphin](animals/indus-river-dolphin.md), the blind dolphin of the Indus
-- [Indian Pangolin](animals/indian-pangolin.md), the shy animal covered in scales
-- [Caracal](animals/caracal.md), the tufted-eared wild cat of dry hills and deserts
-- [Himalayan Brown Bear](animals/himalayan-brown-bear.md), the great bear of Deosai and the high mountains
-- [Greater Flamingo](animals/greater-flamingo.md), the pink wading bird of Pakistan's wetlands and coast
+This library currently has **7 animals**.
+
+Search by English name, Urdu name, Roman Urdu name or scientific name. You can also filter by group and by **global IUCN status**. The status filter shows the animal's global IUCN status only. Pakistan status may differ, so please read the animal's own page for its Pakistan status.
+
+<div class="library-tools">
+  <p>
+    <label for="animal-search">Search animals</label><br>
+    <input id="animal-search" type="search" placeholder="Try: markhor, مارخور, Siah Gosh, or a scientific name" autocomplete="off" style="max-width:100%;width:32em;">
+  </p>
+  <p>
+    <label for="group-filter">Group</label><br>
+    <select id="group-filter">
+      <option value="all">All</option>
+      <option value="mammals">Mammals</option>
+      <option value="birds">Birds</option>
+    </select>
+  </p>
+  <p>
+    <label for="status-filter">Global IUCN status</label><br>
+    <select id="status-filter">
+      <option value="all">All global IUCN statuses</option>
+      <option value="near-threatened">Near Threatened</option>
+      <option value="vulnerable">Vulnerable</option>
+      <option value="endangered">Endangered</option>
+      <option value="least-concern">Least Concern</option>
+    </select>
+  </p>
+  <p id="animal-count" aria-live="polite">Showing 7 of 7 animals</p>
+  <p id="no-animals" style="display:none;">No animals match your search and filters. Please try another name or choose All.</p>
+</div>
+
+<ul id="animal-list">
+  <li class="animal-item" data-group="mammals" data-status="near-threatened" data-search="markhor مارخور markhor capra falconeri mammal near threatened">
+    <a href="animals/markhor.md">Markhor</a>, Pakistan's national animal<br>
+    Urdu name: مارخور · Scientific name: <em>Capra falconeri</em> · Group: Mammal · Global IUCN status: Near Threatened
+  </li>
+  <li class="animal-item" data-group="mammals" data-status="vulnerable" data-search="snow leopard برفانی چیتا barfani cheeta panthera uncia mammal vulnerable">
+    <a href="animals/snow-leopard.md">Snow Leopard</a>, the ghost cat of the high mountains<br>
+    Urdu name: برفانی چیتا · Scientific name: <em>Panthera uncia</em> · Group: Mammal · Global IUCN status: Vulnerable
+  </li>
+  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indus river dolphin بلھن bulhan bhulan platanista minor mammal endangered">
+    <a href="animals/indus-river-dolphin.md">Indus River Dolphin</a>, the blind dolphin of the Indus<br>
+    Urdu name: بلھن · Scientific name: <em>Platanista minor</em> · Group: Mammal · Global IUCN status: Endangered
+  </li>
+  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indian pangolin سال saal manis crassicaudata mammal endangered">
+    <a href="animals/indian-pangolin.md">Indian Pangolin</a>, the shy animal covered in scales<br>
+    Urdu name: سال · Scientific name: <em>Manis crassicaudata</em> · Group: Mammal · Global IUCN status: Endangered
+  </li>
+  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="caracal سیاہ گوش siah gosh caracal caracal mammal least concern">
+    <a href="animals/caracal.md">Caracal</a>, the tufted-eared wild cat of dry hills and deserts<br>
+    Urdu name: سیاہ گوش (Siah Gosh) · Scientific name: <em>Caracal caracal</em> · Group: Mammal · Global IUCN status: Least Concern
+  </li>
+  <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="himalayan brown bear ہمالیائی بھورا ریچھ himaliyai bhoora reechh ursus arctos isabellinus mammal least concern">
+    <a href="animals/himalayan-brown-bear.md">Himalayan Brown Bear</a>, the great bear of Deosai and the high mountains<br>
+    Urdu name: ہمالیائی بھورا ریچھ (Himaliyai Bhoora Reechh) · Scientific name: <em>Ursus arctos isabellinus</em> · Group: Mammal · Global IUCN status: Least Concern (brown bear species)
+  </li>
+  <li class="animal-item" data-group="birds" data-status="least-concern" data-search="greater flamingo بڑا راج ہنس bara raj hans phoenicopterus roseus bird least concern">
+    <a href="animals/greater-flamingo.md">Greater Flamingo</a>, the pink wading bird of Pakistan's wetlands and coast<br>
+    Urdu name: بڑا راج ہنس (Bara Raj Hans) · Scientific name: <em>Phoenicopterus roseus</em> · Group: Bird · Global IUCN status: Least Concern
+  </li>
+</ul>
+
+<script>
+(function () {
+  var searchInput = document.getElementById('animal-search');
+  var groupFilter = document.getElementById('group-filter');
+  var statusFilter = document.getElementById('status-filter');
+  var countText = document.getElementById('animal-count');
+  var noAnimals = document.getElementById('no-animals');
+  var items = document.querySelectorAll('.animal-item');
+
+  if (!searchInput || !groupFilter || !statusFilter || !countText || !noAnimals || !items) {
+    return;
+  }
+
+  function normalise(value) {
+    return String(value || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  }
+
+  function applyFilters() {
+    var query = normalise(searchInput.value);
+    var group = groupFilter.value;
+    var status = statusFilter.value;
+    var shown = 0;
+
+    items.forEach(function (item) {
+      var searchText = normalise((item.getAttribute('data-search') || '') + ' ' + (item.textContent || ''));
+      var matchesSearch = query === '' || searchText.indexOf(query) !== -1;
+      var matchesGroup = group === 'all' || item.getAttribute('data-group') === group;
+      var matchesStatus = status === 'all' || item.getAttribute('data-status') === status;
+      var show = matchesSearch && matchesGroup && matchesStatus;
+
+      item.style.display = show ? '' : 'none';
+      if (show) {
+        shown += 1;
+      }
+    });
+
+    countText.textContent = 'Showing ' + shown + ' of ' + items.length + ' animals';
+    noAnimals.style.display = shown === 0 ? '' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  groupFilter.addEventListener('change', applyFilters);
+  statusFilter.addEventListener('change', applyFilters);
+  applyFilters();
+})();
+</script>
 
 More animals are added as their Wild Files by Zoha videos are published. Nothing appears here before it appears on YouTube.
 
