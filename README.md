@@ -2,7 +2,7 @@
 
 A free, open library of Pakistan's wild animals, written in simple English for students, teachers and anyone who loves wildlife.
 
-Every animal has its own page: what it is, where it lives in Pakistan, what it eats, what threatens it, and how people can help protect it. Urdu names are included and checked by the founder before publishing.
+Every animal has its own page: what it is, where it lives in Pakistan, what it eats, what threatens it, and how people can help protect it. Urdu names and a short Urdu summary on every animal page are included and checked by the founder before publishing.
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
@@ -44,19 +44,19 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 <ul id="animal-list">
   <li class="animal-item" data-group="mammals" data-status="near-threatened" data-search="markhor مارخور markhor capra falconeri mammal near threatened">
     <a href="animals/markhor.md">Markhor</a>, Pakistan's national animal<br>
-    Urdu name: مارخور · Scientific name: <em>Capra falconeri</em> · Group: Mammal · Global IUCN status: Near Threatened
+    Urdu name: مارخور (Markhor) · Scientific name: <em>Capra falconeri</em> · Group: Mammal · Global IUCN status: Near Threatened
   </li>
   <li class="animal-item" data-group="mammals" data-status="vulnerable" data-search="snow leopard برفانی چیتا barfani cheeta panthera uncia mammal vulnerable">
     <a href="animals/snow-leopard.md">Snow Leopard</a>, the ghost cat of the high mountains<br>
-    Urdu name: برفانی چیتا · Scientific name: <em>Panthera uncia</em> · Group: Mammal · Global IUCN status: Vulnerable
+    Urdu name: برفانی چیتا (Barfani Cheeta) · Scientific name: <em>Panthera uncia</em> · Group: Mammal · Global IUCN status: Vulnerable
   </li>
-  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indus river dolphin بلھن bulhan bhulan platanista minor mammal endangered">
+  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indus river dolphin بھلن bhulan platanista minor mammal endangered">
     <a href="animals/indus-river-dolphin.md">Indus River Dolphin</a>, the blind dolphin of the Indus<br>
-    Urdu name: بلھن · Scientific name: <em>Platanista minor</em> · Group: Mammal · Global IUCN status: Endangered
+    Urdu name: بھلن (Bhulan) · Scientific name: <em>Platanista minor</em> · Group: Mammal · Global IUCN status: Endangered
   </li>
-  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indian pangolin سال saal manis crassicaudata mammal endangered">
+  <li class="animal-item" data-group="mammals" data-status="endangered" data-search="indian pangolin ہندوستانی پینگولن hindustani pangolin manis crassicaudata mammal endangered">
     <a href="animals/indian-pangolin.md">Indian Pangolin</a>, the shy animal covered in scales<br>
-    Urdu name: سال · Scientific name: <em>Manis crassicaudata</em> · Group: Mammal · Global IUCN status: Endangered
+    Urdu name: ہندوستانی پینگولن (Hindustani Pangolin) · Scientific name: <em>Manis crassicaudata</em> · Group: Mammal · Global IUCN status: Endangered
   </li>
   <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="caracal سیاہ گوش siah gosh caracal caracal mammal least concern">
     <a href="animals/caracal.md">Caracal</a>, the tufted-eared wild cat of dry hills and deserts<br>
