@@ -1,5 +1,5 @@
 ---
-title: "Caracal | Pakistan Wildlife Open Library"
+title: "Caracal"
 description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Indus River Dolphin | Pakistan Wildlife Open Library"
+title: "Indus River Dolphin"
 description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -96,10 +96,16 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 - Scientific name: *Platanista minor*
 - Urdu name: بھلن (Bhulan)
 - Group: Mammal
-- Global IUCN status: Endangered (2022)
-- Pakistan status: Endangered in the old 2004 national assessment (this old list shows the past, not today)
+- Family: Platanistidae
+- Where in Pakistan: Sindh and Punjab, in stretches of the Indus River
 - Habitat: Fresh water in the deepest part of the Indus River, in Sindh and Punjab
 - Food: Fish, including catfish and carp, shrimp, prawns and other small river animals
+- Young ones: Usually one calf at a time
+- Global IUCN status: Endangered (2022)
+- Pakistan status: Endangered in the old 2004 national assessment (this old list shows the past, not today)
+- Population in Pakistan: An estimated 1,987 dolphins in 2017 in the three largest groups
+- CITES: Appendix I
+- Legal protection: Protected animal under the laws of Sindh, Punjab and Khyber Pakhtunkhwa; the Guddu-Sukkur stretch is a dolphin reserve
 
 ## Words to know
 
@@ -120,14 +126,13 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 ## Sources
 
-- IUCN Red List. Indus river dolphin (*Platanista minor*), Endangered assessment, 2022. https://www.iucnredlist.org
+- IUCN Red List. Indus river dolphin (*Platanista minor*), Endangered assessment, 2022. https://www.iucnredlist.org/species/41757/243168232
 - Aisha et al. 2025. Dolphin population study. Research Repository, University of St Andrews. https://research-repository.st-andrews.ac.uk
-- WWF. 2017 dolphin survey. https://wwf.panda.org
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
 - Embassy of Pakistan, Copenhagen. Basic facts: National Animal, Markhor; National Mammal, Indus River Dolphin. https://www.pakistanembassy.dk/about-pakistan/basic-facts/
-- WWF. Indus river dolphin. https://www.worldwildlife.org
-- Animal Diversity Web. *Platanista minor*. https://animaldiversity.org
-- Smithsonian's National Zoo. Indus river dolphin. https://nationalzoo.si.edu
+- WWF. Indus River dolphin. https://www.worldwildlife.org/species/dolphin-and-porpoise/indus-river-dolphin/
+- Animal Diversity Web. *Platanista minor*. https://animaldiversity.org/accounts/Platanista_minor/
+- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
 
 ## Watch
 

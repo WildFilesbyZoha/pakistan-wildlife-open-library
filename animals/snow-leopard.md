@@ -1,5 +1,5 @@
 ---
-title: "Snow Leopard | Pakistan Wildlife Open Library"
+title: "Snow Leopard"
 description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -38,7 +38,7 @@ A snow leopard has thick, pale grey or creamy fur with dark spots and ring-shape
 
 **Where in Pakistan:** Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir
 
-In Pakistan, snow leopards live in the high mountains of the north. They are found in Gilgit-Baltistan and in parts of Khyber Pakhtunkhwa and Azad Jammu and Kashmir, in the Karakoram, Hindu Kush and western Himalaya ranges. In Pakistan, it lives only in the high northern mountains: the Hindu Kush, Pamir, Karakoram and Himalaya ranges. Most of its Pakistan range, more than 60%, is in Gilgit-Baltistan. Its reported range also includes Chitral, Kohistan and Swat in Khyber Pakhtunkhwa, and Neelum District in Azad Jammu and Kashmir.
+In Pakistan, snow leopards live in the high mountains of the north. They are found in Gilgit-Baltistan and in parts of Khyber Pakhtunkhwa and Azad Jammu and Kashmir, in the Karakoram, Hindu Kush and western Himalaya ranges. Most of its Pakistan range, more than 60%, is in Gilgit-Baltistan. Its reported range also includes Chitral, Kohistan and Swat in Khyber Pakhtunkhwa, and Neelum District in Azad Jammu and Kashmir.
 
 Their home is steep and rocky, with cliffs, narrow valleys, alpine meadows and areas above the tree line. They need large, quiet areas where wild prey such as ibex and markhor can live. Snow leopards move with the seasons and follow their prey. In winter they may come lower, closer to villages, which can bring them near livestock and people.
 
@@ -48,7 +48,7 @@ In Pakistan, the Snow Leopard Foundation describes its home as cold, rocky mount
 
 ## Food
 
-Snow leopards are meat eaters. They hunt wild sheep and goats such as ibex and markhor, and also smaller animals such as marmots, hares and birds when they can catch them. It hunts wild mountain animals such as ibex, markhor, blue sheep and marmots. A snow leopard usually stalks its prey quietly, using rocks for cover, then rushes forward in a short, powerful chase. It can jump far and climb steep ground. After a kill, it may stay near the food and eat over several days, hiding the remains among rocks. When wild prey is scarce, a snow leopard may kill sheep or goats belonging to local families. This causes real loss for poor herders and can lead to conflict.
+Snow leopards are meat eaters. They hunt wild sheep and goats such as ibex and markhor, and also smaller animals such as marmots, hares and birds when they can catch them. A snow leopard usually stalks its prey quietly, using rocks for cover, then rushes forward in a short, powerful chase. It can jump far and climb steep ground. After a kill, it may stay near the food and eat over several days, hiding the remains among rocks. When wild prey is scarce, a snow leopard may kill sheep or goats belonging to local families. This causes real loss for poor herders and can lead to conflict.
 
 ## Behaviour and life
 
@@ -93,10 +93,16 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - Scientific name: *Panthera uncia*
 - Urdu name: برفانی چیتا (Barfani Cheeta)
 - Group: Mammal
-- Global IUCN status: Vulnerable (2026)
-- Pakistan status: Critically Endangered in the old 2004 national assessment (this old list shows the past, not today)
+- Family: Felidae, the cat family
+- Where in Pakistan: Gilgit-Baltistan, Khyber Pakhtunkhwa, Azad Jammu and Kashmir (high northern mountains)
 - Habitat: Cold, rocky high mountains in northern Pakistan, mostly between 3,000 and 5,500 metres above sea level
 - Food: Wild sheep and goats such as ibex and markhor, blue sheep, marmots, hares and birds
+- Young ones: Usually two or three cubs; cubs stay with their mother for well over a year
+- Global IUCN status: Vulnerable (2026)
+- Pakistan status: Critically Endangered in the old 2004 national assessment (this old list shows the past, not today)
+- Population in Pakistan: Estimates of 155 (camera traps, 2010-2019) and 167 (DNA tests, 2017-2023); these are estimates, not exact counts
+- CITES: Appendix I; selling snow leopards across countries for money is generally not allowed
+- Legal protection: Protected animal in the laws of Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir
 
 ## Words to know
 
@@ -121,9 +127,8 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - Snow Leopard Foundation Pakistan. Snow Leopard Conservation in Pakistan. https://slf.org.pk/snow-leopard-conservation-in-pakistan-world-wildlife-day-2026/
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
 - WWF-Pakistan. AI-powered camera traps bring humans and wildlife together in Gilgit-Baltistan. https://www.wwfpak.org/?388535/AI-powered-camera-traps-bring-humans-and-wildlife-together-in-Gilgit-Baltistan
-- Snow Leopard Trust. https://snowleopard.org/
-- WWF. https://www.worldwildlife.org/
-- Animal Diversity Web. https://animaldiversity.org/
+- Animal Diversity Web. *Panthera uncia*. https://animaldiversity.org/accounts/Panthera_uncia/
+- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
 
 ## Watch
 

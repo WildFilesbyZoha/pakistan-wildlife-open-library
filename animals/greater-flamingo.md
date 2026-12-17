@@ -1,5 +1,5 @@
 ---
-title: "Greater Flamingo | Pakistan Wildlife Open Library"
+title: "Greater Flamingo"
 description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -70,7 +70,7 @@ The greater flamingo is Least Concern (IUCN Red List, assessed 2018, published 2
 
 ### People and the greater flamingo
 
-At Gwadar, researchers named port construction, growing towns, hunting and poaching as threats to coastal birds. Pollution, heavy metals and lead shot can poison flamingos. Hunting, poaching and egg collecting harm them in some places. Power lines and fences can also kill flamingos when birds fly into them.
+People and flamingos share the same wetlands. Fishing, ports and growing towns use the coast where flamingos feed, so keeping some quiet, shallow feeding places safe helps both birds and the people who depend on healthy wetlands. The dangers themselves are listed under Threats below.
 
 ## Threats
 
@@ -92,7 +92,7 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 - Food: Tiny animals and algae filtered from shallow salty water and mud
 - Young ones: Usually one egg; incubation about 27 to 31 days
 - Global IUCN status: Least Concern, assessed by BirdLife International in 2018, published in 2019
-- Pakistan status: Not stated on this page
+- Pakistan status: No verified Pakistan status is stated on this page
 - Population in Pakistan: Not verified yet; site counts are not a national total
 - CITES: Appendix II; international trade in flamingos is controlled
 - Legal protection: All flamingos are protected animals in Sindh under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule

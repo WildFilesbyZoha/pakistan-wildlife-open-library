@@ -1,5 +1,5 @@
 ---
-title: "Markhor | Pakistan Wildlife Open Library"
+title: "Markhor"
 description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -95,10 +95,16 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Scientific name: *Capra falconeri*
 - Urdu name: مارخور (Markhor)
 - Group: Mammal
-- Global IUCN status: Near Threatened (2015)
-- Pakistan status: Flare-horned markhor Endangered and straight-horned markhor Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
+- Family: Bovidae
+- Where in Pakistan: Gilgit-Baltistan, Khyber Pakhtunkhwa, Balochistan
 - Habitat: Steep, rocky mountains, mostly about 600 to 3,600 metres above sea level, with cliffs, open woodland, bushes and light forest
 - Food: Grasses, herbs, leaves, twigs, shrubs, bark and dry leaves
+- Young ones: Usually one kid in spring, sometimes two
+- Global IUCN status: Near Threatened (2015)
+- Pakistan status: Flare-horned markhor Endangered and straight-horned markhor Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
+- Population in Pakistan: No single exact count today; Pakistan reported about 12,000 in 2017, and a 2019-2021 study estimated 7,579 flare-horned markhor in northern Pakistan only
+- CITES: Appendix I, with a special Pakistan quota of only 12 hunting trophies a year
+- Legal protection: Protected under wildlife laws in Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Jammu and Kashmir; hunting needs special licences and permits
 
 ## Words to know
 
@@ -124,9 +130,8 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47, including Pakistan's report of about 12,000 markhor in 2017. https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
 - WWF-Pakistan. The magnificent markhor, in World Environment Day. https://www.wwfpak.org/take_action/world_environment_day/
-- WWF. https://www.worldwildlife.org/
-- Animal Diversity Web. https://animaldiversity.org/
-- Smithsonian's National Zoo. https://nationalzoo.si.edu/
+- Animal Diversity Web. *Capra falconeri*. https://animaldiversity.org/accounts/Capra_falconeri/
+- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
 
 ## Watch
 

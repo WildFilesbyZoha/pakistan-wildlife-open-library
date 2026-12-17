@@ -1,5 +1,5 @@
 ---
-title: "Himalayan Brown Bear | Pakistan Wildlife Open Library"
+title: "Himalayan Brown Bear"
 description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -69,13 +69,13 @@ Surveys have also counted bears in Deosai. In 2006, researchers counted 43 bears
 
 ### Danger status and legal protection
 
-The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies is Critically Endangered in Pakistan in the national Red List of mammals (Sheikh & Molur 2004). These are two different lists.
+The world and Pakistan statuses are different, as explained at the top of this page. They come from two different lists.
 
 A 2007 study reported bears as legally protected under the three wildlife laws then in force in northern Pakistan. Current law text for each region is not verified yet on this page. This subspecies is also listed in Appendix I of CITES, so commercial international trade in it is generally banned.
 
 ### People and the Himalayan brown bear
 
-A 2007 study reported that a growing human population, expanding infrastructure and more livestock were putting pressure on alpine pastures. Bears were poached for body parts and cubs, including for bear baiting, and unmanaged tourism was also a threat.
+People and bears share the high pastures around places such as Deosai. Herders, visitors and park staff all use these mountains, so local support is important for the bear's future. The dangers reported for this bear are listed under Threats below.
 
 ## Threats
 

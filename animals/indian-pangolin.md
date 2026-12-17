@@ -1,5 +1,5 @@
 ---
-title: "Indian Pangolin | Pakistan Wildlife Open Library"
+title: "Indian Pangolin"
 description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakistan. Free verified page for students by Zoha Niaz."
 ---
 
@@ -90,10 +90,16 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - Scientific name: *Manis crassicaudata*
 - Urdu name: ہندوستانی پینگولن (Hindustani Pangolin)
 - Group: Mammal
-- Global IUCN status: Endangered (2019)
-- Pakistan status: Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
+- Family: Manidae
+- Where in Pakistan: Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan (also recorded in Azad Jammu and Kashmir and Islamabad)
 - Habitat: Dry hills, scrub, grassland, thorn forest, foothills, desert and open forest, with burrows in loose soil
 - Food: Mainly ants and termites
+- Young ones: Usually one baby at a time
+- Global IUCN status: Endangered (2019)
+- Pakistan status: Vulnerable in the old 2004 national assessment (this old list shows the past, not today)
+- Population in Pakistan: Not verified yet; no reliable total number is known
+- CITES: Appendix I since 2017; selling pangolins or their scales across countries for money is generally not allowed
+- Legal protection: Protected under laws in several provinces and under Islamabad's law, but the lists differ from place to place
 
 ## Words to know
 
@@ -114,14 +120,14 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 ## Sources
 
-- IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. https://www.iucnredlist.org
+- IUCN Red List. Indian pangolin (*Manis crassicaudata*), Endangered assessment, 2019. https://www.iucnredlist.org/species/12761/123583998
 - WWF-Pakistan. Pangolin. https://www.wwfpak.org/our_work_/biodiversity/pangolin_/
 - Lead Pakistan. 16 February 2025. Saving the most trafficked mammal — one pangolin at a time. Reporting quoting WWF-Pakistan. https://leadpakistan.com.pk/news/saving-the-most-trafficked-mammal-one-pangolin-at-a-time/
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* IUCN Pakistan.
-- Mahmood et al. 2019. Potohar Plateau study. Cambridge University Press. https://www.cambridge.org
-- WWF. Indian pangolin. https://www.worldwildlife.org
-- Animal Diversity Web. *Manis crassicaudata*. https://animaldiversity.org
-- Smithsonian's National Zoo. Indian pangolin. https://nationalzoo.si.edu
+- Mahmood, T. et al. 2019. Distribution and illegal killing of the Endangered Indian pangolin *Manis crassicaudata* on the Potohar Plateau, Pakistan. *Oryx* 53(1): 159-164. https://doi.org/10.1017/S0030605317000023
+- WWF. Pangolin. https://www.worldwildlife.org/species/pangolin/
+- Animal Diversity Web. *Manis crassicaudata*. https://animaldiversity.org/accounts/Manis_crassicaudata/
+- CITES Appendices I, II and III, valid from 5 March 2026. https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf
 
 ## Watch
 
