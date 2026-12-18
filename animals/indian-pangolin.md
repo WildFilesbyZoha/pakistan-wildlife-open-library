@@ -5,9 +5,9 @@ description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakis
 
 ## Indian Pangolin
 
-**Scientific name:** *Manis crassicaudata*
-**Urdu name:** ہندوستانی پینگولن (Hindustani Pangolin)
-**Status:** Endangered in the world (IUCN Red List, 2019). Vulnerable in Pakistan in the old 2004 national assessment.
+**Scientific name:** *Manis crassicaudata*<br>
+**Urdu name:** ہندوستانی پینگولن (Hindustani Pangolin)<br>
+**Status:** Endangered in the world (IUCN Red List, 2019). Vulnerable in Pakistan in the old 2004 national assessment.<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -110,7 +110,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - Scientific name: *Manis crassicaudata*
 - Urdu name: ہندوستانی پینگولن (Hindustani Pangolin)
 - Group: Mammal
-- Family: Manidae
+- Family: Manidae, the pangolin family
 - Where in Pakistan: Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan (also recorded in Azad Jammu and Kashmir and Islamabad)
 - Habitat: Dry hills, scrub, grassland, thorn forest, foothills, desert and open forest, with burrows in loose soil
 - Food: Mainly ants and termites
@@ -122,7 +122,6 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 - Legal protection: Protected under laws in several provinces and under Islamabad's law; this page does not list each place's current law text
 
 ## Words to know
-
 - **Habitat:** the natural home of an animal, where it finds food and shelter.
 - **Population:** how many animals of one kind are alive in a place.
 - **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
@@ -159,7 +158,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Indian Pangolin. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html
+Niaz, Z. (2026). Indian Pangolin. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html)
 
 ---
 

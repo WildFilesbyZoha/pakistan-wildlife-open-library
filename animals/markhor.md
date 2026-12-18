@@ -5,9 +5,9 @@ description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Fre
 
 ## Markhor
 
-**Scientific name:** *Capra falconeri*
-**Urdu name:** مارخور (Markhor)
-**Status:** Near Threatened in the world (IUCN Red List, 2015). In Pakistan's old 2004 national assessment, the flare-horned markhor was Endangered and the straight-horned markhor was Vulnerable.
+**Scientific name:** *Capra falconeri*<br>
+**Urdu name:** مارخور (Markhor)<br>
+**Status:** Near Threatened in the world (IUCN Red List, 2015). In Pakistan's old 2004 national assessment, the flare-horned markhor was Endangered and the straight-horned markhor was Vulnerable.<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -48,7 +48,7 @@ description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Fre
 
 ## About
 
-The markhor is Pakistan's national animal and one of the most famous wild animals of our mountains. It is a large wild goat. The name markhor is often said to come from words meaning snake eater, but markhors do not eat snakes. They eat plants, like other goats. Markhors are strong climbers. They can walk and jump on steep rocks where few other animals can go. Seeing a markhor in the wild is a special moment, and many people in mountain areas feel proud of this animal. It is also a symbol of Pakistan's wild mountains. WWF-Pakistan says it helps spread seeds and wild grasses and is food for some mountain predators.
+The markhor is Pakistan's national animal and one of the most famous wild animals of our mountains. It is a large wild goat. The name markhor is often said to come from words meaning snake eater, but markhors do not eat snakes. They eat plants, like other goats. Markhors are strong climbers. They can walk and jump on steep rocks where few other animals can go. Seeing a markhor in the wild is a special moment, and many people in mountain areas feel proud of this animal. It is also a symbol of Pakistan's wild mountains. WWF-Pakistan says it helps spread the seeds of wild grasses and is food for some mountain predators.
 
 There are different forms of markhor. Scientists still discuss how many subspecies there are. In Pakistan the main forms are the flare-horned markhor in the north and the straight-horned markhor in the west.
 
@@ -115,7 +115,7 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Scientific name: *Capra falconeri*
 - Urdu name: مارخور (Markhor)
 - Group: Mammal
-- Family: Bovidae
+- Family: Bovidae, the cattle, antelope and goat family
 - Where in Pakistan: Gilgit-Baltistan, Khyber Pakhtunkhwa, Balochistan
 - Habitat: Steep, rocky mountains, mostly about 600 to 3,600 metres above sea level, with cliffs, open woodland, bushes and light forest
 - Food: Grasses, herbs, leaves, twigs, shrubs, bark and dry leaves
@@ -127,7 +127,6 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Legal protection: Protected under wildlife laws in Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Jammu and Kashmir; hunting needs special licences and permits
 
 ## Words to know
-
 - **Habitat:** the natural home of an animal, where it finds food and shelter.
 - **Population:** how many animals of one kind are alive in a place.
 - **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
@@ -148,7 +147,7 @@ People can help by respecting markhors and their mountain home. Never buy markho
 - Michel, S. & Rosen Michel, T. 2015. *Capra falconeri* (errata version published in 2016). The IUCN Red List of Threatened Species 2015: e.T3787A97218336. [https://www.iucnredlist.org/species/3787/97218336](https://www.iucnredlist.org/species/3787/97218336)
 - Ahmad et al. 2022. Density Pattern of Flare-Horned Markhor (*Capra falconeri*) in Northern Pakistan. *Sustainability* 14(15): 9567. [https://www.mdpi.com/2071-1050/14/15/9567](https://www.mdpi.com/2071-1050/14/15/9567)
 - Pakistan. 2019. Enhancement of quotas for markhor hunting trophies. CITES CoP18 Doc. 47 (withdrawn proposal; cited here only for Pakistan's reported figure of about 12,000 markhor in 2017, not as the authority for the current quota). [https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf](https://cites.org/sites/default/files/eng/cop/18/doc/E-CoP18-047-WITHDRAWN.pdf)
-- CITES. Resolution Conf. 10.15 (Rev. CoP14), Establishment of quotas for markhor hunting trophies: export quota of 12 hunting trophies from Pakistan per calendar year. [https://CITES.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf](https://CITES.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf)
+- CITES. Resolution Conf. 10.15 (Rev. CoP14), Establishment of quotas for markhor hunting trophies: export quota of 12 hunting trophies from Pakistan per calendar year. [https://cites.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf](https://cites.org/sites/default/files/documents/COP/19/resolution/E-Res-10-15-R14.pdf)
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - WWF-Pakistan. World Environment Day 2022: The Magnificent Markhor. [https://www.wwfpak.org/take_action/world_environment_day/](https://www.wwfpak.org/take_action/world_environment_day/)
 - Animal Diversity Web. *Capra falconeri* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Capra_falconeri/](https://animaldiversity.org/accounts/Capra_falconeri/)
@@ -164,7 +163,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Markhor. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html
+Niaz, Z. (2026). Markhor. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html)
 
 ---
 

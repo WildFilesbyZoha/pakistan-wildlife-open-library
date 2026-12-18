@@ -5,9 +5,9 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 
 ## Caracal
 
-**Scientific name:** *Caracal caracal*
-**Urdu name:** سیاہ گوش (Siyah Gosh)
-**Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.
+**Scientific name:** *Caracal caracal*<br>
+**Urdu name:** سیاہ گوش (Siyah Gosh)<br>
+**Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -118,7 +118,6 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 - Legal protection: Protected animal in Sindh under the 2020 Sindh Act; this page does not list every province's current law text
 
 ## Words to know
-
 - **IUCN Red List:** the world list that tells how much danger a species is in. **Least Concern** means the species is not in high danger in the world at present, but it can still be in danger in Pakistan.
 - **Native:** belonging naturally in a place, not brought there by people.
 - **Subspecies:** a named group within a species, different in some ways from other groups of the same species.
@@ -157,7 +156,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Caracal. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html
+Niaz, Z. (2026). Caracal. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html)
 
 ---
 

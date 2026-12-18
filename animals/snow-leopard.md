@@ -5,9 +5,9 @@ description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conserv
 
 ## Snow Leopard
 
-**Scientific name:** *Panthera uncia*
-**Urdu name:** برفانی چیتا (Barfani Cheeta)
-**Status:** Vulnerable in the world (IUCN Red List, 2026). Critically Endangered in Pakistan in the old 2004 national assessment.
+**Scientific name:** *Panthera uncia*<br>
+**Urdu name:** برفانی چیتا (Barfani Cheeta)<br>
+**Status:** Vulnerable in the world (IUCN Red List, 2026). Critically Endangered in Pakistan in the old 2004 national assessment.<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -125,7 +125,6 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 - Legal protection: Protected animal in the laws of Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir
 
 ## Words to know
-
 - **Habitat:** the natural home of an animal, where it finds food and shelter.
 - **Population:** how many animals of one kind are alive in a place.
 - **Estimate:** a careful calculation based on surveys. It is not an exact count, and the true number may be higher or lower.
@@ -160,7 +159,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Snow Leopard. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html
+Niaz, Z. (2026). Snow Leopard. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html)
 
 ---
 

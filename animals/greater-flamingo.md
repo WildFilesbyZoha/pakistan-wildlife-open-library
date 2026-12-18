@@ -5,9 +5,9 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 
 ## Greater Flamingo
 
-**Scientific name:** *Phoenicopterus roseus*
-**Urdu name:** بڑا راج ہنس (Bara Raj Hans)
-**Status:** Least Concern (IUCN Red List, assessed 2018, published 2019)
+**Scientific name:** *Phoenicopterus roseus*<br>
+**Urdu name:** بڑا راج ہنس (Bara Raj Hans)<br>
+**Status:** Least Concern (IUCN Red List, assessed 2018, published 2019).<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -106,21 +106,19 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 - Scientific name: *Phoenicopterus roseus*
 - Urdu name: بڑا راج ہنس (Bara Raj Hans)
 - Group: Bird
-- Family: Phoenicopteridae
+- Family: Phoenicopteridae, the flamingo family
 - Where in Pakistan: Recorded in Sindh, Balochistan and Punjab (coastal and inland salty wetlands)
 - Habitat: Coastal mudflats, estuaries, shallow lagoons and inland salty lakes
 - Food: Tiny animals and algae filtered from shallow salty water and mud
 - Young ones: Usually one egg; incubation about 27 to 31 days
 - Global IUCN status: Least Concern, assessed by BirdLife International in 2018, published in 2019
-- Pakistan status: No verified Pakistan status is stated on this page
+- Pakistan status: not listed in the sources used for this page
 - Population in Pakistan: No national total is given here; site counts are not a national total
 - CITES: Appendix II; international trade in flamingos is controlled
 - Legal protection: All flamingos are protected animals in Sindh under the Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020, First Schedule
 
 ## Words to know
-
 - **IUCN Red List:** the world list that tells how much danger a species is in. **Least Concern** means the species is not in high danger at present.
-
 - **Wetland:** land that is wet for much of the time, such as a shallow lake, lagoon or mudflat.
 - **Estuary:** the place where a river meets the sea.
 - **Lagoon:** a shallow area of water.
@@ -162,7 +160,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Greater Flamingo. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html
+Niaz, Z. (2026). Greater Flamingo. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html)
 
 ---
 

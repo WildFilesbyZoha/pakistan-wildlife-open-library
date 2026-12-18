@@ -5,9 +5,9 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 ## Himalayan Brown Bear
 
-**Scientific name:** *Ursus arctos isabellinus*
-**Urdu name:** ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)
-**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.
+**Scientific name:** *Ursus arctos isabellinus*<br>
+**Urdu name:** ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)<br>
+**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.<br>
 **Last updated:** 17 December 2026
 
 ## Urdu summary
@@ -123,9 +123,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 - Legal protection: Reported as legally protected under the three wildlife laws then in force in northern Pakistan in a 2007 study; this page does not list the current law text for each region
 
 ## Words to know
-
 - **IUCN Red List:** the world list that tells how much danger a species is in. **Least Concern** means the species as a whole is not in high danger, but a subspecies can still be in danger in Pakistan.
-
 - **Subspecies:** a named group within a species, different in some ways from other groups of the same species.
 - **Alpine meadow:** open grassland high in the mountains.
 - **Solitary:** living mostly alone.
@@ -162,7 +160,7 @@ Disclosure: this video carries YouTube's AI-generated content label.
 
 ## Cite this page
 
-Niaz, Z. (2026). Himalayan Brown Bear. Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html
+Niaz, Z. (2026). Himalayan Brown Bear. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html)
 
 ---
 
