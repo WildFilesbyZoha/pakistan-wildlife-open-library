@@ -135,6 +135,30 @@ Schools, universities and students may use these pages free of charge for learni
 
 Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages do not carry their own images at present. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
 
-<img src="assets/library-footer.jpg" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
+<img usemap="#library-footer-map" src="assets/library-footer.jpg" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
 
-<p style="text-align:center;"><a href="mailto:zohaniazofficial82@gmail.com" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Connect</a> <a href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Share on WhatsApp</a> <a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Share</a></p>
+<map name="library-footer-map">
+<area shape="rect" coords="1030,390,1290,505" href="mailto:zohaniazofficial82@gmail.com" alt="Connect" title="Connect">
+<area shape="rect" coords="1305,390,1710,505" href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" alt="Share on WhatsApp" title="Share on WhatsApp">
+<area shape="rect" coords="1725,390,1955,505" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" alt="Share" title="Share">
+</map>
+<script>
+(function () {
+  var img = document.querySelector('img[usemap="#library-footer-map"]');
+  var areas = document.querySelectorAll('map[name="library-footer-map"] area');
+  if (!img || !areas.length) { return; }
+  var orig = [];
+  areas.forEach(function (a) { orig.push(a.coords.split(',').map(Number)); });
+  function resizeMap() {
+    if (!img.naturalWidth || !img.clientWidth) { return; }
+    var sx = img.clientWidth / img.naturalWidth;
+    var sy = img.clientHeight / img.naturalHeight;
+    areas.forEach(function (a, i) {
+      a.coords = orig[i].map(function (v, j) { return Math.round(v * (j % 2 ? sy : sx)); }).join(',');
+    });
+  }
+  img.addEventListener('load', resizeMap);
+  window.addEventListener('resize', resizeMap);
+  resizeMap();
+})();
+</script>
