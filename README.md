@@ -4,7 +4,7 @@
 
 The Pakistan Wildlife Open Library is Pakistan's first open wildlife library: a free, open library of Pakistan's wild animals, written in simple English for students, teachers and anyone who loves wildlife.
 
-In this library, every animal has its own page: what it is, where it lives in Pakistan, what it eats, what threatens it, and how people can help protect it. Urdu names and a short Urdu summary on every animal page are included and checked by the founder before publishing.
+In this library, every animal has its own page: what it is, where it lives in Pakistan, what it eats, what threatens it, and how people can help protect it. Urdu names and a short Urdu summary on every animal page are included and checked before publishing.
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
