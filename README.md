@@ -1,3 +1,5 @@
+<img src="assets/library-header.jpg" alt="Pakistan Wildlife Open Library, Pakistan's free open wildlife library with Urdu names, for schools and students, by Zoha Niaz, Wild Files by Zoha" style="width:100%;height:auto;display:block;">
+
 # Pakistan Wildlife Open Library
 
 Pakistan's first open wildlife library: a free, open library of Pakistan's wild animals, written in simple English for students, teachers and anyone who loves wildlife.
@@ -132,3 +134,7 @@ Schools, universities and students may use these pages free of charge for learni
 ## A note on honesty
 
 Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages do not carry their own images at present. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
+
+<img src="assets/library-footer.jpg" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
+
+<p style="text-align:center;"><a href="mailto:zohaniazofficial82@gmail.com" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Connect</a> <a href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Share on WhatsApp</a> <a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" style="display:inline-block;padding:10px 18px;margin:6px;background:#0f3d3e;color:#ffffff;text-decoration:none;border-radius:6px;">Share</a></p>
