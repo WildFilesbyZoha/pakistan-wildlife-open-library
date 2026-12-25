@@ -3,7 +3,7 @@ title: "Barn Owl"
 description: "Barn Owl Urdu name Barn Ullu, habitat, diet and conservation in Pakistan. Free page for students by Zoha Niaz."
 ---
 
-<!-- Draft only. Not published. Awaiting Zoha explicit upload permission. -->
+ 
 
 # Barn Owl
 
@@ -13,7 +13,7 @@ description: "Barn Owl Urdu name Barn Ullu, habitat, diet and conservation in Pa
 **Status:** Least Concern in the world (IUCN Red List, assessed 28 May 2025, published 2025, for the broad *Tyto alba* group). The world population trend is unknown. A Pakistan population size and trend are not verified yet.<br>
 **Last updated:** 25 December 2026
 
-## Urdu summary
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/barn-owl" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">بارن الو کا چہرہ دل کی شکل کا اور عموماً سفید ہوتا ہے۔
 یہ کھیتوں اور گھاس والے علاقوں میں شکار کرتا ہے۔ دن کے وقت ویران عمارتوں یا گھنے پتوں والے درختوں میں آرام کرتا ہے اور پرانے درختوں کے کھوکھلوں یا ویران عمارتوں میں گھونسلہ بناتا ہے۔
