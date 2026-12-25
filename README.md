@@ -1,6 +1,6 @@
-<img src="assets/Pakistan_Wildlife_Open_Library_Banner.png" alt="Pakistan Wildlife Open Library, Pakistan's free open wildlife library with Urdu names, for schools and students, by Zoha Niaz, Wild Files by Zoha" style="width:100%;height:auto;display:block;">
+<img src="assets/Pakistan_Wildlife_Open_Library_Banner__1.png" alt="Pakistan Wildlife Open Library, Pakistan's free open wildlife library with Urdu names, for schools and students, by Zoha Niaz, Wild Files by Zoha" style="width:100%;height:auto;display:block;">
 
-<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">Open the Evidence Atlas</a></p>  <h1>About Library</h1>
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" style="display:inline-block;padding:12px 20px;background:#F5B52E;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">Open the Evidence Atlas</a></p>  <h1>About Library</h1>
 
 The Pakistan Wildlife Open Library is Pakistan's first open wildlife library: a free, open library of Pakistan's wild animals, written in simple English for students, teachers and anyone who loves wildlife.
 
@@ -135,13 +135,13 @@ Schools, universities and students may use these pages free of charge for learni
 
 Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages do not carry their own images at present. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
 
-<img usemap="#library-footer-map" src="assets/library-footer.jpg" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
+<div style="background:linear-gradient(180deg,#003B2E,#002F28);border-top:4px solid #F5B52E;padding:18px;text-align:center;color:#F5F1E6"><p style="color:#F5F1E6;margin:0 0 6px"><strong style="color:#F5B52E">Pakistan Wildlife Open Library</strong> <span style="color:#D8D4C8">by Zoha Niaz, Wild Files by Zoha</span></p><p style="color:#E9A928;margin:0 0 14px">Free for schools, students and teachers</p><img usemap="#library-footer-map" src="assets/library-footer.jpg" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
 
 <map name="library-footer-map">
 <area shape="rect" coords="1030,390,1290,505" href="mailto:zohaniazofficial82@gmail.com" alt="Connect" title="Connect">
 <area shape="rect" coords="1305,390,1710,505" href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" alt="Share on WhatsApp" title="Share on WhatsApp">
 <area shape="rect" coords="1725,390,1955,505" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" alt="Share" title="Share">
-</map>
+</map></div>
 <script>
 (function () {
   var img = document.querySelector('img[usemap="#library-footer-map"]');
