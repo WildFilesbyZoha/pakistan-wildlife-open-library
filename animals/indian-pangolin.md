@@ -10,7 +10,7 @@ description: "Indian Pangolin Urdu name, habitat, diet and conservation in Pakis
 **Status:** Endangered in the world (IUCN Red List, 2019). Vulnerable in Pakistan in the old 2004 national assessment.<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/indian-pangolin" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">ہندوستانی پینگولن پاکستان میں پایا جانے والا واحد پینگولن ہے اور اس کے جسم پر کیریٹن کے سخت چھلکے ہوتے ہیں۔ یہ پاکستان کے خشک علاقوں میں رہتا ہے اور دن میں بل میں آرام کرتا ہے۔ یہ رات کو اپنی لمبی چپچپی زبان سے چیونٹیاں اور دیمک کھاتا ہے۔</p>
 
