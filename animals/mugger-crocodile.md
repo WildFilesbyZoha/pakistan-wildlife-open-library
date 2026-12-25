@@ -11,7 +11,7 @@ description: "Mugger Crocodile Urdu name, habitat, diet and conservation in Paki
 **Other name:** Marsh crocodile
 **Status:** Vulnerable in the world in the published IUCN Red List assessment of 2013. The IUCN SSC Crocodile Specialist Group now says the mugger is being downlisted to Least Concern. That change is not the published Red List status yet, so this page does not call it Least Concern.
 
-## Urdu summary
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/mugger-crocodile" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 دلدلی مگرمچھ درمیانی سے بڑی جسامت کا مگرمچھ ہے اور اس کی تھوتھنی چوڑی ہوتی ہے۔
 پاکستان میں اس کے معلوم مقامات زیادہ تر سندھ اور بلوچستان میں ہیں، جہاں یہ دریاؤں، جھیلوں، نہروں، آبی ذخائر اور دلدلی علاقوں میں رہتا ہے۔
