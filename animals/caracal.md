@@ -10,7 +10,7 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 **Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.<br>
 **Last updated:** 17 December 2026
 
-<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/caracal" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/caracal" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">سیاہ گوش پاکستان کی مقامی جنگلی بلی ہے، جس کے لمبے کانوں پر کالے گچھے ہوتے ہیں۔ یہ خشک اور کھلے علاقوں میں رہتی ہے۔ یہ گوشت خور ہے اور زیادہ تر چوہوں، خرگوشوں اور پرندوں کا شکار کرتی ہے۔</p>
 
