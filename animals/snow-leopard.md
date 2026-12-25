@@ -10,7 +10,7 @@ description: "Snow Leopard (Barfani Cheeta) Urdu name, habitat, food and conserv
 **Status:** Vulnerable in the world (IUCN Red List, 2026). Critically Endangered in Pakistan in the old 2004 national assessment.<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/snow-leopard" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">برفانی چیتا موٹی ہلکی سرمئی کھال اور لمبی موٹی دم والی جنگلی بلی ہے، اسے بھوت بلی بھی کہا جاتا ہے کیونکہ اسے دیکھنا بہت مشکل ہے۔ یہ گلگت بلتستان، خیبر پختونخوا اور آزاد جموں و کشمیر کے بلند شمالی پہاڑوں میں رہتی ہے۔ یہ زیادہ تر آئی بیکس، مارخور اور دوسرے پہاڑی جانوروں کا شکار کرتی ہے۔</p>
 
