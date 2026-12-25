@@ -135,13 +135,13 @@ Schools, universities and students may use these pages free of charge for learni
 
 Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages do not carry their own images at present. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
 
-<div style="background:linear-gradient(180deg,#003B2E,#002F28);border-top:4px solid #F5B52E;padding:18px;text-align:center;color:#F5F1E6"><p style="color:#F5F1E6;margin:0 0 6px"><strong style="color:#F5B52E">Pakistan Wildlife Open Library</strong> <span style="color:#D8D4C8">by Zoha Niaz, Wild Files by Zoha</span></p><p style="color:#E9A928;margin:0 0 14px">Free for schools, students and teachers</p><img usemap="#library-footer-map" src="assets/Pakistan_Wildlife_Open_Library_Banner__2.png" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
+<img usemap="#library-footer-map" src="assets/Pakistan_Wildlife_Open_Library_Banner__2.png" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
 
 <map name="library-footer-map">
 <area shape="rect" coords="720,290,920,380" href="mailto:zohaniazofficial82@gmail.com" alt="Connect" title="Connect">
 <area shape="rect" coords="935,290,1225,380" href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" alt="Share on WhatsApp" title="Share on WhatsApp">
 <area shape="rect" coords="1240,290,1415,380" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" alt="Share" title="Share">
-</map></div>
+</map>
 <script>
 (function () {
   var img = document.querySelector('img[usemap="#library-footer-map"]');
