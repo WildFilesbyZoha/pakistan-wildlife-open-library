@@ -138,9 +138,9 @@ Facts are checked against trusted sources such as the IUCN Red List, and each an
 <img usemap="#library-footer-map" src="assets/Pakistan_Wildlife_Open_Library_Banner__2.png" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
 
 <map name="library-footer-map">
-<area shape="rect" coords="720,290,920,380" href="mailto:zohaniazofficial82@gmail.com" alt="Connect" title="Connect">
+<area shape="rect" coords="720,290,920,380" href="https://www.linkedin.com/company/wildfilesbyzoha/" alt="Connect on LinkedIn" title="Connect on LinkedIn" target="_blank" rel="noopener">
 <area shape="rect" coords="935,290,1225,380" href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" alt="Share on WhatsApp" title="Share on WhatsApp">
-<area shape="rect" coords="1240,290,1415,380" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" alt="Share" title="Share">
+<area shape="rect" coords="1240,290,1415,380" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" alt="Share the Evidence Atlas" title="Share the Evidence Atlas: https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html">
 </map>
 <script>
 (function () {
