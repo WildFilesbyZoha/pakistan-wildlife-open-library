@@ -10,7 +10,7 @@ description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conserva
 **Status:** Endangered in the world (IUCN Red List, 2022). Endangered in Pakistan in the old 2004 national assessment.<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/indus-river-dolphin" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">بھلن لمبی تنگ تھوتھنی اور بہت چھوٹی آنکھوں والی میٹھے پانی کی ڈولفن ہے۔ یہ سندھ اور پنجاب میں دریائے سندھ کے حصوں میں رہتی ہے اور گدلے پانی میں آواز کی بازگشت سے راستہ تلاش کرتی ہے۔ یہ مچھلی، جھینگے اور دوسرے چھوٹے دریائی جانور کھاتی ہے۔</p>
 
