@@ -140,7 +140,7 @@ Facts are checked against trusted sources such as the IUCN Red List, and each an
 <map name="library-footer-map">
 <area shape="rect" coords="720,290,920,380" href="https://www.linkedin.com/company/wildfilesbyzoha/" alt="Connect on LinkedIn" title="Connect on LinkedIn" target="_blank" rel="noopener">
 <area shape="rect" coords="935,290,1225,380" href="https://wa.me/?text=Pakistan%20Wildlife%20Open%20Library%20https%3A%2F%2Fwildfilesbyzoha.github.io%2Fpakistan-wildlife-open-library%2F" alt="Share on WhatsApp" title="Share on WhatsApp">
-<area shape="rect" coords="1240,290,1415,380" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" alt="Share the Evidence Atlas" title="Share the Evidence Atlas: https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html">
+<area shape="rect" coords="1240,290,1415,380" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/" alt="Share" title="Share: https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/">
 </map>
 <script>
 (function () {
