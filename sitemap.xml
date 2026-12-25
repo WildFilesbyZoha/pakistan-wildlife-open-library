@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indus-river-dolphin.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html</loc></url>
-  <url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html</loc></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/markhor.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/snow-leopard.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indus-river-dolphin.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/indian-pangolin.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/caracal.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/himalayan-brown-bear.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/greater-flamingo.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/saker-falcon.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/barn-owl.html</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
