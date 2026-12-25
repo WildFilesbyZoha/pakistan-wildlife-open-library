@@ -10,7 +10,7 @@ description: "Markhor Urdu name, habitat, food and conservation in Pakistan. Fre
 **Status:** Near Threatened in the world (IUCN Red List, 2015). In Pakistan's old 2004 national assessment, the flare-horned markhor was Endangered and the straight-horned markhor was Vulnerable.<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/markhor" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">مارخور پاکستان کا قومی جانور ہے اور نر کے لمبے سینگ بل کھاتے ہوئے اوپر اٹھتے ہیں۔ یہ گلگت بلتستان، خیبر پختونخوا اور بلوچستان کے پہاڑوں میں رہتا ہے اور کھڑی چٹانوں پر چڑھنے میں ماہر ہے۔ یہ گھاس، پتے، ٹہنیاں اور جھاڑیاں کھاتا ہے۔</p>
 
