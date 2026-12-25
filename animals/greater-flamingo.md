@@ -10,7 +10,7 @@ description: "Greater flamingo Urdu name, wetlands, diet and conservation in Pak
 **Status:** Least Concern (IUCN Red List, assessed 2018, published 2019).<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/greater-flamingo" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">بڑا راج ہنس لمبی ٹانگوں، لمبی گردن اور نیچے کی طرف مڑی ہوئی چونچ والا آبی پرندہ ہے۔ یہ پاکستان کے ساحلی علاقوں اور اندرونِ ملک کی نمکین جھیلوں میں پایا جاتا ہے۔ یہ کم گہرے نمکین پانی یا کیچڑ میں چونچ سے چھوٹے جانور اور کائی چھان کر کھاتا ہے۔</p>
 
