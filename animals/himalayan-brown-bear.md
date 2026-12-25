@@ -10,7 +10,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 **Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.<br>
 **Last updated:** 17 December 2026
 
-## Urdu summary
+<p><a href="https://muse.ai/s/evidence-atlas-markhor-prototype-xpa6xt3xndxd5xfz/BtZybY_N38BEbunziLRdfYtrzDTTYirF3an-iYWshJA#/himalayan-brown-bear" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">ہمالیائی بھورا ریچھ موٹی کھال اور لمبے پنجوں والا بڑا ریچھ ہے۔ یہ پاکستان کے شمالی پہاڑوں میں رہتا ہے اور دیوسائی نیشنل پارک اس کا ایک اہم گھر ہے۔ یہ زیادہ تر پودے کھاتا ہے، لیکن کیڑے، کترنے والے جانور اور سنہری مارموٹ بھی کھاتا ہے۔</p>
 
