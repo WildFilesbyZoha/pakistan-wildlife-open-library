@@ -1,4 +1,4 @@
-<img src="assets/Pakistan_Wildlife_Open_Library_Banner__1.png" alt="Pakistan Wildlife Open Library, Pakistan's free open wildlife library with Urdu names, for schools and students, by Zoha Niaz, Wild Files by Zoha" style="width:100%;height:auto;display:block;">
+<img src="assets/WhatsApp_Image_2026-12-24_at_8.34.12_PM.jpeg" alt="Pakistan Wildlife Open Library, Pakistan's free open wildlife library with Urdu names, for schools and students, by Zoha Niaz, Wild Files by Zoha" style="width:100%;height:auto;display:block;">
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" style="display:inline-block;padding:12px 20px;background:#F5B52E;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">Open the Evidence Atlas</a></p>  <h1>About Library</h1>
 
