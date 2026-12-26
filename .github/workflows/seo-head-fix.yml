@@ -1,0 +1,51 @@
+name: SEO head fix temporary
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch atlas head only
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          p = pathlib.Path('atlas.html')
+          s = p.read_text()
+          print('before', len(s))
+          fav = ('<link rel="icon" href="https://wildfilesbyzoha.github.io/favicon.ico" sizes="any">'
+                 '<link rel="icon" type="image/png" sizes="48x48" href="https://wildfilesbyzoha.github.io/favicon-48.png">'
+                 '<link rel="icon" type="image/png" sizes="96x96" href="https://wildfilesbyzoha.github.io/favicon-96.png">'
+                 '<link rel="apple-touch-icon" href="https://wildfilesbyzoha.github.io/apple-touch-icon.png">'
+                 '<link rel="canonical" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html">'
+                 '<meta property="og:site_name" content="Pakistan Wildlife Open Library">')
+          old_icon = '<link rel="icon" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/assets/original-logo.jpg">'
+          assert old_icon in s, 'old icon not found'
+          s = s.replace(old_icon, fav, 1)
+          s = s.replace('<link rel="icon" href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/favicon.svg">', '', 1)
+          s = s.replace('<link rel="icon" href="data:,">', '', 1)
+          og = '<meta property="og:image" content="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/assets/atlas-preview-v2.jpg">'
+          print('og:image count', s.count(og))
+          if s.count(og) > 1:
+              s = s.replace(og, '', 1)
+          old_org = '{"@context":"https://schema.org","@type":"Organization","name":"Wild Files by Zoha","logo":"https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/assets/original-logo.jpg"}'
+          assert old_org in s, 'org schema not found'
+          new_org = '{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/#website","url":"https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/","name":"Pakistan Wildlife Open Library","alternateName":["Pakistan\\u0027s first open wildlife library","Wild Files by Zoha"],"publisher":{"@id":"https://wildfilesbyzoha.github.io/#organization"}},{"@type":"Organization","@id":"https://wildfilesbyzoha.github.io/#organization","name":"Wild Files by Zoha","url":"https://wildfilesbyzoha.github.io/","logo":"https://wildfilesbyzoha.github.io/logo-512.png","founder":{"@type":"Person","name":"Zoha Niaz"},"sameAs":["https://www.youtube.com/@wildfilesbyzoha","https://www.linkedin.com/company/wild-files-by-zoha","https://wildfilesbyzoha.blogspot.com/"]}]}'
+          s = s.replace(old_org, new_org, 1)
+          s = s.replace('<title>Evidence Atlas \u2013 Pakistan Wildlife Open Library</title>', '<title>Evidence Atlas | Pakistan Wildlife Open Library</title>', 1)
+          head = s.split('</head>')[0]
+          print('muse in head', 'muse.ai' in head)
+          print('favicon.ico in head', 'favicon.ico' in head)
+          p.write_text(s)
+          print('after', len(s))
+          PY
+      - name: Commit and remove workflow
+        run: |
+          git config user.name "WildFilesbyZoha"
+          git config user.email "actions@github.com"
+          rm .github/workflows/seo-head-fix.yml
+          git add -A
+          git commit -m "Fix Atlas favicon, canonical, og:site_name and logo schema"
+          git push
