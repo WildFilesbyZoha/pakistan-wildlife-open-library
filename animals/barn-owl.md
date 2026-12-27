@@ -126,7 +126,7 @@ Do not hunt, trap, buy or keep a barn owl. In Sindh, owls are protected animals 
 - Present day diet in Pakistan: Not yet verified
 - Incubation length and nestling period in Pakistan: Not yet verified
 - Exact current law text for every province: Not yet verified
-- Proposed page address: Not yet verified
+
 
 ## Sources
 
@@ -159,4 +159,4 @@ Disclosure: this video carries YouTube's AI generated content label.
 
 Niaz, Z. (2026). Barn Owl. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/barn-owl.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/barn-owl.html)
 
-Proposed page address: Not yet verified
+
