@@ -8,7 +8,7 @@ In this library, every animal has its own page: what it is, where it lives in Pa
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
-**Last updated:** 24 December 2026
+**Last updated:** 25 December 2026
 
 ## Animals
 
