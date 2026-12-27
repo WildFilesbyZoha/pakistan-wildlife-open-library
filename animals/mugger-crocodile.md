@@ -118,4 +118,4 @@ In 2024, experts quoted in a news report gave different estimates for Pakistan, 
 
 ## Cite this page
 
-Niaz, Z. (2026). Mugger Crocodile. Pakistan Wildlife Open Library. Proposed page address: Not yet verified. [Proposed mugger crocodile page](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html)
+Niaz, Z. (2026). Mugger Crocodile. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html)
