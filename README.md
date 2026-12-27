@@ -2,7 +2,7 @@
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html" style="display:inline-block;padding:12px 20px;background:#F5B52E;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">Open the Evidence Atlas</a></p>  <h1>About Library</h1>
 
-The Pakistan Wildlife Open Library is Pakistan's first open wildlife library: a free, open library of Pakistan's wild animals, written in simple English for students, teachers and anyone who loves wildlife.
+The Pakistan Wildlife Open Library is the country's first open library for wildlife, free for every school, student and teacher.
 
 In this library, every animal has its own page: what it is, where it lives in Pakistan, what it eats, what threatens it, and how people can help protect it. Urdu names and a short Urdu summary on every animal page are included and checked before publishing.
 
