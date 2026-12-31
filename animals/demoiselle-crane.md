@@ -11,7 +11,7 @@ description: "Demoiselle Crane migration through Pakistan, Kurram valley and Ind
 **Status:** Least Concern in the world (IUCN Red List, assessed 9 August 2018, published 2018). IUCN assessed the world trend as increasing in 2018, although some populations were declining. The International Crane Foundation lists the trend as decreasing, with no year given on its species page, so the 2018 increasing assessment should not be read as the present trend. A Pakistan population size is not verified yet.<br>
 **Last updated:** 31 December 2026
 
-<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/demoiselle-crane" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
+<h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">چھوٹی کونج دنیا میں پائی جانے والی کونجوں کی سب سے چھوٹی نسل ہے۔ اس کی آنکھوں کے پیچھے لمبے سفید پر ہوتے ہیں۔
 یہ پاکستان میں افزائشِ نسل نہیں کرتی بلکہ ہجرت کے دوران یہاں سے گزرتی ہے اور راستے میں کچھ مقامات پر رک کر خوراک بھی کھاتی ہے۔
