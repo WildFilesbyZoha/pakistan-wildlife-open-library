@@ -8,11 +8,11 @@ In this library, every animal has its own page: what it is, where it lives in Pa
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
-**Last updated:** 25 December 2026
+**Last updated:** 30 December 2026
 
 ## Animals
 
-This library currently has **10 animals**.
+This library currently has **13 animals**.
 
 Search by English name, Urdu name, Roman Urdu name or scientific name. You can also filter by group and by **global IUCN status**. The status filter shows the animal's global IUCN status only. Pakistan status may differ, so please read the animal's own page for its Pakistan status.
 
@@ -39,7 +39,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
       <option value="least-concern">Least Concern</option>
     </select>
   </p>
-  <p id="animal-count" aria-live="polite">Showing 10 of 10 animals</p>
+  <p id="animal-count" aria-live="polite">Showing 13 of 13 animals</p>
   <p id="no-animals" style="display:none;">No animals match your search and filters. Please try another name or choose All.</p>
 </div>
 
@@ -72,7 +72,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
     <a href="animals/greater-flamingo.html">Greater Flamingo</a>, the pink wading bird of Pakistan's wetlands and coast<br>
     Urdu name: بڑا راج ہنس (Bara Raj Hans) · Scientific name: <em>Phoenicopterus roseus</em> · Group: Bird · Global IUCN status: Least Concern <li class="animal-item" data-group="reptiles" data-status="vulnerable" data-search="mugger crocodile دلدلی مگرمچھ daldali magarmachh crocodylus palustris reptile vulnerable"><a href="animals/mugger-crocodile.html">Mugger Crocodile</a>, the crocodile of still waters and muddy banks<br>Urdu name: دلدلی مگرمچھ (Daldali Magarmachh) · Scientific name: <em>Crocodylus palustris</em> · Group: Reptile · Global IUCN status: Vulnerable</li> <li class="animal-item" data-group="birds" data-status="endangered" data-search="saker falcon چرغ chargh falco cherrug bird endangered"><a href="animals/saker-falcon.html">Saker Falcon</a>, the great falcon of open country<br>Urdu name: چرغ (Chargh) · Scientific name: <em>Falco cherrug</em> · Group: Bird · Global IUCN status: Endangered</li> <li class="animal-item" data-group="birds" data-status="least-concern" data-search="barn owl بارن الو barn ullu tyto javanica tyto alba bird least concern"><a href="animals/barn-owl.html">Barn Owl</a>, the silent hunter of the night<br>Urdu name: بارن الو (Barn Ullu) · Scientific name: <em>Tyto javanica</em> · Group: Bird · Global IUCN status: Least Concern (broad barn owl group)</li>
   </li>
-</ul>
+<li class="animal-item" data-group="reptiles" data-status="least-concern" data-search="green turtle سبز کچھوا sabz kachwa chelonia mydas reptile least concern"> <a href="animals/green-turtle.html">Green Turtle</a>, the sea turtle that nests on Pakistan's Arabian Sea coast<br> Urdu name: سبز کچھوا (Sabz Kachwa) · Scientific name: <em>Chelonia mydas</em> · Group: Reptile · Global IUCN status: Least Concern </li> <li class="animal-item" data-group="mammals" data-status="least-concern" data-search="honey badger بجو biju mellivora capensis mammal least concern"> <a href="animals/honey-badger.html">Honey Badger</a>, the fearless hunter of Pakistan's dry hills and scrub<br> Urdu name: بجو (Biju) · Scientific name: <em>Mellivora capensis</em> · Group: Mammal · Global IUCN status: Least Concern </li> <li class="animal-item" data-group="birds" data-status="least-concern" data-search="demoiselle crane چھوٹی کونج choti koonj grus virgo bird least concern"> <a href="animals/demoiselle-crane.html">Demoiselle Crane</a>, the graceful migratory crane of the Indus Flyway<br> Urdu name: چھوٹی کونج (Choti Koonj) · Scientific name: <em>Grus virgo</em> · Group: Bird · Global IUCN status: Least Concern </li> </ul>
 
 <script>
 (function () {
