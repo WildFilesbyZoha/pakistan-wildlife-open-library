@@ -8,11 +8,11 @@ In this library, every animal has its own page: what it is, where it lives in Pa
 
 Created by **Zoha Niaz**, zoologist and AI filmmaker, founder of [Wild Files by Zoha](https://www.youtube.com/@WildFilesByZoha).
 
-**Last updated:** 30 December 2026
+**Last updated:** 1 January 2027
 
 ## Animals
 
-This library currently has **13 animals**.
+This library currently has **16 animals**.
 
 Search by English name, Urdu name, Roman Urdu name or scientific name. You can also filter by group and by **global IUCN status**. The status filter shows the animal's global IUCN status only. Pakistan status may differ, so please read the animal's own page for its Pakistan status.
 
@@ -26,7 +26,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
     <select id="group-filter">
       <option value="all">All</option>
       <option value="mammals">Mammals</option>
-      <option value="birds">Birds</option><option value="reptiles">Reptiles</option>
+      <option value="birds">Birds</option><option value="reptiles">Reptiles</option><option value="fish">Fish</option>
     </select>
   </p>
   <p>
@@ -39,7 +39,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
       <option value="least-concern">Least Concern</option>
     </select>
   </p>
-  <p id="animal-count" aria-live="polite">Showing 13 of 13 animals</p>
+  <p id="animal-count" aria-live="polite">Showing 16 of 16 animals</p>
   <p id="no-animals" style="display:none;">No animals match your search and filters. Please try another name or choose All.</p>
 </div>
 
