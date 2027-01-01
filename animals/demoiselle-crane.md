@@ -8,8 +8,8 @@ description: "Demoiselle Crane migration through Pakistan, Kurram valley and Ind
 **Scientific name:** *Grus virgo* (Linnaeus, 1758). The 2018 IUCN assessment by BirdLife International calls it *Anthropoides virgo*.<br>
 **Urdu name:** چھوٹی کونج<br>
 **Roman Urdu name:** Choti Koonj<br>
-**Status:** Least Concern in the world (IUCN Red List, assessed 9 August 2018, published 2018). IUCN assessed the world trend as increasing in 2018, although some populations were declining. The International Crane Foundation lists the trend as decreasing, with no year given on its species page, so the 2018 increasing assessment should not be read as the present trend. A Pakistan population size is not verified yet.<br>
-**Last updated:** 31 December 2026
+**Status:** Least Concern globally (IUCN Red List, assessed 9 August 2018, published 2018); this is a global assessment, not a Pakistan-only status. In Pakistan it is a migratory visitor. IUCN assessed the world trend as increasing in 2018, although some populations were declining. The International Crane Foundation lists the trend as decreasing, with no year given on its species page, so the 2018 increasing assessment should not be read as the present trend. A Pakistan population size is not verified yet.<br>
+**Last updated:** 1 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/demoiselle-crane" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p><h2 id="urdu-summary">Urdu summary</h2>
 
