@@ -9,11 +9,27 @@ description: "Chukar Partridge Urdu name Chakor, habitat, diet and conservation 
 **Urdu name:** چکور
 **Roman Urdu name:** Chakor
 **Pronunciation:** cha-KOR
-**Status:** Least Concern in the world (IUCN Red List). In Pakistan it is a resident breeder on dry rocky hills and is Pakistan's national bird.
+**Status:** Least Concern in the world (IUCN Red List) / Pakistan mein khushk pathreeli pahariyon ka rehne wala parinda hai aur Pakistan ka qaumi parinda hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/chukar-partridge" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
+## Urdu summary / اردو خلاصہ
+
+چکور خشک پہاڑی ڈھلوانوں اور پتھریلی پہاڑیوں کا پرندہ ہے۔ اس کی پہچان کالا ہار، دھاری دار پہلو اور سرخ چونچ اور ٹانگیں ہیں۔ اسے دور سے خاموشی سے دیکھیں، کبھی پیچھا نہ کریں اور خوراک نہ دیں۔
+
 ![Chukar Partridge field card by Zoha Niaz](../assets/Chukar_Partridge_Wildlife_Field_Card.png)
+
+## Quick facts
+
+| Fact | Detail |
+| --- | --- |
+| Scientific name | *Alectoris chukar* |
+| Family | Phasianidae |
+| Body length | About 32-39 cm |
+| Weight | Males about 510-800 g; females about 450-680 g |
+| Pakistan status | Resident breeder on dry rocky hills; Pakistan's national bird |
+| Food | Seeds, green plant material, fruit and insects |
+| IUCN status | Least Concern |
 
 ## Classification
 
@@ -52,3 +68,13 @@ Watch quietly from far. Never chase or feed it, and never publish exact nest loc
 - Animal Diversity Web, *Alectoris chukar*
 - IUCN Red List, *Alectoris chukar*
 - Photo on field card: Imran Shah, CC BY-SA 2.0, via Wikimedia Commons
+
+## Watch
+
+Watch the Wild Files by Zoha video for this animal on YouTube when it is published. More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
+
+## Cite this page
+
+Zoha Niaz. *Chukar Partridge.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/chukar-partridge.html
+
+[Back to all animals](../) · [Next animal: Golden Mahseer](golden-mahseer.html)
