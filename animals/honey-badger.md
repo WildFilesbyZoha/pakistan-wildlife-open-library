@@ -11,7 +11,7 @@ description: "Honey Badger in Pakistan, recorded in Sindh and Balochistan in the
 **Status:** Least Concern in the world (IUCN Red List, assessed 28 February 2015, published 2016, marked as needing updating). The world population trend is decreasing. No reliable present Pakistan population size was found in the sources checked. An old Pakistan assessment (Sheikh and Molur, editors, 2004, based on a 2003 workshop) listed it as Critically Endangered in Pakistan.<br>
 **Last updated:** 31 December 2026
 
-<h2 id="urdu-summary">Urdu summary</h2>
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/honey-badger" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p><h2 id="urdu-summary">Urdu summary</h2>
 
 <p dir="rtl" lang="ur" style="text-align:right;">بجو ایک مضبوط جانور ہے جس کی کھال موٹی اور ڈھیلی ہوتی ہے۔ یہ پاکستان میں ایک نایاب جانور ہے۔ کیرتھر پروٹیکٹڈ ایریا کمپلیکس میں اس کی موجودگی پاؤں کے نشانات کی بنیاد پر ریکارڈ کی گئی تھی، تاہم تحقیق کے دوران اسے براہِ راست نہیں دیکھا گیا تھا۔
 یہ چھوٹے جانور، سانپ، کیڑے مکوڑے، انڈے اور شہد کی مکھیوں کے لاروے کھاتا ہے۔</p>
@@ -116,6 +116,6 @@ Do not hunt, trap, buy or keep a honey badger. In Sindh it is a protected animal
 
 Disclosure: this video carries the YouTube label for content generated with AI.
 
-## Cite this page
+[Back to all animals](../) · [Next animal: Demoiselle Crane](demoiselle-crane.html)<br><br><h2>Cite this page</h2>
 
 Niaz, Z. (2026). Honey Badger. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/honey-badger.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/honey-badger.html)
