@@ -9,11 +9,27 @@ description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation i
 **Urdu name:** شاہین
 **Roman Urdu name:** Shaheen
 **Pronunciation:** shaa-HEEN
-**Status:** Least Concern for the peregrine falcon in the world (IUCN Red List). In Pakistan the shaheen is the resident peregrine subspecies of rocky hills and cliffs.
+**Status:** Least Concern for the peregrine falcon in the world (IUCN Red List) / Pakistan mein pathreeli pahariyon aur chattanon ki rehne wali zeeli nasal hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/shaheen-falcon" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
+## Urdu summary / اردو خلاصہ
+
+شاہین پتھریلی پہاڑیوں اور چٹانوں کا تیز باز ہے۔ اس کی پہچان کالا نقاب، سفید گلا اور سرخی مائل نچلا حصہ ہے۔ اسے دور سے دیکھیں اور گھونسلوں کے قریب کبھی نہ جائیں۔
+
 ![Shaheen Falcon field guide by Zoha Niaz](../assets/Shaheen_Falcon_Field_Guide.png)
+
+## Quick facts
+
+| Fact | Detail |
+| --- | --- |
+| Scientific name | *Falco peregrinus peregrinator* |
+| Family | Falconidae |
+| Body length | About 36-58 cm |
+| Weight | Average about 840-907 g; females larger than males |
+| Pakistan status | Resident subspecies of rocky hills and cliffs |
+| Food | Mainly birds caught in fast flight |
+| IUCN status | Least Concern for the peregrine falcon |
 
 ## Classification
 
@@ -53,3 +69,13 @@ Watch from a distance. Never approach nests, and never publish exact nest cliff 
 - Animal Diversity Web, *Falco peregrinus*
 - IUCN Red List, *Falco peregrinus*
 - Photo on field guide: Sumeet Moghe, CC BY-SA 3.0, via Wikimedia Commons
+
+## Watch
+
+Watch the Wild Files by Zoha video for this animal on YouTube when it is published. More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
+
+## Cite this page
+
+Zoha Niaz. *Shaheen Falcon.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/shaheen-falcon.html
+
+[Back to all animals](../) · [Next animal: Markhor](markhor.html)
