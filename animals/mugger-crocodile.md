@@ -116,6 +116,6 @@ In 2024, experts quoted in a news report gave different estimates for Pakistan, 
 
 [Wild Files by Zoha mugger crocodile video](https://youtube.com/shorts/Q1EjHwd0qNY)
 
-*Disclosure: Wild Files by Zoha videos are AI-assisted educational productions. Animal facts on this page are checked against the sources above.*<br><br>[Back to all animals](../) · [Next animal: Saker Falcon](saker-falcon.html)<br><br>**Cite this page**
+*Disclosure: this video carries YouTube's AI generated content label.*<br><br>[Back to all animals](../) · [Next animal: Saker Falcon](saker-falcon.html)<br><br>**Cite this page**
 
 Niaz, Z. (2026). Mugger Crocodile. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/mugger-crocodile.html)
