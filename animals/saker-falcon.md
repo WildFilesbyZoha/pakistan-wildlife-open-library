@@ -122,8 +122,8 @@ Under the Convention on the Conservation of Migratory Species of Wild Animals, c
 
 [Wild Files by Zoha saker falcon video, Stolen from the Sky: The Falcon Smugglers](https://youtu.be/Efl-3WuPIEM)
 
-## Cite this page
+*Disclosure: Wild Files by Zoha videos are AI-assisted educational productions. Animal facts on this page are checked against the sources above.*<br><br><h2>Cite this page</h2>
 
 Niaz, Z. (2026). Saker Falcon. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/saker-falcon.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/saker-falcon.html)
 
-Last updated: 25 December 2026.
+Last updated: 25 December 2026.<br><br>[Back to all animals](../) · [Next animal: Barn Owl](barn-owl.html)
