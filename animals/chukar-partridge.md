@@ -1,0 +1,54 @@
+---
+title: Chukar Partridge
+description: "Chukar Partridge Urdu name Chakor, habitat, diet and conservation in Pakistan. Free page for students by Zoha Niaz."
+---
+
+# Chukar Partridge
+
+**Scientific name:** *Alectoris chukar*
+**Urdu name:** چکور
+**Roman Urdu name:** Chakor
+**Pronunciation:** cha-KOR
+**Status:** Least Concern in the world (IUCN Red List). In Pakistan it is a resident breeder on dry rocky hills and is Pakistan's national bird.
+
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/chukar-partridge" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
+
+![Chukar Partridge field card by Zoha Niaz](../assets/Chukar_Partridge_Wildlife_Field_Card.png)
+
+## Classification
+
+| Rank | Scientific classification |
+| --- | --- |
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Aves |
+| Order | Galliformes |
+| Family | Phasianidae |
+| Genus | *Alectoris* |
+| Species | *Alectoris chukar* |
+
+## About
+
+The chukar partridge is a round ground bird of dry rocky hills and open slopes. Look for the black necklace, barred flanks, and red bill and legs. Coveys run uphill when disturbed and call with loud chuk-chuk sounds from rocks.
+
+## Habitat and food
+
+In Pakistan it lives on dry rocky hills, open slopes and scrub. It eats seeds, green plant material, fruit and insects.
+
+## Size and weight
+
+Body length is about 32-39 cm. Males weigh about 510-800 g and females about 450-680 g.
+
+## Female, male and young
+
+Females and males look alike; males are usually larger and may show a leg spur. Young birds are duller and browner, with the necklace and flank bars less clear.
+
+## Safe watching
+
+Watch quietly from far. Never chase or feed it, and never publish exact nest locations.
+
+## Sources
+
+- Animal Diversity Web, *Alectoris chukar*
+- IUCN Red List, *Alectoris chukar*
+- Photo on field card: Imran Shah, CC BY-SA 2.0, via Wikimedia Commons
