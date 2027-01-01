@@ -122,6 +122,6 @@ Please do not hunt, trap, buy or keep a demoiselle crane. The law differs by pro
 
 Disclosure: this video carries YouTube label for content generated with AI.
 
-[Back to all animals](../) · [Next animal: Chukar Partridge](chukar-partridge.html)<br><br><h2>Cite this page</h2>
+[Back to all animals](../) · [Next animal: Chukar Partridge](chukar-partridge.html)<br><br>**Cite this page**
 
 Niaz, Z. (2026). Demoiselle Crane. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/demoiselle-crane.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/demoiselle-crane.html)
