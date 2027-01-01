@@ -1,0 +1,55 @@
+---
+title: Shaheen Falcon
+description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation in Pakistan. Free page for students by Zoha Niaz."
+---
+
+# Shaheen Falcon
+
+**Scientific name:** *Falco peregrinus peregrinator*
+**Urdu name:** شاہین
+**Roman Urdu name:** Shaheen
+**Pronunciation:** shaa-HEEN
+**Status:** Least Concern for the peregrine falcon in the world (IUCN Red List). In Pakistan the shaheen is the resident peregrine subspecies of rocky hills and cliffs.
+
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/shaheen-falcon" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
+
+![Shaheen Falcon field guide by Zoha Niaz](../assets/Shaheen_Falcon_Field_Guide.png)
+
+## Classification
+
+| Rank | Scientific classification |
+| --- | --- |
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Aves |
+| Order | Falconiformes |
+| Family | Falconidae |
+| Genus | *Falco* |
+| Species | *Falco peregrinus* |
+| Subspecies | *Falco peregrinus peregrinator* |
+
+## About
+
+The shaheen falcon is a fast falcon with a black mask, white throat and rufous underparts. A lone falcon or a pair around cliffs and pinnacles can be a sign of this bird.
+
+## Habitat and food
+
+In Pakistan it lives around rocky hills, cliffs and pinnacles. It eats mainly birds caught in fast flight.
+
+## Size and weight
+
+Body length is about 36-58 cm. Average weight is about 840-907 g, and females are larger than males.
+
+## Female, male and young
+
+Females and males look alike; females are larger. Young birds are browner above and more heavily streaked below.
+
+## Safe watching
+
+Watch from a distance. Never approach nests, and never publish exact nest cliff locations.
+
+## Sources
+
+- Animal Diversity Web, *Falco peregrinus*
+- IUCN Red List, *Falco peregrinus*
+- Photo on field guide: Sumeet Moghe, CC BY-SA 3.0, via Wikimedia Commons
