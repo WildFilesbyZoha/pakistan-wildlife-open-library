@@ -9,11 +9,27 @@ description: "Golden Mahseer Urdu name Mahasheer, habitat, diet and conservation
 **Urdu name:** مہاشیر
 **Roman Urdu name:** Mahasheer
 **Pronunciation:** ma-haa-SHEER
-**Status:** Endangered in the world (IUCN Red List). In Pakistan it is resident in the Indus system.
+**Status:** Endangered in the world (IUCN Red List) / Pakistan mein Indus ke tez pathreelay dariyaon aur gehray saaf talaabon mein rehti hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/golden-mahseer" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
+## Urdu summary / اردو خلاصہ
+
+مہاشیر تیز پتھریلے دریاؤں اور صاف تالابوں کی بڑی سنہری مچھلی ہے۔ اس کی پہچان بڑے چھلکے، سنہرے پہلو اور سرخی مائل سنہرے پر ہیں۔ اسے کنارے سے دیکھیں، خوراک نہ دیں اور ہاتھ نہ لگائیں۔
+
 ![Golden Mahseer Evidence Atlas poster by Zoha Niaz](../assets/Golden_Mahseer_Evidence_Atlas_Poster.png)
+
+## Quick facts
+
+| Fact | Detail |
+| --- | --- |
+| Scientific name | *Tor putitora* |
+| Family | Cyprinidae |
+| Body length | Commonly to about 183 cm; recorded to 275 cm |
+| Weight | Recorded to about 54 kg |
+| Pakistan status | Resident in the Indus system; Endangered |
+| Food | Fish, zooplankton, insect larvae and plant material |
+| IUCN status | Endangered |
 
 ## Classification
 
@@ -52,3 +68,13 @@ Watch from the bank. Never feed or handle it, and never publish exact pool locat
 - FishBase, *Tor putitora*
 - IUCN Red List, *Tor putitora*
 - Photo on poster: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons
+
+## Watch
+
+Watch the Wild Files by Zoha video for this animal on YouTube when it is published. More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
+
+## Cite this page
+
+Zoha Niaz. *Golden Mahseer.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/golden-mahseer.html
+
+[Back to all animals](../) · [Next animal: Shaheen Falcon](shaheen-falcon.html)
