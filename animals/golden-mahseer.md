@@ -25,11 +25,11 @@ description: "Golden Mahseer Urdu name Mahasheer, habitat, diet and conservation
 | --- | --- |
 | Scientific name | *Tor putitora* |
 | Family | Cyprinidae |
-| Body length | Commonly to about 183 cm; recorded to 275 cm |
-| Weight | Recorded to about 54 kg |
-| Pakistan status | Resident in the Indus system; Endangered |
+| Body length (FishBase) | Common length about 183 cm; maximum recorded length 275 cm |
+| Weight (FishBase) | Maximum recorded weight about 54 kg |
+| Pakistan status | Resident in the Indus system (Pakistan occurrence; Endangered below is the global IUCN status) |
 | Food | Fish, zooplankton, insect larvae and plant material |
-| IUCN status | Endangered |
+| Global IUCN status | Endangered (global assessment, not a Pakistan-only status) |
 
 ## Classification
 
@@ -53,7 +53,7 @@ In Pakistan it lives in fast rocky rivers and deep clear pools of the Indus syst
 
 ## Size and weight
 
-It commonly grows to about 183 cm and has been recorded to 275 cm. Recorded weight is to about 54 kg.
+FishBase gives a common length of about 183 cm, a maximum recorded length of 275 cm, and a maximum recorded weight of about 54 kg. These are species-wide FishBase figures, not Pakistan-only measurements.
 
 ## Female, male and young
 
