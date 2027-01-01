@@ -7,8 +7,8 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 
 **Scientific name:** *Ursus arctos isabellinus*<br>
 **Urdu name:** ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)<br>
-**Status:** The brown bear species is Least Concern in the world (IUCN Red List, assessed 2016, published 2017). This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.<br>
-**Last updated:** 17 December 2026
+**Status:** The brown bear species as a whole is Least Concern globally (IUCN Red List, assessed 2016, published 2017); this global species status is not a Pakistan-only or subspecies-only status. This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.<br>
+**Last updated:** 1 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/himalayan-brown-bear" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
