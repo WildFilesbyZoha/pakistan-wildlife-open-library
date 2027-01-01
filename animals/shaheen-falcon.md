@@ -25,11 +25,11 @@ description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation i
 | --- | --- |
 | Scientific name | *Falco peregrinus peregrinator* |
 | Family | Falconidae |
-| Body length | About 36-58 cm |
-| Weight | Average about 840-907 g; females larger than males |
+| Body length (peregrine falcon species) | About 36-58 cm across the species; not a shaheen-subspecies-only range |
+| Weight (peregrine falcon species) | Average about 840-907 g across the species; females larger than males |
 | Pakistan status | Resident subspecies of rocky hills and cliffs |
 | Food | Mainly birds caught in fast flight |
-| IUCN status | Least Concern for the peregrine falcon |
+| Global IUCN status | Least Concern for the peregrine falcon species as a whole; the shaheen subspecies is not assessed separately |
 
 ## Classification
 
@@ -54,7 +54,7 @@ In Pakistan it lives around rocky hills, cliffs and pinnacles. It eats mainly bi
 
 ## Size and weight
 
-Body length is about 36-58 cm. Average weight is about 840-907 g, and females are larger than males.
+For the peregrine falcon species as a whole, body length is about 36-58 cm and average weight is about 840-907 g, with females larger than males. These are species-wide figures, not shaheen-subspecies-only measurements.
 
 ## Female, male and young
 
