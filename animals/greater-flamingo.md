@@ -164,4 +164,4 @@ Niaz, Z. (2026). Greater Flamingo. Pakistan Wildlife Open Library. [https://wild
 
 ---
 
-[Back to all animals](../) · [Next animal: Markhor](markhor.html)
+[Back to all animals](../) · [Next animal: Mugger Crocodile](mugger-crocodile.html)
