@@ -125,7 +125,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 })();
 </script>
 
-More animals are added as their Wild Files by Zoha videos are published. Nothing appears here before it appears on YouTube.
+More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
 
 ## How to use this library
 
