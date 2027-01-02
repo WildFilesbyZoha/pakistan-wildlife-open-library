@@ -113,7 +113,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 - Young ones: 1 to 6 kittens, usually no more than 3 in the wild
 - Global IUCN status: Least Concern (IUCN, published 2016, assessed 9 May 2014; this assessment needs updating)
 - Pakistan status: Critically Endangered in the old 2004 national assessment of Pakistan's mammals (this old list shows the past, not today)
-- Population in Pakistan: No exact count is known
+- Population in Pakistan: No exact count is known today; a 2003 national workshop estimate said 100 to 150 caracals in Pakistan (estimate of animals in Pakistan, 2003, not a count; no complete national count since; Sheikh and Molur 2004)
 - CITES: Appendix I for Asian populations, including Pakistan; Appendix II for African populations
 - Legal protection: Protected animal in Sindh under the 2020 Sindh Act; this page does not list every province's current law text
 
