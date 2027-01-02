@@ -120,7 +120,7 @@ Please do not hunt, trap, buy or keep a demoiselle crane. The law differs by pro
 
 [Wild Files by Zoha demoiselle crane video, S39, published 19 December 2026](https://youtube.com/shorts/uHIizbIY5YY)
 
-Disclosure: this video carries YouTube label for content generated with AI.
+Disclosure: this video carries YouTube's AI generated content label.
 
 [Back to all animals](../) · [Next animal: Chukar Partridge](chukar-partridge.html)<br><br>**Cite this page**
 

@@ -152,7 +152,7 @@ Do not hunt, trap or keep a caracal. If you see a caracal, enjoy watching it fro
 
 [Watch the Wild Files by Zoha video about the Caracal on YouTube](https://youtube.com/shorts/WB0lY6cSMfU)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

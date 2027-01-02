@@ -156,7 +156,7 @@ Keep a safe distance from feeding and resting flocks. Do not chase birds for pho
 
 [Watch the Wild Files by Zoha video about the Greater Flamingo on YouTube](https://youtube.com/shorts/eaZ8m-3OYzA)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

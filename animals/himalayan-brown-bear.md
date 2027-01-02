@@ -156,7 +156,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 
 [Watch the Wild Files by Zoha video about the Himalayan Brown Bear on YouTube](https://youtube.com/shorts/qUsM78AMmZ4)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

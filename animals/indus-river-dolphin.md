@@ -159,7 +159,7 @@ People can help by keeping the Indus clean and respecting dolphins. Fishers can 
 
 [Watch the Wild Files by Zoha video about the Indus River Dolphin on YouTube](https://youtu.be/TcPAd2QPCio)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

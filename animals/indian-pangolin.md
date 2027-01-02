@@ -154,7 +154,7 @@ Never buy pangolin scales, meat or products, and do not support shops or sellers
 
 [Watch the Wild Files by Zoha video about the Indian Pangolin on YouTube](https://youtu.be/ZFqSb3DCPa0)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

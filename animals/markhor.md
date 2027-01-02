@@ -159,7 +159,7 @@ People can help by respecting markhors and their mountain home. Never buy markho
 
 [Watch the Wild Files by Zoha video about the Markhor on YouTube](https://youtube.com/shorts/1mslEAHydXk)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

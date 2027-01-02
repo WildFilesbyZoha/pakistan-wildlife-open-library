@@ -125,7 +125,7 @@ Search by English name, Urdu name, Roman Urdu name or scientific name. You can a
 })();
 </script>
 
-More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
+Most animals are added as their videos are published. The Chukar Partridge, Golden Mahseer and Shaheen Falcon pages are already here, and their videos are coming next.
 
 ## How to use this library
 
@@ -133,7 +133,7 @@ Schools, universities and students may use these pages free of charge for learni
 
 ## A note on honesty
 
-Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages carry credited images, field cards or posters where shown. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI-generated content label. If we are not sure about something, we do not print it as fact.
+Facts are checked against trusted sources such as the IUCN Red List, and each animal page lists its sources. Animal pages carry credited images, field cards or posters where shown. Each embedded Wild Files by Zoha video is labelled on its page as carrying YouTube's AI generated content label. If we are not sure about something, we do not print it as fact.
 
 <img usemap="#library-footer-map" src="assets/Pakistan_Wildlife_Open_Library_Banner__2.png" alt="Pakistan Wildlife Open Library by Zoha Niaz, Wild Files by Zoha. Free for schools, students and teachers. Text shared under CC BY 4.0 with credit." style="width:100%;height:auto;display:block;">
 

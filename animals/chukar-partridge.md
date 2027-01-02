@@ -71,7 +71,7 @@ Watch quietly from far. Never chase or feed it, and never publish exact nest loc
 
 ## Watch
 
-Watch the Wild Files by Zoha video for this animal on YouTube when it is published. More animals are added as their videos are published. Nothing appears here before it appears on YouTube.
+This page is already here and its Wild Files by Zoha video is coming next. The Watch link will be added when the video is published on YouTube. Most animals are added as their videos are published. The Chukar Partridge, Golden Mahseer and Shaheen Falcon pages are already here, and their videos are coming next.
 
 ## Cite this page
 

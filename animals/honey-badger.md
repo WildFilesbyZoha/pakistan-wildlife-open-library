@@ -114,7 +114,7 @@ Do not hunt, trap, buy or keep a honey badger. In Sindh it is a protected animal
 
 [Wild Files by Zoha honey badger video, S38, published 17 December 2026](https://youtube.com/shorts/ErVS4b4VeaU)
 
-Disclosure: this video carries the YouTube label for content generated with AI.
+Disclosure: this video carries YouTube's AI generated content label.
 
 [Back to all animals](../) · [Next animal: Demoiselle Crane](demoiselle-crane.html)<br><br>**Cite this page**
 

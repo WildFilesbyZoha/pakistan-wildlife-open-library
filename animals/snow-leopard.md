@@ -155,7 +155,7 @@ People can help by protecting wild prey and mountain habitat, and by reducing co
 
 [Watch the Wild Files by Zoha video about the Snow Leopard on YouTube](https://youtu.be/X5IVynwpk8Q)
 
-Disclosure: this video carries YouTube's AI-generated content label.
+Disclosure: this video carries YouTube's AI generated content label.
 
 ## Cite this page
 

@@ -119,7 +119,7 @@ Do not buy, sell, keep or eat a green turtle or its eggs. Marine turtles are pro
 
 [Wild Files by Zoha green turtle video, S14, published 23 December 2026](https://www.youtube.com/shorts/C8cBY7eX2tY)
 
-Disclosure: this video carries YouTube label for content generated with AI.
+Disclosure: this video carries YouTube's AI generated content label.
 
 [Back to all animals](../) · [Next animal: Honey Badger](honey-badger.html)<br><br>**Cite this page**
 
