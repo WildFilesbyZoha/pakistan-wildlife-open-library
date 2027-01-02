@@ -9,7 +9,7 @@ description: "Honey Badger in Pakistan, recorded in Sindh and Balochistan in the
 **Urdu name:** بجو (Sindh Act local names: Bijoo, Gorpat)<br>
 **Roman Urdu name:** Biju<br>
 **Status:** Least Concern in the world (IUCN Red List, assessed 28 February 2015, published 2016, marked as needing updating). The world population trend is decreasing. No reliable present Pakistan population size was found in the sources checked. An old Pakistan assessment (Sheikh and Molur, editors, 2004, based on a 2003 workshop) listed it as Critically Endangered in Pakistan.<br>
-**Last updated:** 31 December 2026
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/honey-badger" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p><h2 id="urdu-summary">Urdu summary</h2>
 
@@ -116,6 +116,6 @@ Do not hunt, trap, buy or keep a honey badger. In Sindh it is a protected animal
 
 Disclosure: this video carries YouTube's AI generated content label.
 
-[Back to all animals](../) · [Next animal: Demoiselle Crane](demoiselle-crane.html)<br><br>**Cite this page**
+[Back to all animals](../) · [Back: Green Turtle](green-turtle.html) · [Next animal: Demoiselle Crane](demoiselle-crane.html)<br><br>**Cite this page**
 
 Niaz, Z. (2026). Honey Badger. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/honey-badger.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/honey-badger.html)
