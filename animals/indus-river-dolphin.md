@@ -8,7 +8,7 @@ description: "Indus River Dolphin (Bhulan) Urdu name, habitat, food and conserva
 **Scientific name:** *Platanista minor*<br>
 **Urdu name:** بھلن (Bhulan)<br>
 **Status:** Endangered in the world (IUCN Red List, 2022). Endangered in Pakistan in the old 2004 national assessment.<br>
-**Last updated:** 17 December 2026
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/indus-river-dolphin" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
