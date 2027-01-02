@@ -9,7 +9,7 @@ description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation i
 **Urdu name:** شاہین
 **Roman Urdu name:** Shaheen
 **Pronunciation:** shaa-HEEN
-**Status:** Least Concern for the peregrine falcon in the world (IUCN Red List) / Pakistan mein pathreeli pahariyon aur chattanon ki rehne wali zeeli nasal hai
+**Status:** Least Concern (global IUCN assessment for the peregrine falcon species as a whole; the shaheen subspecies is not assessed separately) / Pakistan mein pathreeli pahariyon aur chattanon ki rehne wali zeeli nasal hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/shaheen-falcon" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
@@ -76,6 +76,6 @@ This page is already here and its Wild Files by Zoha video is coming next. The W
 
 ## Cite this page
 
-Zoha Niaz. *Shaheen Falcon.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/shaheen-falcon.html
+Zoha Niaz. *Shaheen Falcon.* Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/shaheen-falcon.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/shaheen-falcon.html)
 
-[Back to all animals](../) · [Next animal: Markhor](markhor.html)
+[Back to all animals](../) · [Back: Golden Mahseer](golden-mahseer.html) · [Next animal: Markhor](markhor.html)
