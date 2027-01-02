@@ -8,7 +8,7 @@ description: "Himalayan brown bear Urdu name, Deosai habitat, diet and conservat
 **Scientific name:** *Ursus arctos isabellinus*<br>
 **Urdu name:** ہمالیائی بھورا ریچھ (Himalayai Bhoora Reechh)<br>
 **Status:** The brown bear species as a whole is Least Concern globally (IUCN Red List, assessed 2016, published 2017); this global species status is not a Pakistan-only or subspecies-only status. This subspecies was Critically Endangered in Pakistan in the old national Red List of mammals (Sheikh & Molur 2004; this old list shows the past, not today). These are two different lists.<br>
-**Last updated:** 1 January 2027
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/himalayan-brown-bear" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
@@ -146,7 +146,7 @@ Do not buy bear parts or products made from bears. Do not support bear baiting o
 - Nawaz, M. A., Swenson, J. E. & Zakaria, V. 2008. Pragmatic management increases a flagship species, the Himalayan brown bears, in Pakistan's Deosai National Park. *Biological Conservation* 141(9): 2230–2241. [https://doi.org/10.1016/j.biocon.2008.06.012](https://doi.org/10.1016/j.biocon.2008.06.012)
 - Sheikh, K. M. & Molur, S. (eds) 2004. *Status and Red List of Pakistan's Mammals.* 312 pp. IUCN Pakistan. [https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf](https://zooreach.org/downloads/ZOO_CAMP_PHVA_reports/2003_CAMP_Pakistan_Mammals.pdf)
 - Nawaz, M. A. et al. 2019. Diet of the brown bear in Himalaya. *PLOS ONE*. [https://pmc.ncbi.nlm.nih.gov/articles/PMC6932756/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6932756/)
-- Abbas, S. N. et al. 2022. Status and Distribution of Himalayan Brown Bear in Deosai National Park and its Buffer Valleys, Gilgit-Baltistan (Survey Report 2022). Forest, Wildlife and Parks Department, Government of Gilgit-Baltistan. Report available from Wildlife & Parks Circle, Forest Complex, Jutial, Gilgit.
+- Abbas, S. N. et al. 2022. [Status and Distribution of Himalayan Brown Bear in Deosai National Park and its Buffer Valleys, Gilgit-Baltistan (Survey Report 2022)](https://www.researchgate.net/publication/363295854_Status_and_Distribution_of_Himalayan_Brown_Bear_In_Deosai_National_Park_and_its_Buffer_Valleys_Gilgit-Baltistan_Survey_Report_2022). Forest, Wildlife and Parks Department, Government of Gilgit-Baltistan. Report available from Wildlife & Parks Circle, Forest Complex, Jutial, Gilgit.
 - Animal Diversity Web. *Ursus arctos* (no date shown; accessed 17 December 2026). [https://animaldiversity.org/accounts/Ursus_arctos/](https://animaldiversity.org/accounts/Ursus_arctos/)
 - CITES Appendices I, II and III, valid from 5 March 2026. [https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 
