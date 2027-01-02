@@ -9,7 +9,7 @@ description: "Chukar Partridge Urdu name Chakor, habitat, diet and conservation 
 **Urdu name:** چکور
 **Roman Urdu name:** Chakor
 **Pronunciation:** cha-KOR
-**Status:** Least Concern in the world (IUCN Red List) / Pakistan mein khushk pathreeli pahariyon ka rehne wala parinda hai aur Pakistan ka qaumi parinda hai
+**Status:** Least Concern (global IUCN assessment, assessed in 2018) / Pakistan mein khushk pathreeli pahariyon ka rehne wala parinda hai aur Pakistan ka qaumi parinda hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/chukar-partridge" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
@@ -17,7 +17,7 @@ description: "Chukar Partridge Urdu name Chakor, habitat, diet and conservation 
 
 چکور خشک پہاڑی ڈھلوانوں اور پتھریلی پہاڑیوں کا پرندہ ہے۔ اس کی پہچان کالا ہار، دھاری دار پہلو اور سرخ چونچ اور ٹانگیں ہیں۔ اسے دور سے خاموشی سے دیکھیں، کبھی پیچھا نہ کریں اور خوراک نہ دیں۔
 
-![Chukar Partridge field card by Zoha Niaz](../assets/Chukar_Partridge_Wildlife_Field_Card.png)
+![Chukar Partridge field card by Zoha Niaz](../assets/Chukar_Partridge_Wildlife_Field_Card.png)  <br><br>**Contents:** [Quick facts](#quick-facts) · [Classification](#classification) · [About](#about) · [Habitat and food](#habitat-and-food) · [Size and weight](#size-and-weight) · [Female, male and young](#female-male-and-young) · [Safe watching](#safe-watching) · [Sources](#sources) · [Watch](#watch) · [Cite this page](#cite-this-page)<br><br>**Last updated:** 2 January 2027
 
 ## Quick facts
 
@@ -29,7 +29,7 @@ description: "Chukar Partridge Urdu name Chakor, habitat, diet and conservation 
 | Weight | Males about 510-800 g; females about 450-680 g |
 | Pakistan status | Resident breeder on dry rocky hills; Pakistan's national bird |
 | Food | Seeds, green plant material, fruit and insects |
-| IUCN status | Least Concern |
+| IUCN status | Least Concern (global IUCN assessment, assessed in 2018) |
 
 ## Classification
 
@@ -75,6 +75,6 @@ This page is already here and its Wild Files by Zoha video is coming next. The W
 
 ## Cite this page
 
-Zoha Niaz. *Chukar Partridge.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/chukar-partridge.html
+Zoha Niaz. *Chukar Partridge.* Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/chukar-partridge.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/chukar-partridge.html)
 
-[Back to all animals](../) · [Next animal: Golden Mahseer](golden-mahseer.html)
+[Back to all animals](../) · [Back: Demoiselle Crane](demoiselle-crane.html) · [Next animal: Golden Mahseer](golden-mahseer.html)
