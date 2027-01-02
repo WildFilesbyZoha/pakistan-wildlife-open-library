@@ -11,7 +11,7 @@ description: "Barn Owl Urdu name Barn Ullu, habitat, diet and conservation in Pa
 **Urdu name:** بارن الو<br>
 **Roman Urdu name:** Barn Ullu<br>
 **Status:** Least Concern in the world (IUCN Red List, assessed 28 May 2025, published 2025, for the broad *Tyto alba* group). The world population trend is unknown. A Pakistan population size and trend are not verified yet.<br>
-**Last updated:** 25 December 2026
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/barn-owl" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
@@ -155,7 +155,7 @@ Do not hunt, trap, buy or keep a barn owl. In Sindh, owls are protected animals 
 
 Disclosure: this video carries YouTube's AI generated content label.
 
-[Back to all animals](../) · [Next animal: Green Turtle](green-turtle.html)<br><br>**Cite this page**
+[Back to all animals](../) · [Back: Saker Falcon](saker-falcon.html) · [Next animal: Green Turtle](green-turtle.html)<br><br>**Cite this page**
 
 Niaz, Z. (2026). Barn Owl. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/barn-owl.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/barn-owl.html)
 
