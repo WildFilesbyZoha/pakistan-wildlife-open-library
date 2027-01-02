@@ -9,7 +9,7 @@ description: "Golden Mahseer Urdu name Mahasheer, habitat, diet and conservation
 **Urdu name:** مہاشیر
 **Roman Urdu name:** Mahasheer
 **Pronunciation:** ma-haa-SHEER
-**Status:** Endangered in the world (IUCN Red List) / Pakistan mein Indus ke tez pathreelay dariyaon aur gehray saaf talaabon mein rehti hai
+**Status:** Endangered (global IUCN assessment, assessed in 2018) / Pakistan mein Indus ke tez pathreelay dariyaon aur gehray saaf talaabon mein rehti hai
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/golden-mahseer" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p>
 
@@ -17,7 +17,7 @@ description: "Golden Mahseer Urdu name Mahasheer, habitat, diet and conservation
 
 مہاشیر تیز پتھریلے دریاؤں اور صاف تالابوں کی بڑی سنہری مچھلی ہے۔ اس کی پہچان بڑے چھلکے، سنہرے پہلو اور سرخی مائل سنہرے پر ہیں۔ اسے کنارے سے دیکھیں، خوراک نہ دیں اور ہاتھ نہ لگائیں۔
 
-![Golden Mahseer Evidence Atlas poster by Zoha Niaz](../assets/Golden_Mahseer_Evidence_Atlas_Poster.png)
+![Golden Mahseer Evidence Atlas poster by Zoha Niaz](../assets/Golden_Mahseer_Evidence_Atlas_Poster.png)<br><br>**Contents:** [Quick facts](#quick-facts) · [Classification](#classification) · [About](#about) · [Habitat and food](#habitat-and-food) · [Size and weight](#size-and-weight) · [Female, male and young](#female-male-and-young) · [Safe watching](#safe-watching) · [Sources](#sources) · [Watch](#watch) · [Cite this page](#cite-this-page)<br><br>**Last updated:** 2 January 2027
 
 ## Quick facts
 
@@ -25,11 +25,11 @@ description: "Golden Mahseer Urdu name Mahasheer, habitat, diet and conservation
 | --- | --- |
 | Scientific name | *Tor putitora* |
 | Family | Cyprinidae |
-| Body length (FishBase) | Common length about 183 cm; maximum recorded length 275 cm |
+| Body length (FishBase, species-wide, not Pakistan-only) | Common length about 183 cm; maximum recorded length 275 cm (historical recorded maximum; a maximum recorded does not mean that is the typical size today) |
 | Weight (FishBase) | Maximum recorded weight about 54 kg |
 | Pakistan status | Resident in the Indus system (Pakistan occurrence; Endangered below is the global IUCN status) |
 | Food | Fish, zooplankton, insect larvae and plant material |
-| Global IUCN status | Endangered (global assessment, not a Pakistan-only status) |
+| Global IUCN status | Endangered (global IUCN assessment, assessed in 2018; not a Pakistan-only status) |
 
 ## Classification
 
@@ -53,7 +53,7 @@ In Pakistan it lives in fast rocky rivers and deep clear pools of the Indus syst
 
 ## Size and weight
 
-FishBase gives a common length of about 183 cm, a maximum recorded length of 275 cm, and a maximum recorded weight of about 54 kg. These are species-wide FishBase figures, not Pakistan-only measurements.
+FishBase gives a common length of about 183 cm, a maximum recorded length of 275 cm, and a maximum recorded weight of about 54 kg. These are species-wide FishBase figures, not Pakistan-only measurements. The 275 cm figure is a historical recorded maximum; a maximum recorded does not mean that is the typical size today.
 
 ## Female, male and young
 
@@ -75,6 +75,6 @@ This page is already here and its Wild Files by Zoha video is coming next. The W
 
 ## Cite this page
 
-Zoha Niaz. *Golden Mahseer.* Pakistan Wildlife Open Library. https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/golden-mahseer.html
+Zoha Niaz. *Golden Mahseer.* Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/golden-mahseer.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/golden-mahseer.html)
 
-[Back to all animals](../) · [Next animal: Shaheen Falcon](shaheen-falcon.html)
+[Back to all animals](../) · [Back: Chukar Partridge](chukar-partridge.html) · [Next animal: Shaheen Falcon](shaheen-falcon.html)
