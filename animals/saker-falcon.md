@@ -12,7 +12,7 @@ description: "Saker Falcon Urdu name Chargh, habitat, diet and conservation in P
 **Roman Urdu name:** Chargh
 **Status:** Endangered in the world (IUCN Red List, assessed 5 July 2021, published 2021). In Pakistan it is a winter visitor. The IUCN assessment lists Pakistan among the countries with wintering or passage populations.
 
-<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/saker-falcon" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <p><strong>Contents:</strong> <a href="#urdu-summary">Urdu summary</a> · <a href="#classification">Classification</a> · <a href="#watch">Watch</a> · <a href="#cite-this-page">Cite this page</a></p><h2 id="urdu-summary">Urdu summary</h2>
+<p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/saker-falcon" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <p><strong>Contents:</strong> <a href="#urdu-summary">Urdu summary</a> · <a href="#classification">Classification</a> · <a href="#about">About</a> · <a href="#appearance">Appearance</a> · <a href="#where-it-lives-in-pakistan">Where it lives in Pakistan</a> · <a href="#habitat-and-food">Habitat and food</a> · <a href="#behaviour-and-life">Behaviour and life</a> · <a href="#young-ones">Young ones</a> · <a href="#threats">Threats</a> · <a href="#how-people-can-help">How people can help</a> · <a href="#quick-facts">Quick facts</a> · <a href="#words-to-know">Words to know</a> · <a href="#questions-to-think-about">Questions to think about</a> · <a href="#sources">Sources</a> · <a href="#watch">Watch</a> · <a href="#cite-this-page">Cite this page</a></p><h2 id="urdu-summary">Urdu summary</h2>
 
 چرغ ایک بڑا شکاری پرندہ ہے جس کے اوپری پر عموماً گہرے بھورے رنگ کے ہوتے ہیں۔
 یہ عالمی سطح پر خطرے سے دوچار پرندہ ہے اور پاکستان کے بعض علاقوں میں سردیوں کے دوران آتا ہے۔
@@ -101,7 +101,7 @@ Under the Convention on the Conservation of Migratory Species of Wild Animals, c
 - CMS: Appendix I, except the Mongolian populations. The wider falcon group, *Falco* species, is in Appendix II.
 - Legal protection in Pakistan: Pakistan's raptor action plan, whose date is not shown on its page, says the bird is protected, netting, trapping and trade have been banned since 2005, and reports illegal trapping and black market trade. Pakistan's 2012 CMS national report said export had been banned since 2005.
 
-## Sources
+<h2 id="words-to-know">Words to know</h2><ul><li><strong>Mature individuals:</strong> birds old enough and able to breed.</li><li><strong>Winter visitor:</strong> a bird that comes to an area in winter and does not breed there regularly.</li><li><strong>Steppe:</strong> wide, open grassland with few trees.</li><li><strong>Clutch:</strong> the set of eggs laid at one time.</li><li><strong>Electrocution:</strong> being killed by electric current, for example by touching power line parts at the same time.</li></ul><h2 id="questions-to-think-about">Questions to think about</h2><ul><li>Why does this page treat the saker falcon as a winter visitor in Pakistan, not a regular breeding bird?</li><li>Why is the world population estimate not a fresh count of birds today?</li><li>What should you do if you see a trapped falcon for sale?</li></ul>  ## Sources
 
 - BirdLife International. 2021. [*Falco cherrug*. The IUCN Red List of Threatened Species 2021: e.T22696495A204182473](https://www.iucnredlist.org/species/22696495/204182473)
 - [Multi Species Raptors Action Plan for Pakistan](https://raptors.pk/multi-species-raptors-action-plan-for-pakistan/)
@@ -114,7 +114,7 @@ Under the Convention on the Conservation of Migratory Species of Wild Animals, c
 - The Peregrine Fund. [Saker Falcon](https://peregrinefund.org/explore-raptors-species/falcons/saker-falcon)
 - [CITES Appendices I, II and III, valid from 5 March 2026](https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf)
 - [CMS Appendices, effective 17 May 2024](https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf)
-- Mahmood, T. and Hussain, R. 2015. A note on nest characteristics and diet of the Red headed Merlin, Common Kestrel and Saker Falcon in Chakwal District, Potohar Plateau, Pakistan. *Podoces* 10(1): pages 15 to 20. Its active nest claim conflicts with the IUCN narrative and Pakistan raptor plan and is not accepted here as proof of regular breeding.
+- Mahmood, T. and Hussain, R. 2015. [A note on nest characteristics and diet of the Red headed Merlin, Common Kestrel and Saker Falcon in Chakwal District, Potohar Plateau, Pakistan. *Podoces* 10(1): pages 15 to 20](https://www.wesca.net/Podoces/Podoces10.1/PODOCES%2010_1_Nesting%20and%20diet%20of%20falcons%20in%20Pakistan.pdf). Its active nest claim conflicts with the IUCN narrative and Pakistan raptor plan and is not accepted here as proof of regular breeding.
 
 ## Watch
 
@@ -122,8 +122,8 @@ Under the Convention on the Conservation of Migratory Species of Wild Animals, c
 
 [Wild Files by Zoha saker falcon video, Stolen from the Sky: The Falcon Smugglers](https://youtu.be/Efl-3WuPIEM)
 
-*Disclosure: this video carries YouTube's AI generated content label.*<br><br>**Cite this page**
+*Disclosure: this video carries YouTube's AI generated content label.*## Cite this page
 
 Niaz, Z. (2026). Saker Falcon. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/saker-falcon.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/saker-falcon.html)
 
-Last updated: 1 January 2027.<br><br>[Back to all animals](../) · [Next animal: Barn Owl](barn-owl.html)
+**Last updated:** 2 January 2027<br><br>[Back to all animals](../) · [Back: Mugger Crocodile](mugger-crocodile.html) · [Next animal: Barn Owl](barn-owl.html)
