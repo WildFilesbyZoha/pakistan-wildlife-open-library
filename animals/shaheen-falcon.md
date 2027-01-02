@@ -17,7 +17,7 @@ description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation i
 
 شاہین پتھریلی پہاڑیوں اور چٹانوں کا تیز باز ہے۔ اس کی پہچان کالا نقاب، سفید گلا اور سرخی مائل نچلا حصہ ہے۔ اسے دور سے دیکھیں اور گھونسلوں کے قریب کبھی نہ جائیں۔
 
-![Shaheen Falcon field guide by Zoha Niaz](../assets/Shaheen_Falcon_Field_Guide.png)
+![Shaheen Falcon field guide by Zoha Niaz](../assets/Shaheen_Falcon_Field_Guide.png)<br><br>**Contents:** [Quick facts](#quick-facts) · [Classification](#classification) · [About](#about) · [Habitat and food](#habitat-and-food) · [Size and weight](#size-and-weight) · [Female, male and young](#female-male-and-young) · [Safe watching](#safe-watching) · [Sources](#sources) · [Watch](#watch) · [Cite this page](#cite-this-page)<br><br>**Last updated:** 2 January 2027
 
 ## Quick facts
 
@@ -26,7 +26,7 @@ description: "Shaheen Falcon Urdu name Shaheen, habitat, diet and conservation i
 | Scientific name | *Falco peregrinus peregrinator* |
 | Family | Falconidae |
 | Body length (peregrine falcon species) | About 36-58 cm across the species; not a shaheen-subspecies-only range |
-| Weight (peregrine falcon species) | Average about 840-907 g across the species; females larger than males |
+| Weight (peregrine falcon species) | Animal Diversity Web lists two separate species-wide averages for the peregrine falcon as a whole: 907 g and 840 g, the 840 g average credited to AnAge; these are two averages, not a range, and not shaheen-subspecies-only figures; females larger than males |
 | Pakistan status | Resident subspecies of rocky hills and cliffs |
 | Food | Mainly birds caught in fast flight |
 | Global IUCN status | Least Concern for the peregrine falcon species as a whole; the shaheen subspecies is not assessed separately |
@@ -54,7 +54,7 @@ In Pakistan it lives around rocky hills, cliffs and pinnacles. It eats mainly bi
 
 ## Size and weight
 
-For the peregrine falcon species as a whole, body length is about 36-58 cm and average weight is about 840-907 g, with females larger than males. These are species-wide figures, not shaheen-subspecies-only measurements.
+For the peregrine falcon species as a whole, body length is about 36-58 cm and Animal Diversity Web lists two separate average masses, 907 g and 840 g (the 840 g average credited to AnAge), which are two averages and not a range; average weight is therefore not a single range, with females larger than males. These are species-wide figures, not shaheen-subspecies-only measurements.
 
 ## Female, male and young
 
