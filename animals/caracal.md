@@ -8,7 +8,7 @@ description: "Caracal Urdu name, habitat, diet and conservation in Pakistan. Fre
 **Scientific name:** *Caracal caracal*<br>
 **Urdu name:** سیاہ گوش (Siyah Gosh)<br>
 **Status:** Least Concern in the world (IUCN Red List, published 2016). Critically Endangered in Pakistan in the old 2004 national assessment (this old list shows the past, not today). These are two different lists, so both can be true at the same time.<br>
-**Last updated:** 17 December 2026
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/caracal" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p> <h2 id="urdu-summary">Urdu summary</h2>
 
