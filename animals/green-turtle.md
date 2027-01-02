@@ -9,7 +9,7 @@ description: "Green Turtle Urdu name Sabz Kachwa, nesting beaches, food and cons
 **Urdu name:** سبز کچھوا<br>
 **Roman Urdu name:** Sabz Kachwa<br>
 **Status:** Least Concern in the world (IUCN Red List, assessed 9 December 2024, published 2025). The North Indian Ocean group, which includes Pakistan, is Vulnerable (IUCN, assessed 8 October 2018, published 2019).<br>
-**Last updated:** 31 December 2026
+**Last updated:** 2 January 2027
 
 <p><a href="https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/atlas.html#/green-turtle" style="display:inline-block;padding:12px 20px;background:#f5a623;color:#07332a;font-weight:700;border-radius:999px;text-decoration:none;">See animal in Evidence Atlas</a></p><h2 id="urdu-summary">Urdu summary</h2>
 
@@ -121,6 +121,6 @@ Do not buy, sell, keep or eat a green turtle or its eggs. Marine turtles are pro
 
 Disclosure: this video carries YouTube's AI generated content label.
 
-[Back to all animals](../) · [Next animal: Honey Badger](honey-badger.html)<br><br>**Cite this page**
+[Back to all animals](../) · [Back: Barn Owl](barn-owl.html) · [Next animal: Honey Badger](honey-badger.html)<br><br>**Cite this page**
 
 Niaz, Z. (2026). Green Turtle. Pakistan Wildlife Open Library. [https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/green-turtle.html](https://wildfilesbyzoha.github.io/pakistan-wildlife-open-library/animals/green-turtle.html)
